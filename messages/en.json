@@ -85,6 +85,14 @@
     "nestedTitle": "A subordinate heading",
     "nestedDescription": "This example sits one level below the section title."
   },
+  "HomeHero": {
+    "eyebrow": "FOOD TRAILERS & FOOD TRUCKS",
+    "headline": "Big ideas. On wheels.",
+    "description": "We supply food trailers and food trucks tailored to your concept. From the first idea to a solution built around your business.",
+    "requestQuote": "Request a quote",
+    "exploreTrailers": "Explore food trailers",
+    "photoAlt": "Polished food trailer with an open serving hatch, visible wheels and drawbar, photographed outdoors."
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under development",
     "description": "This is a temporary development page. The website is under construction."

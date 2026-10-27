@@ -85,6 +85,14 @@
     "nestedTitle": "En underordnet overskrift",
     "nestedDescription": "Dette eksemplet ligger ett nivå under seksjonstittelen."
   },
+  "HomeHero": {
+    "eyebrow": "MATVOGNER & FOODTRUCKS",
+    "headline": "Store ideer. På hjul.",
+    "description": "Vi leverer matvogner og foodtrucks tilpasset ditt konsept. Fra første idé til en løsning som passer din virksomhet.",
+    "requestQuote": "Be om tilbud",
+    "exploreTrailers": "Utforsk matvogner",
+    "photoAlt": "Blank matvogn med åpen serveringsluke, synlige hjul og drag, fotografert utendørs."
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under utvikling",
     "description": "Dette er en midlertidig utviklingsside. Nettstedet er under arbeid."
