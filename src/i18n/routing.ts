@@ -16,5 +16,9 @@ export const routing = defineRouting({
     "/be-om-tilbud": { nb: "/be-om-tilbud", en: "/request-a-quote" },
     "/om-oss": { nb: "/om-oss", en: "/about" },
     "/kontakt": { nb: "/kontakt", en: "/contact" },
+    "/guider": { nb: "/guider", en: "/guides" },
+    "/guider/kjopsguide": { nb: "/guider/kjopsguide", en: "/guides/buying-guide" },
+    "/guider/vanlige-sporsmal": { nb: "/guider/vanlige-sporsmal", en: "/guides/faq" },
+    "/personvern": { nb: "/personvern", en: "/privacy-policy" },
   },
 });

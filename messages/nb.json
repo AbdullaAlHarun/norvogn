@@ -19,6 +19,28 @@
     "english": "Engelsk",
     "skipToContent": "Hopp til innhold"
   },
+  "Footer": {
+    "home": "Norvogn – forsiden",
+    "brandStatement": "Matvogner og foodtrucks, tilpasset din idé.",
+    "slogan": "DIN IDÉ. PÅ HJUL.",
+    "services": "Produkter og tjenester",
+    "foodTrailers": "Matvogner",
+    "foodTrucks": "Foodtrucks",
+    "customization": "Tilpasning",
+    "requestQuote": "Be om tilbud",
+    "company": "Selskapet",
+    "about": "Om oss",
+    "contact": "Kontakt",
+    "buyingGuide": "Kjøpsguide",
+    "faq": "Vanlige spørsmål",
+    "companyDetails": "Selskapsinformasjon",
+    "organizationNumber": "Org.nr. {number}",
+    "registeredAddress": "Registrert adresse",
+    "country": "Norge",
+    "copyright": "© {year} {companyName}. Alle rettigheter forbeholdt.",
+    "legalNavigation": "Juridisk informasjon",
+    "privacyPolicy": "Personvernerklæring"
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under utvikling",
     "description": "Dette er en midlertidig utviklingsside. Nettstedet er under arbeid."

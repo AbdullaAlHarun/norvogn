@@ -19,6 +19,28 @@
     "english": "English",
     "skipToContent": "Skip to content"
   },
+  "Footer": {
+    "home": "Norvogn – home",
+    "brandStatement": "Food trailers and food trucks, customized for your concept.",
+    "slogan": "YOUR IDEA. ON WHEELS.",
+    "services": "Products and services",
+    "foodTrailers": "Food trailers",
+    "foodTrucks": "Food trucks",
+    "customization": "Customization",
+    "requestQuote": "Request a quote",
+    "company": "Company",
+    "about": "About us",
+    "contact": "Contact",
+    "buyingGuide": "Buying guide",
+    "faq": "FAQ",
+    "companyDetails": "Company details",
+    "organizationNumber": "Organization no. {number}",
+    "registeredAddress": "Registered address",
+    "country": "Norway",
+    "copyright": "© {year} {companyName}. All rights reserved.",
+    "legalNavigation": "Legal information",
+    "privacyPolicy": "Privacy policy"
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under development",
     "description": "This is a temporary development page. The website is under construction."
