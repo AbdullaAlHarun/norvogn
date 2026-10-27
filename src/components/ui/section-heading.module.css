@@ -1,0 +1,62 @@
+.group {
+  max-width: 52rem;
+}
+
+.start {
+  text-align: start;
+}
+
+.center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 20px;
+  height: 1px;
+  flex-shrink: 0;
+  background: var(--color-copper);
+}
+
+.title {
+  color: var(--ui-foreground, var(--color-charcoal));
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.title[data-heading-level="h1"] {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.title:is([data-heading-level="h3"], [data-heading-level="h4"], [data-heading-level="h5"], [data-heading-level="h6"]) {
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  letter-spacing: -0.02em;
+}
+
+.description {
+  max-width: 65ch;
+  margin-top: 20px;
+  color: var(--ui-muted, color-mix(in srgb, var(--color-charcoal) 80%, var(--color-warm-white)));
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.center .description {
+  margin-inline: auto;
+}

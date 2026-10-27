@@ -1,0 +1,45 @@
+.section {
+  color: var(--ui-foreground, var(--color-charcoal));
+}
+
+.standard {
+  padding-block: clamp(48px, 6vw, 96px);
+}
+
+.compact {
+  padding-block: clamp(32px, 4vw, 64px);
+}
+
+.none {
+  background: transparent;
+}
+
+.warm,
+.stone {
+  --ui-foreground: var(--color-charcoal);
+  --ui-muted: color-mix(in srgb, var(--color-charcoal) 80%, var(--color-warm-white));
+  --ui-border: var(--color-muted-grey);
+  --ui-primary-border: transparent;
+}
+
+.warm {
+  --ui-surface: var(--color-warm-white);
+
+  background: var(--color-warm-white);
+}
+
+.stone {
+  --ui-surface: var(--color-stone);
+
+  background: var(--color-stone);
+}
+
+.dark {
+  --ui-foreground: var(--color-warm-white);
+  --ui-muted: var(--color-stone);
+  --ui-border: var(--color-stone);
+  --ui-surface: var(--color-charcoal);
+  --ui-primary-border: var(--color-stone);
+
+  background: var(--color-charcoal);
+}
