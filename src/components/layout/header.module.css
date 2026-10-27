@@ -1,0 +1,302 @@
+.header {
+  background: var(--color-warm-white);
+  border-bottom: 1px solid var(--color-stone);
+}
+
+.headerInner,
+.menuTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 5rem;
+  padding-inline: clamp(1.25rem, 3vw, 3rem);
+}
+
+.headerInner {
+  max-width: 100rem;
+  margin-inline: auto;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 1;
+  min-width: 0;
+  min-height: 2.75rem;
+}
+
+.logo {
+  display: block;
+  width: 164px;
+  height: auto;
+}
+
+.desktopNavigation {
+  display: none;
+}
+
+.desktopLinks {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.25rem, 1.8vw, 2rem);
+}
+
+.desktopLinks a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.desktopLinks a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--color-copper);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.5rem;
+}
+
+.languages,
+.languageOption {
+  display: flex;
+  align-items: center;
+}
+
+.languages {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+}
+
+.languages a,
+.currentLanguage {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+}
+
+.currentLanguage {
+  text-decoration: underline;
+  text-decoration-color: var(--color-copper);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.4rem;
+}
+
+.languages a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.5rem;
+}
+
+.languageDivider {
+  color: var(--color-muted-grey);
+}
+
+.quoteLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-height: 2.875rem;
+  padding: 0.75rem 1.125rem;
+  border: 0;
+  border-radius: 2px;
+  background: var(--color-charcoal);
+  color: var(--color-warm-white);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+.quoteLink:hover,
+.quoteLink:focus-visible {
+  background: color-mix(in srgb, var(--color-charcoal) 92%, var(--color-warm-white));
+}
+
+.quoteArrow {
+  display: block;
+  flex-shrink: 0;
+  width: 1.125rem;
+  height: 1.125rem;
+  color: var(--color-copper);
+}
+
+.quoteLink:hover .quoteArrow,
+.quoteLink:focus-visible .quoteArrow {
+  color: var(--color-warm-white);
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border: 1px solid transparent;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.menuButton:hover {
+  border-color: currentColor;
+}
+
+.mobileDialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--color-charcoal);
+  color: var(--color-warm-white);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.mobileDialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileDialog::backdrop {
+  background: var(--color-charcoal);
+}
+
+.mobileDialog :focus-visible {
+  outline-color: var(--color-warm-white);
+  box-shadow: 0 0 0 3px var(--color-charcoal);
+}
+
+.menuTop {
+  flex-shrink: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-stone) 25%, transparent);
+}
+
+.menuContent {
+  --menu-inset: clamp(20px, 5vw, 48px);
+
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  max-width: 48rem;
+  margin-inline: auto;
+  padding-top: 1.25rem;
+}
+
+.menuContent > nav {
+  padding-inline: var(--menu-inset);
+  padding-bottom: 1.5rem;
+}
+
+.mobileLinks a {
+  display: flex;
+  align-items: center;
+  min-height: 3.5rem;
+  padding-block: 0.875rem;
+  font-family: var(--font-heading);
+  font-size: clamp(1.1875rem, 2.4vw, 1.375rem);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+}
+
+.mobileLinks li + li {
+  border-top: 1px solid color-mix(in srgb, var(--color-stone) 25%, transparent);
+}
+
+.mobileLinks a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--color-copper);
+  text-underline-offset: 0.35rem;
+}
+
+.menuActions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.875rem;
+  margin-top: auto;
+  padding: 1rem var(--menu-inset) max(1.5rem, env(safe-area-inset-bottom));
+  background: var(--color-warm-white);
+  color: var(--color-charcoal);
+}
+
+.mobileDialog .menuActions :focus-visible {
+  outline-color: var(--color-charcoal);
+  box-shadow: 0 0 0 3px var(--color-warm-white);
+}
+
+.menuActions .languages {
+  align-self: flex-start;
+}
+
+.menuActions .quoteLink {
+  width: 100%;
+  min-height: 3.125rem;
+}
+
+.skipLink {
+  position: fixed;
+  inset-block-start: 0.75rem;
+  inset-inline-start: 1.25rem;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  background: var(--color-charcoal);
+  color: var(--color-warm-white);
+  transform: translateY(calc(-100% - 1.5rem));
+}
+
+.skipLink:focus {
+  transform: translateY(0);
+}
+
+@media (min-width: 1200px) {
+  .headerInner {
+    min-height: 6rem;
+    gap: 2rem;
+    flex-wrap: wrap;
+    padding-block: 0.5rem;
+  }
+
+  .logo {
+    width: 192px;
+  }
+
+  .desktopNavigation {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: clamp(1.5rem, 2.25vw, 2rem);
+  }
+
+  .mobileMenu {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .quoteLink {
+    transition: background-color 160ms ease;
+  }
+
+  .quoteArrow {
+    transition: color 160ms ease;
+  }
+}

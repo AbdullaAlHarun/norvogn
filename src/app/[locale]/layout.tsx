@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import { SiteHeader } from "@/components/layout/site-header";
 import "../globals.css";
 
 const inter = Inter({
@@ -47,7 +48,10 @@ export default async function LocaleLayout({
       lang={locale}
       className={`${inter.variable} ${manrope.variable} antialiased`}
     >
-      <body>{children}</body>
+      <body>
+        <SiteHeader locale={locale} />
+        {children}
+      </body>
     </html>
   );
 }

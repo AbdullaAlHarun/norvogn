@@ -3,6 +3,22 @@
     "title": "Norvogn | Under development",
     "description": "Temporary development page for Norvogn. The website is under construction."
   },
+  "Navigation": {
+    "home": "Norvogn – home",
+    "foodTrailers": "Food trailers",
+    "foodTrucks": "Food trucks",
+    "customization": "Customization",
+    "about": "About us",
+    "contact": "Contact",
+    "requestQuote": "Request a quote",
+    "mainMenu": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "norwegian": "Norwegian Bokmål",
+    "english": "English",
+    "skipToContent": "Skip to content"
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under development",
     "description": "This is a temporary development page. The website is under construction."
