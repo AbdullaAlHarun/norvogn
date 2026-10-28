@@ -93,6 +93,22 @@
     "exploreTrailers": "Utforsk matvogner",
     "photoAlt": "Blank matvogn med åpen serveringsluke, synlige hjul og drag, fotografert utendørs."
   },
+  "ProductCategories": {
+    "heading": "Finn løsningen som passer deg",
+    "introduction": "Enten du trenger en fleksibel matvogn eller en fullt utstyrt foodtruck, hjelper vi deg med å finne en løsning tilpasset ditt konsept.",
+    "foodTrailers": {
+      "title": "Matvogner",
+      "description": "Fleksible matvogner tilpasset ditt konsept. Skap et funksjonelt kjøkken på hjul, bygget for din virksomhet.",
+      "link": "Utforsk matvogner",
+      "photoAlt": "Matvogn i blankt rustfritt stål med åpen serveringsluke og synlige hjul foran en moderne bygning."
+    },
+    "foodTrucks": {
+      "title": "Foodtrucks",
+      "description": "Kjøretøy og kjøkken i én løsning. Utforsk foodtrucks som kombinerer mobilitet, funksjonalitet og ditt unike konsept.",
+      "link": "Utforsk foodtrucks",
+      "photoAlt": "Pastellrosa foodtruck i vintagestil med åpen serveringsluke og synlige hjul foran en bygning med trekledning."
+    }
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under utvikling",
     "description": "Dette er en midlertidig utviklingsside. Nettstedet er under arbeid."

@@ -1,0 +1,102 @@
+.heading {
+  max-width: 44rem;
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+
+.heading h2 {
+  font-size: clamp(1.75rem, 1rem + 2.75vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.heading p {
+  max-width: 40rem;
+  margin-top: clamp(16px, 1.5vw, 20px);
+  color: var(--ui-muted);
+  font-size: clamp(1rem, 0.875rem + 0.4vw, 1.125rem);
+  line-height: 1.75;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 48px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  min-width: 0;
+}
+
+.media {
+  position: relative;
+  min-width: 0;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: var(--color-stone);
+}
+
+.image {
+  object-fit: cover;
+  object-position: 50% 55%;
+  transform-origin: 50% 55%;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  padding-top: clamp(24px, 2vw, 28px);
+}
+
+.title {
+  font-size: clamp(1.75rem, 1.25rem + 1.25vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .image,
+  .link svg {
+    transition: transform 300ms ease;
+  }
+
+  .card:focus-within .image {
+    transform: scale(1.025);
+  }
+
+  .link:focus-visible svg {
+    transform: translate(2px, -2px);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .card:hover .image {
+      transform: scale(1.025);
+    }
+
+    .link:hover svg {
+      transform: translate(2px, -2px);
+    }
+  }
+}
+
+.description {
+  flex-grow: 1;
+  max-width: 50ch;
+  margin-top: 12px;
+  margin-bottom: 20px;
+  color: var(--ui-muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(24px, 3vw, 48px);
+  }
+}

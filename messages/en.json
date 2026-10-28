@@ -93,6 +93,22 @@
     "exploreTrailers": "Explore food trailers",
     "photoAlt": "Polished food trailer with an open serving hatch, visible wheels and drawbar, photographed outdoors."
   },
+  "ProductCategories": {
+    "heading": "Find the right solution for your business",
+    "introduction": "Whether you need a flexible food trailer or a fully equipped food truck, we help you find a solution tailored to your concept.",
+    "foodTrailers": {
+      "title": "Food trailers",
+      "description": "Flexible food trailers tailored to your concept. Create a functional kitchen on wheels, built around your business.",
+      "link": "Explore food trailers",
+      "photoAlt": "Polished stainless-steel food trailer with an open serving hatch and visible wheels outside a modern building."
+    },
+    "foodTrucks": {
+      "title": "Food trucks",
+      "description": "Vehicle and kitchen in one solution. Explore food trucks that combine mobility, functionality, and your unique concept.",
+      "link": "Explore food trucks",
+      "photoAlt": "Pastel-pink vintage-style food truck with an open serving hatch and visible wheels outside a timber-clad building."
+    }
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under development",
     "description": "This is a temporary development page. The website is under construction."
