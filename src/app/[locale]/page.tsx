@@ -2,6 +2,7 @@ import { HomeHero } from "@/components/home/home-hero";
 import { ProductCategories } from "@/components/home/product-categories";
 import { FeaturedModels } from "@/components/home/featured-models";
 import { HomeCustomization } from "@/components/home/home-customization";
+import { HomeProcess } from "@/components/home/home-process";
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
       <ProductCategories />
       <FeaturedModels />
       <HomeCustomization />
+      <HomeProcess />
     </main>
   );
 }

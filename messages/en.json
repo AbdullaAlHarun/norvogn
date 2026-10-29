@@ -156,6 +156,28 @@
       }
     }
   },
+  "HomeProcess": {
+    "eyebrow": "OUR PROCESS",
+    "heading": "From idea to reality.",
+    "steps": {
+      "idea": {
+        "heading": "Tell us your idea",
+        "description": "Share your concept, business needs, and preferred vehicle type."
+      },
+      "customize": {
+        "heading": "Plan and customize",
+        "description": "Choose the layout, equipment, and exterior design that suit your business."
+      },
+      "proposal": {
+        "heading": "Review your proposal",
+        "description": "Receive a tailored quotation and review the proposed specifications."
+      },
+      "delivery": {
+        "heading": "Production and delivery",
+        "description": "After approval, we coordinate production and delivery of your vehicle."
+      }
+    }
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under development",
     "description": "This is a temporary development page. The website is under construction."

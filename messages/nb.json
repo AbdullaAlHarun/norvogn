@@ -156,6 +156,28 @@
       }
     }
   },
+  "HomeProcess": {
+    "eyebrow": "SLIK FUNGERER DET",
+    "heading": "Fra idé til virkelighet.",
+    "steps": {
+      "idea": {
+        "heading": "Fortell oss om ideen din",
+        "description": "Del konseptet ditt, behovene dine og hvilken type kjøretøy du ønsker."
+      },
+      "customize": {
+        "heading": "Planlegg og tilpass",
+        "description": "Velg planløsning, utstyr og utvendig design som passer virksomheten din."
+      },
+      "proposal": {
+        "heading": "Gå gjennom tilbudet",
+        "description": "Motta et tilpasset pristilbud og gjennomgå de foreslåtte spesifikasjonene."
+      },
+      "delivery": {
+        "heading": "Produksjon og levering",
+        "description": "Etter godkjenning koordinerer vi produksjon og levering av kjøretøyet ditt."
+      }
+    }
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under utvikling",
     "description": "Dette er en midlertidig utviklingsside. Nettstedet er under arbeid."
