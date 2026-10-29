@@ -178,6 +178,13 @@
       }
     }
   },
+  "HomeQuoteCta": {
+    "eyebrow": "YOUR NEXT STEP",
+    "heading": "Built around your business.",
+    "description": "From the first idea to a tailored solution. Tell us what you're planning, and we'll help you explore the possibilities.",
+    "requestQuote": "Request a quote",
+    "label": "FOOD TRAILERS · FOOD TRUCKS · CUSTOM SOLUTIONS"
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under development",
     "description": "This is a temporary development page. The website is under construction."

@@ -3,6 +3,7 @@ import { ProductCategories } from "@/components/home/product-categories";
 import { FeaturedModels } from "@/components/home/featured-models";
 import { HomeCustomization } from "@/components/home/home-customization";
 import { HomeProcess } from "@/components/home/home-process";
+import { HomeQuoteCta } from "@/components/home/home-quote-cta";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <FeaturedModels />
       <HomeCustomization />
       <HomeProcess />
+      <HomeQuoteCta />
     </main>
   );
 }

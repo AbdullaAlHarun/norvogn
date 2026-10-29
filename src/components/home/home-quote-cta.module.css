@@ -1,0 +1,66 @@
+.section {
+  padding-block: 0 clamp(32px, 4vw, 56px);
+  background: var(--color-warm-white);
+}
+
+.inner {
+  --ui-foreground: #FFFFFF;
+  --ui-surface: #49443F;
+  --ui-muted: #E6E0DA;
+
+  max-width: 80rem;
+  margin-inline: auto;
+  padding: clamp(28px, 3vw, 44px) clamp(20px, 4vw, 64px);
+  background: var(--ui-surface);
+  color: var(--ui-foreground);
+}
+
+.heading {
+  max-width: 56rem;
+}
+
+.heading > p:first-child {
+  color: #D8C6B8;
+}
+
+.heading h2 {
+  font-size: clamp(2rem, 1.25rem + 2.75vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+
+.heading h2 + p {
+  max-width: 38rem;
+  margin-top: 20px;
+  font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
+  line-height: 1.75;
+}
+
+.section .button {
+  min-height: 52px;
+  margin-top: 24px;
+  padding: 13px 24px;
+  background: var(--color-copper);
+  color: #FFFFFF;
+  /* White on copper meets AA contrast for large, bold text. */
+  font-size: 1.1875rem;
+  font-weight: 700;
+}
+
+.section .button:hover,
+.section .button:active {
+  background: color-mix(in srgb, var(--color-copper) 88%, var(--color-charcoal));
+}
+
+.label {
+  margin: 28px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid #736C65;
+  color: #D8D0C8;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1.8;
+  letter-spacing: 0.08em;
+  text-wrap: balance;
+}

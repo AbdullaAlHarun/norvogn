@@ -178,6 +178,13 @@
       }
     }
   },
+  "HomeQuoteCta": {
+    "eyebrow": "NESTE STEG",
+    "heading": "Tilpasset din virksomhet.",
+    "description": "Fra den første ideen til en løsning som passer dine behov. Fortell oss hva du planlegger, så hjelper vi deg med å utforske mulighetene.",
+    "requestQuote": "Be om tilbud",
+    "label": "MATVOGNER · FOODTRUCKS · SKREDDERSYDDE LØSNINGER"
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under utvikling",
     "description": "Dette er en midlertidig utviklingsside. Nettstedet er under arbeid."
