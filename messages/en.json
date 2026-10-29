@@ -185,6 +185,41 @@
     "requestQuote": "Request a quote",
     "label": "FOOD TRAILERS · FOOD TRUCKS · CUSTOM SOLUTIONS"
   },
+  "About": {
+    "metadata": {
+      "title": "About us | Norvogn",
+      "description": "Meet Norvogn AS, your Norwegian partner for food trailers, food trucks, and mobile food concepts."
+    },
+    "hero": {
+      "eyebrow": "ABOUT NORVOGN",
+      "heading": "Big ideas deserve room to grow.",
+      "imageAlt": "Polished stainless-steel food trailer with an open serving hatch and two axles outside a modern industrial building."
+    },
+    "introduction": {
+      "heading": "Your Norwegian partner for mobile food concepts.",
+      "description": "Norvogn AS helps businesses and entrepreneurs explore the possibilities of food trailers and food trucks. We work with international manufacturers and coordinate customer enquiries, customization, and orders in Norway. Our goal is to make it easier to find a mobile solution that fits each business concept, its requirements, and ambitions."
+    },
+    "focus": {
+      "heading": "What we focus on.",
+      "solutions": {
+        "heading": "Mobile solutions",
+        "description": "We help you explore food trailers and food trucks based on your concept and how you want to run your business."
+      },
+      "customization": {
+        "heading": "Tailored to your needs",
+        "description": "Together, we explore options for layout, equipment, and exterior design in discussion with the manufacturer."
+      },
+      "communication": {
+        "heading": "Clear communication",
+        "description": "We listen to your ideas and clarify questions and preferences along the way, building a clear foundation for an individual quotation."
+      }
+    },
+    "contact": {
+      "heading": "Have an idea? Let's talk.",
+      "button": "Contact us",
+      "notice": "The contact page is under development and is not available yet."
+    }
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under development",
     "description": "This is a temporary development page. The website is under construction."

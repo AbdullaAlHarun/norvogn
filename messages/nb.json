@@ -185,6 +185,41 @@
     "requestQuote": "Be om tilbud",
     "label": "MATVOGNER · FOODTRUCKS · SKREDDERSYDDE LØSNINGER"
   },
+  "About": {
+    "metadata": {
+      "title": "Om oss | Norvogn",
+      "description": "Bli kjent med Norvogn AS, din norske samarbeidspartner for matvogner, foodtrucks og mobile matkonsepter."
+    },
+    "hero": {
+      "eyebrow": "OM NORVOGN",
+      "heading": "Store ideer fortjener plass til å vokse.",
+      "imageAlt": "Blank matvogn i rustfritt stål med åpen serveringsluke og to aksler foran en moderne industribygning."
+    },
+    "introduction": {
+      "heading": "Din norske samarbeidspartner for mobile matkonsepter.",
+      "description": "Norvogn AS hjelper bedrifter og gründere med å utforske mulighetene innen matvogner og foodtrucks. Vi samarbeider med internasjonale produsenter og følger opp kundehenvendelser, tilpasninger og bestillinger i Norge. Målet vårt er å gjøre det enklere å finne en mobil løsning som passer virksomhetens konsept, behov og ambisjoner."
+    },
+    "focus": {
+      "heading": "Dette legger vi vekt på.",
+      "solutions": {
+        "heading": "Mobile løsninger",
+        "description": "Vi hjelper deg med å utforske matvogner og foodtrucks med utgangspunkt i konseptet ditt og hvordan du ønsker å drive virksomheten."
+      },
+      "customization": {
+        "heading": "Tilpasning etter behov",
+        "description": "Sammen ser vi på muligheter for planløsning, utstyr og utvendig uttrykk, i dialog med produsenten."
+      },
+      "communication": {
+        "heading": "Tett dialog",
+        "description": "Vi lytter til ideene dine og avklarer spørsmål og ønsker underveis, slik at vi får et tydelig grunnlag for et individuelt tilbud."
+      }
+    },
+    "contact": {
+      "heading": "Har du en idé? La oss snakke.",
+      "button": "Kontakt oss",
+      "notice": "Kontaktsiden er under utvikling og er ikke tilgjengelig ennå."
+    }
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under utvikling",
     "description": "Dette er en midlertidig utviklingsside. Nettstedet er under arbeid."
