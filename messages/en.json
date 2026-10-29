@@ -220,6 +220,76 @@
       "notice": "The contact page is under development and is not available yet."
     }
   },
+  "Contact": {
+    "metadata": {
+      "title": "Contact | Norvogn",
+      "description": "Contact Norvogn AS about food trailers, food trucks, and customization for your mobile food concept."
+    },
+    "hero": {
+      "eyebrow": "CONTACT NORVOGN",
+      "heading": "Let's start a conversation.",
+      "description": "Questions about food trailers, food trucks, or customization? We're happy to help you explore the possibilities.",
+      "imageAlt": "Black food trailer with an open serving hatch beside a modern concrete and timber building overlooking a fjord."
+    },
+    "contentLabel": "Contact details and enquiry form",
+    "quotation": {
+      "heading": "Planning a customized solution?",
+      "description": "Tell us about your concept and request a tailored quotation."
+    },
+    "details": {
+      "email": "Email",
+      "organizationNumber": "Organization number",
+      "address": "Address",
+      "country": "Norway"
+    },
+    "faq": {
+      "heading": "Frequently asked questions",
+      "items": {
+        "customization": {
+          "question": "Can I customize a food trailer to suit my needs?",
+          "answer": "Yes, we can discuss layout, equipment, and exterior design based on your concept. The specific customization options need to be confirmed by the manufacturer."
+        },
+        "vehicles": {
+          "question": "Do you sell both food trailers and food trucks?",
+          "answer": "Yes, Norvogn helps businesses and entrepreneurs with both food trailers and food trucks. We explore suitable options based on your concept and requirements."
+        },
+        "quotation": {
+          "question": "How do I get a quotation?",
+          "answer": "Tell us about your concept and preferences in an enquiry. We discuss your requirements and the available options with you before preparing an individual quotation."
+        },
+        "manufacturing": {
+          "question": "Where are the food trailers manufactured?",
+          "answer": "Norvogn works with international manufacturers and coordinates customer enquiries, customization, and orders in Norway. We clarify the manufacturer and production location for the specific solution."
+        },
+        "equipment": {
+          "question": "Can I choose the kitchen equipment and interior fittings?",
+          "answer": "We discuss your preferences for kitchen equipment, interior fittings, and workflow with you. The options available depend on the model and confirmation from the manufacturer."
+        },
+        "ordering": {
+          "question": "How do ordering and delivery work?",
+          "answer": "We clarify your requirements and specifications before you review an individual quotation. When you place an order, Norvogn coordinates communication with the manufacturer. Delivery details and timelines are clarified for each specific order."
+        }
+      }
+    }
+  },
+  "ContactForm": {
+    "heading": "Send us an enquiry",
+    "requiredHint": "All fields are required unless marked optional.",
+    "developmentNotice": "Development preview: Submission is disabled. No information is sent from this form.",
+    "fullName": "Full name",
+    "email": "Email address",
+    "phone": "Phone number (optional)",
+    "message": "Message",
+    "consent": "I consent to Norvogn using the information I submit to respond to my enquiry.",
+    "submit": "Send enquiry",
+    "errors": {
+      "fullName": "Enter your full name.",
+      "email": "Enter your email address.",
+      "emailInvalid": "Enter a valid email address.",
+      "message": "Enter a message.",
+      "consent": "Please consent to us using your information to respond to your enquiry."
+    }
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under development",
     "description": "This is a temporary development page. The website is under construction."

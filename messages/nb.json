@@ -220,6 +220,76 @@
       "notice": "Kontaktsiden er under utvikling og er ikke tilgjengelig ennå."
     }
   },
+  "Contact": {
+    "metadata": {
+      "title": "Kontakt | Norvogn",
+      "description": "Kontakt Norvogn AS om matvogner, foodtrucks og tilpasning til ditt mobile matkonsept."
+    },
+    "hero": {
+      "eyebrow": "KONTAKT NORVOGN",
+      "heading": "La oss starte en samtale.",
+      "description": "Har du spørsmål om matvogner, foodtrucks eller tilpasning? Vi hjelper deg gjerne med å utforske mulighetene.",
+      "imageAlt": "Svart matvogn med åpen serveringsluke ved en moderne bygning i betong og tre, med utsikt mot en fjord."
+    },
+    "contentLabel": "Kontaktinformasjon og henvendelsesskjema",
+    "quotation": {
+      "heading": "Planlegger du en skreddersydd løsning?",
+      "description": "Fortell oss om konseptet ditt og be om et individuelt tilbud."
+    },
+    "details": {
+      "email": "E-post",
+      "organizationNumber": "Organisasjonsnummer",
+      "address": "Adresse",
+      "country": "Norge"
+    },
+    "faq": {
+      "heading": "Vanlige spørsmål og svar",
+      "items": {
+        "customization": {
+          "question": "Kan jeg tilpasse en matvogn etter mine behov?",
+          "answer": "Ja, vi kan diskutere planløsning, utstyr og utvendig design med utgangspunkt i konseptet ditt. De konkrete tilpasningsmulighetene må bekreftes av produsenten."
+        },
+        "vehicles": {
+          "question": "Selger dere både matvogner og foodtrucks?",
+          "answer": "Ja, Norvogn hjelper bedrifter og gründere med både matvogner og foodtrucks. Vi tar utgangspunkt i konseptet og behovene dine når vi ser på aktuelle løsninger."
+        },
+        "quotation": {
+          "question": "Hvordan får jeg et pristilbud?",
+          "answer": "Beskriv konseptet ditt og ønskene dine i en henvendelse. Vi avklarer behov og muligheter med deg før vi utarbeider et individuelt tilbud."
+        },
+        "manufacturing": {
+          "question": "Hvor produseres matvognene?",
+          "answer": "Norvogn samarbeider med internasjonale produsenter og følger opp kundehenvendelser, tilpasninger og bestillinger i Norge. Vi avklarer produsent og produksjonssted for den aktuelle løsningen."
+        },
+        "equipment": {
+          "question": "Kan jeg velge kjøkkenutstyr og innredning?",
+          "answer": "Vi går gjennom ønsker om kjøkkenutstyr, innredning og arbeidsflyt sammen med deg. Hvilke løsninger som kan leveres, avhenger av modellen og produsentens bekreftelse."
+        },
+        "ordering": {
+          "question": "Hvordan fungerer bestilling og levering?",
+          "answer": "Vi avklarer behov og spesifikasjoner før du går gjennom et individuelt tilbud. Ved bestilling følger Norvogn opp dialogen med produsenten. Leveringsdetaljer og tidsrammer avklares for hver enkelt bestilling."
+        }
+      }
+    }
+  },
+  "ContactForm": {
+    "heading": "Send oss en henvendelse",
+    "requiredHint": "Alle felt er obligatoriske med mindre de er merket som valgfrie.",
+    "developmentNotice": "Utviklingsvisning: Innsending er deaktivert. Opplysninger fra skjemaet sendes ikke.",
+    "fullName": "Fullt navn",
+    "email": "E-postadresse",
+    "phone": "Telefonnummer (valgfritt)",
+    "message": "Melding",
+    "consent": "Jeg samtykker til at Norvogn bruker opplysningene jeg sender inn for å svare på henvendelsen min.",
+    "submit": "Send henvendelse",
+    "errors": {
+      "fullName": "Skriv inn fullt navn.",
+      "email": "Skriv inn e-postadressen din.",
+      "emailInvalid": "Skriv inn en gyldig e-postadresse.",
+      "message": "Skriv en melding.",
+      "consent": "Du må samtykke til at vi bruker opplysningene for å svare på henvendelsen."
+    }
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under utvikling",
     "description": "Dette er en midlertidig utviklingsside. Nettstedet er under arbeid."
