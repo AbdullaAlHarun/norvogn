@@ -1,0 +1,127 @@
+.heading {
+  max-width: 44rem;
+}
+
+.heading h2 {
+  font-size: clamp(1.75rem, 1rem + 2.75vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.heading h2 + p {
+  max-width: 40rem;
+  margin-top: clamp(16px, 1.5vw, 20px);
+  font-size: clamp(1rem, 0.875rem + 0.4vw, 1.125rem);
+}
+
+.notice {
+  margin-top: 12px;
+  margin-bottom: clamp(28px, 4vw, 48px);
+  color: var(--ui-muted);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: clamp(24px, 2.5vw, 40px);
+}
+
+.model {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 4;
+  min-width: 0;
+  padding-bottom: 40px;
+}
+
+.media {
+  position: relative;
+  min-width: 0;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--color-stone);
+}
+
+.placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: var(--color-stone);
+  color: var(--ui-muted);
+  font-size: 0.75rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.title {
+  margin-top: 24px;
+  font-size: clamp(1.375rem, 1rem + 0.6vw, 1.625rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+.description {
+  margin-top: 12px;
+  margin-bottom: 20px;
+  color: var(--ui-muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.link {
+  align-self: end;
+  justify-self: start;
+}
+
+.link svg,
+.model .link:not(:disabled):hover svg,
+.footer .link:not(:disabled):hover svg {
+  color: var(--color-copper);
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .placeholder,
+  .link svg {
+    transition: transform 300ms ease;
+  }
+
+  .model:focus-within .placeholder {
+    transform: scale(1.025);
+  }
+
+  .link:focus-visible svg {
+    transform: translate(2px, -2px);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .model:hover .placeholder {
+      transform: scale(1.025);
+    }
+
+    .link:hover svg {
+      transform: translate(2px, -2px);
+    }
+  }
+}

@@ -1,0 +1,114 @@
+.section {
+  padding-block: clamp(24px, 3vw, 48px);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(24px, 3vw, 48px);
+  max-width: 80rem;
+  margin-inline: auto;
+  align-items: center;
+}
+
+.heading {
+  min-width: 0;
+  max-width: 40rem;
+}
+
+.heading h2 {
+  font-size: clamp(1.75rem, 1rem + 2.75vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.heading h2 + p {
+  margin-top: clamp(16px, 1.5vw, 20px);
+  font-size: clamp(1rem, 0.875rem + 0.4vw, 1.125rem);
+}
+
+.gallery {
+  width: 100%;
+  max-width: 640px;
+  min-width: 0;
+  justify-self: center;
+}
+
+.preview {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 16 / 10;
+}
+
+.image {
+  object-fit: contain;
+  object-position: center;
+}
+
+.thumbnails {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 1vw, 12px);
+  max-width: 27rem;
+  margin: 8px auto 0;
+}
+
+.thumbnail {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 6px;
+  align-items: start;
+  min-width: 0;
+  width: 100%;
+  padding: 4px 4px 8px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.6;
+  cursor: pointer;
+  transition: none;
+}
+
+.thumbnail[aria-pressed="true"] {
+  border-bottom-color: var(--color-copper);
+}
+
+.thumbnail:hover {
+  background: var(--color-warm-white);
+  border-bottom-color: var(--color-stone);
+}
+
+.thumbnail[aria-pressed="true"]:hover {
+  border-bottom-color: var(--color-copper);
+}
+
+.thumbnail:focus-visible {
+  outline: 3px solid var(--color-charcoal);
+  outline-offset: 3px;
+}
+
+.thumbnailImage {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: clamp(56px, 5.5vw, 76px);
+}
+
+@media (min-width: 1024px) {
+  .layout {
+    grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
+  }
+
+  .heading {
+    max-width: 32rem;
+  }
+
+  .gallery {
+    justify-self: end;
+  }
+}

@@ -109,6 +109,53 @@
       "photoAlt": "Pastel-pink vintage-style food truck with an open serving hatch and visible wheels outside a timber-clad building."
     }
   },
+  "FeaturedModels": {
+    "eyebrow": "FEATURED MODELS",
+    "heading": "Explore our models",
+    "description": "Discover a selection of food trailers and food trucks that can be tailored to your concept and business needs.",
+    "temporaryNotice": "Temporary display names. Model information and product photography are pending.",
+    "photoPending": "Photography pending",
+    "viewModel": "View model",
+    "viewAll": "View all models",
+    "models": {
+      "compactTrailer": {
+        "name": "Compact food trailer",
+        "description": "For those exploring a compact food concept on wheels."
+      },
+      "modernTrailer": {
+        "name": "Modern food trailer",
+        "description": "A modern look as a starting point for your food concept."
+      },
+      "retroTruck": {
+        "name": "Retro food truck",
+        "description": "A retro look for a food concept with its own character."
+      },
+      "modernTruck": {
+        "name": "Modern food truck",
+        "description": "A modern look for your mobile food service concept."
+      }
+    }
+  },
+  "HomeCustomization": {
+    "eyebrow": "CUSTOMIZATION",
+    "heading": "Your idea. Your food trailer.",
+    "description": "No two concepts are exactly alike. We help you customize the layout, equipment, and design to create a food trailer that works for your business.",
+    "selectionLabel": "Choose a food trailer view",
+    "views": {
+      "exterior": {
+        "label": "Exterior",
+        "alt": "Design drawing of a purple food trailer with a yellow awning, open serving hatch, two axles, and visible drawbar."
+      },
+      "interior": {
+        "label": "Layout",
+        "alt": "Angled interior drawing of a food trailer with transparent walls showing worktops, a sink, shelves, and cabinets."
+      },
+      "cutaway": {
+        "label": "Technical",
+        "alt": "Transparent design drawing of a purple food trailer with a yellow awning, revealing the kitchen fittings through its walls."
+      }
+    }
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under development",
     "description": "This is a temporary development page. The website is under construction."

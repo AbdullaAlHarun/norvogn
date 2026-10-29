@@ -109,6 +109,53 @@
       "photoAlt": "Pastellrosa foodtruck i vintagestil med åpen serveringsluke og synlige hjul foran en bygning med trekledning."
     }
   },
+  "FeaturedModels": {
+    "eyebrow": "UTVALGTE MODELLER",
+    "heading": "Utforsk våre modeller",
+    "description": "Oppdag et utvalg matvogner og foodtrucks som kan tilpasses ditt konsept og dine behov.",
+    "temporaryNotice": "Midlertidige visningsnavn. Modellinformasjon og produktbilder kommer.",
+    "photoPending": "Produktfoto kommer",
+    "viewModel": "Se modellen",
+    "viewAll": "Se alle modeller",
+    "models": {
+      "compactTrailer": {
+        "name": "Kompakt matvogn",
+        "description": "For deg som vil utforske et kompakt matkonsept på hjul."
+      },
+      "modernTrailer": {
+        "name": "Moderne matvogn",
+        "description": "Et moderne uttrykk som utgangspunkt for ditt matkonsept."
+      },
+      "retroTruck": {
+        "name": "Retro foodtruck",
+        "description": "Et retrouttrykk for deg som ønsker et konsept med særpreg."
+      },
+      "modernTruck": {
+        "name": "Moderne foodtruck",
+        "description": "Et moderne uttrykk for ditt mobile serveringskonsept."
+      }
+    }
+  },
+  "HomeCustomization": {
+    "eyebrow": "TILPASNING",
+    "heading": "Din idé. Din matvogn.",
+    "description": "Ingen konsepter er helt like. Vi hjelper deg med å tilpasse planløsning, utstyr og design, slik at matvognen passer måten du vil jobbe på.",
+    "selectionLabel": "Velg visning av matvognen",
+    "views": {
+      "exterior": {
+        "label": "Utvendig",
+        "alt": "Designtegning av en lilla matvogn med gul markise, åpen serveringsluke, to aksler og synlig drag."
+      },
+      "interior": {
+        "label": "Planløsning",
+        "alt": "Skråstilt interiørtegning av en matvogn med gjennomsiktige vegger som viser arbeidsbenker, vask, hyller og skap."
+      },
+      "cutaway": {
+        "label": "Teknisk",
+        "alt": "Gjennomsiktig designtegning av en lilla matvogn med gul markise som viser kjøkkeninnredningen gjennom vognens vegger."
+      }
+    }
+  },
   "DevelopmentPage": {
     "heading": "Norvogn – under utvikling",
     "description": "Dette er en midlertidig utviklingsside. Nettstedet er under arbeid."

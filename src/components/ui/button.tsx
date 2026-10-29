@@ -17,6 +17,7 @@ export type ButtonProps = ButtonStyleProps &
   Omit<ComponentPropsWithoutRef<"button">, keyof ButtonStyleProps>;
 
 export type ButtonLinkProps = ButtonStyleProps &
+  { hash?: string } &
   Omit<ComponentPropsWithoutRef<"a">, keyof ButtonStyleProps | "href"> &
   (
     | {
@@ -85,6 +86,7 @@ export function ButtonLink({
   arrow = false,
   className,
   href,
+  hash,
   locale,
   external,
   target,
@@ -97,7 +99,7 @@ export function ButtonLink({
   return (
     <a
       {...props}
-      href={destination}
+      href={hash ? `${destination}#${hash}` : destination}
       target={target}
       rel={safeRel}
       className={buttonClassName({ variant, size, className })}
