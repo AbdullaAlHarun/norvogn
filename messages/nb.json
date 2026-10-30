@@ -40,7 +40,59 @@
     "country": "Norge",
     "copyright": "© {year} {companyName}. Alle rettigheter forbeholdt.",
     "legalNavigation": "Juridisk informasjon",
-    "privacyPolicy": "Personvernerklæring"
+    "privacyPolicy": "Personvern"
+  },
+  "Privacy": {
+    "metadata": {
+      "title": "Personvernerklæring | Norvogn",
+      "description": "Les hvordan Norvogn AS behandler personopplysninger ved besøk på nettstedet, henvendelser, tilbud og avtaler, og om rettighetene dine."
+    },
+    "title": "Personvernerklæring",
+    "lastUpdated": "Sist oppdatert:",
+    "date": "30. oktober 2026",
+    "introduction": "Norvogn AS tar personvernet ditt på alvor. Denne personvernerklæringen forklarer hvordan vi behandler personopplysninger når du besøker nettstedet vårt, kontakter oss, ber om et tilbud eller inngår en avtale med oss.",
+    "sections": {
+      "controller": {
+        "heading": "Behandlingsansvarlig",
+        "body": "<p>Norvogn AS er behandlingsansvarlig for personopplysninger som behandles i forbindelse med vår virksomhet.</p><address>{legalName}<br></br>Organisasjonsnummer: {organizationNumber}<br></br>Adresse: {street}, {postalCode} {locality}, Norge<br></br>E-post: <email>post@norvogn.no</email></address><p>Du kan kontakte oss på e-post dersom du har spørsmål om hvordan vi behandler personopplysningene dine.</p>"
+      },
+      "data": {
+        "heading": "Hvilke personopplysninger behandler vi?",
+        "body": "<p>Når du kontakter oss eller ber om et tilbud, kan vi behandle:</p><ul><li>Navn og eventuelt firmanavn</li><li>E-postadresse og telefonnummer</li><li>Opplysninger du oppgir i meldinger og henvendelser</li><li>Ønsker og behov knyttet til matvogn, foodtruck, størrelse, utstyr og tilpasninger</li><li>Opplysninger som er nødvendige for å utarbeide tilbud, inngå avtaler og følge opp bestillinger</li></ul><p>Nettstedet og tjenesteleverandørene som benyttes, kan også behandle tekniske opplysninger som IP-adresse, tidspunkt for forespørsler og nødvendig drifts- og sikkerhetsinformasjon.</p><p>Vi ber deg om ikke å sende sensitive personopplysninger som ikke er nødvendige for henvendelsen.</p>"
+      },
+      "purposes": {
+        "heading": "Formål og behandlingsgrunnlag",
+        "body": "<p>Vi behandler personopplysninger for å:</p><p><strong>Besvare henvendelser:</strong> Vi bruker kontaktopplysningene dine og innholdet i henvendelsen for å svare på spørsmål og følge opp kommunikasjonen. Behandlingsgrunnlaget er normalt vår berettigede interesse i å håndtere relevante henvendelser, jf. GDPR artikkel 6 nr. 1 bokstav f.</p><p><strong>Utarbeide tilbud:</strong> Vi bruker opplysninger om dine behov og ønsket produkt for å vurdere mulige løsninger og utarbeide individuelle tilbud. Behandlingsgrunnlaget kan være GDPR artikkel 6 nr. 1 bokstav b når du ber om tiltak før en eventuell avtale, eller bokstav f når vi følger opp en generell forretningshenvendelse.</p><p><strong>Gjennomføre avtaler:</strong> Dersom du blir kunde, behandler vi nødvendige opplysninger for å administrere bestilling, leveranse og kundekommunikasjon, jf. GDPR artikkel 6 nr. 1 bokstav b der dette gjelder en avtale med deg som privatperson. For kontaktpersoner hos bedriftskunder kan bokstav f være relevant.</p><p><strong>Oppfylle lovpålagte plikter:</strong> Vi oppbevarer nødvendige opplysninger når dette kreves etter blant annet bokførings- og regnskapsregler, jf. GDPR artikkel 6 nr. 1 bokstav c.</p><p><strong>Beskytte og drifte nettstedet:</strong> Nødvendig teknisk behandling kan skje for sikkerhet, feilretting og stabil drift, basert på vår berettigede interesse, jf. GDPR artikkel 6 nr. 1 bokstav f.</p>"
+      },
+      "retention": {
+        "heading": "Hvor lenge lagrer vi opplysningene?",
+        "body": "<p>Vi oppbevarer personopplysninger bare så lenge det er nødvendig for formålet de ble samlet inn for.</p><p>For henvendelser og tilbud som ikke fører til en avtale, er vårt mål å slette eller anonymisere opplysningene senest <strong>12 måneder etter siste relevante kontakt</strong>.</p><p>Opplysninger kan oppbevares lenger ved dokumenterte unntak dersom det er nødvendig for å håndtere en pågående sak, dokumentere rettskrav eller oppfylle lovpålagte plikter.</p><p>Opplysninger knyttet til gjennomførte kjøp, fakturaer og regnskapsdokumentasjon oppbevares i samsvar med gjeldende lovkrav.</p>"
+      },
+      "recipients": {
+        "heading": "Hvem kan motta personopplysningene?",
+        "body": "<p>Personopplysninger kan behandles av leverandører som hjelper oss med nødvendig drift, hosting, e-postkommunikasjon og andre tekniske tjenester.</p><p>Når det er nødvendig for å vurdere eller gjennomføre en bestilling, kan relevante opplysninger om produktønsker og spesifikasjoner deles med produsenter eller andre samarbeidspartnere. Vi begrenser delingen til det som er nødvendig, og deler ikke kundens kontaktopplysninger med produsenter uten et relevant formål og behandlingsgrunnlag.</p><p>Vi selger ikke personopplysningene dine.</p>"
+      },
+      "transfers": {
+        "heading": "Overføring av opplysninger utenfor EØS",
+        "body": "<p>Noen leverandører eller produsenter kan befinne seg utenfor Det europeiske økonomiske samarbeidsområdet (EØS).</p><p>Dersom personopplysninger overføres utenfor EØS, skal vi sørge for at overføringen har et gyldig rettslig grunnlag og nødvendige beskyttelsestiltak etter GDPR. Opplysninger om faktiske mottakerland og overføringsmekanismer må fremgå av den endelige erklæringen når disse er kartlagt.</p>"
+      },
+      "cookies": {
+        "heading": "Informasjonskapsler og tekniske data",
+        "body": "<p>Nettstedet bruker tekniske funksjoner for navigasjon, språkvalg og visning av innhold. Den nåværende applikasjonskoden setter ikke informasjonskapsler og bruker ikke localStorage eller sessionStorage. Språkvalget følger nettadressen og lagres ikke i en informasjonskapsel.</p><p>Vi har ikke implementert analyseverktøy, sporingspiksler, markedsføringsteknologi eller innebygget tredjepartsinnhold.</p><p>Teknisk behandling hos den endelige hostingleverandøren må gjennomgås før publisering. Eventuelle endringer i informasjonskapsler eller lignende teknologier skal beskrives i denne erklæringen.</p><p>Eventuelle analyse- eller markedsføringsteknologier som krever samtykke, skal ikke aktiveres før gyldig samtykke er innhentet.</p>"
+      },
+      "rights": {
+        "heading": "Dine rettigheter",
+        "body": "<p>Etter personvernregelverket kan du, avhengig av situasjonen, ha rett til å:</p><ul><li>Få informasjon om hvordan opplysningene dine behandles</li><li>Be om innsyn i personopplysningene dine</li><li>Få uriktige opplysninger rettet</li><li>Be om sletting av opplysninger</li><li>Be om begrensning av behandlingen</li><li>Protestere mot behandling som bygger på berettiget interesse</li><li>Få utlevert opplysninger i et strukturert format når vilkårene for dataportabilitet er oppfylt</li></ul><p>Du kan kontakte oss på <email>post@norvogn.no</email> for å utøve rettighetene dine.</p>"
+      },
+      "complaints": {
+        "heading": "Klage til Datatilsynet",
+        "body": "<p>Dersom du mener at vi behandler personopplysningene dine i strid med regelverket, kan du klage til Datatilsynet.</p><p>Du finner informasjon på <authority>www.datatilsynet.no</authority>.</p>"
+      },
+      "changes": {
+        "heading": "Endringer i personvernerklæringen",
+        "body": "<p>Vi kan oppdatere denne personvernerklæringen når tjenestene våre, behandlingen av personopplysninger eller relevante regler endres.</p><p>Den nyeste versjonen vil være tilgjengelig på nettstedet vårt, med dato for siste oppdatering.</p>"
+      }
+    }
   },
   "UIPreview": {
     "eyebrow": "Utviklingsvisning",
