@@ -129,6 +129,87 @@
       "link": "Contact us"
     }
   },
+  "Quote": {
+    "metadata": {
+      "title": "Request a quote | Norvogn",
+      "description": "Describe your concept and preferences for a food trailer or food truck as a starting point for an individual quotation from Norvogn."
+    },
+    "introduction": {
+      "eyebrow": "YOUR IDEA. ON WHEELS.",
+      "heading": "Let's shape your idea.",
+      "description": "Tell us what you want to create. Your concept, requirements and preferred solution are the starting point for an individual quotation."
+    }
+  },
+  "QuoteForm": {
+    "requiredHint": "Your name, email and acknowledgement of the Privacy Policy are required. All other fields are optional.",
+    "required": "Required",
+    "sections": {
+      "solution": {
+        "heading": "Choose your solution",
+        "description": "A food trailer, a food truck, or help finding the right solution."
+      },
+      "requirements": {
+        "heading": "Your requirements",
+        "description": "Give us a picture of how you would like to work."
+      },
+      "project": {
+        "heading": "Your project",
+        "description": "Where will your idea take shape, and what else should we know?"
+      },
+      "contact": {
+        "heading": "Contact details",
+        "description": "Details that would allow us to follow up your enquiry."
+      }
+    },
+    "productType": {
+      "label": "Product type",
+      "trailer": "Food trailer",
+      "truck": "Food truck",
+      "unsure": "Not sure yet"
+    },
+    "fields": {
+      "model": "Preferred model",
+      "dimensions": "Preferred dimensions",
+      "concept": "Describe your concept",
+      "region": "Operating city or region",
+      "comments": "Additional requirements or comments",
+      "fullName": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "company": "Company name"
+    },
+    "helpers": {
+      "model": "Have a model in mind? Enter its name, or leave this field blank.",
+      "dimensions": "Share your preferred length, width and height, including the unit of measurement.",
+      "concept": "Tell us about your menu, how you plan to operate and how you will use the unit."
+    },
+    "equipment": {
+      "label": "Equipment preferences",
+      "hint": "Select what you would like to discuss. Available options depend on the model and confirmation from the manufacturer.",
+      "cooking": "Cooking equipment",
+      "refrigeration": "Refrigeration",
+      "water": "Sinks and water systems",
+      "ventilation": "Ventilation and extraction",
+      "storage": "Worktops and storage",
+      "lighting": "Lighting",
+      "branding": "Exterior branding and finishes"
+    },
+    "privacy": {
+      "acknowledgement": "I acknowledge that I have read the Privacy Policy.",
+      "link": "Read the Privacy Policy",
+      "newTab": "(opens in a new tab)"
+    },
+    "errors": {
+      "fullName": "Enter your full name.",
+      "email": "Enter your email address.",
+      "emailInvalid": "Enter a valid email address.",
+      "privacy": "Confirm that you have read the Privacy Policy.",
+      "tooLong": "Use no more than {max} characters."
+    },
+    "submit": "Send quotation request",
+    "submissionNote": "The form is not connected to email yet. Send your enquiry directly using the link below. Your form entries are not included automatically.",
+    "emailAlternative": "Send an email to"
+  },
   "UIPreview": {
     "eyebrow": "Development preview",
     "title": "Shared UI components",

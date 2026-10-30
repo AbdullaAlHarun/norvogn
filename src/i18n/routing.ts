@@ -13,7 +13,7 @@ export const routing = defineRouting({
     "/matvogner": { nb: "/matvogner", en: "/food-trailers" },
     "/foodtrucks": { nb: "/foodtrucks", en: "/food-trucks" },
     "/tilpasning": { nb: "/tilpasning", en: "/customization" },
-    "/be-om-tilbud": { nb: "/be-om-tilbud", en: "/request-a-quote" },
+    "/be-om-tilbud": { nb: "/tilbud", en: "/quote" },
     "/om-oss": { nb: "/om-oss", en: "/about" },
     "/kontakt": { nb: "/kontakt", en: "/contact" },
     "/guider": { nb: "/guider", en: "/guides" },

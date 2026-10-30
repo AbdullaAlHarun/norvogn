@@ -129,6 +129,87 @@
       "link": "Kontakt oss"
     }
   },
+  "Quote": {
+    "metadata": {
+      "title": "Be om tilbud | Norvogn",
+      "description": "Beskriv konseptet ditt og ønsker til matvogn eller foodtruck som utgangspunkt for et individuelt tilbud fra Norvogn."
+    },
+    "introduction": {
+      "eyebrow": "DIN IDÉ. PÅ HJUL.",
+      "heading": "La oss forme ideen din.",
+      "description": "Fortell oss hva du ønsker å skape. Konseptet ditt, behovene dine og ønsket løsning er utgangspunktet for et individuelt tilbud."
+    }
+  },
+  "QuoteForm": {
+    "requiredHint": "Navn, e-post og bekreftelse på at du har lest personvernerklæringen er obligatorisk. Øvrige felt er valgfrie.",
+    "required": "Påkrevd",
+    "sections": {
+      "solution": {
+        "heading": "Velg din løsning",
+        "description": "Matvogn, foodtruck eller hjelp til å finne riktig løsning."
+      },
+      "requirements": {
+        "heading": "Dine behov",
+        "description": "Gi oss et bilde av hvordan du ønsker å jobbe."
+      },
+      "project": {
+        "heading": "Ditt prosjekt",
+        "description": "Hvor skal ideen din ta form, og hva mer bør vi vite?"
+      },
+      "contact": {
+        "heading": "Kontaktinformasjon",
+        "description": "Opplysninger som gjør det mulig å følge opp henvendelsen din."
+      }
+    },
+    "productType": {
+      "label": "Type enhet",
+      "trailer": "Matvogn",
+      "truck": "Foodtruck",
+      "unsure": "Ikke sikker ennå"
+    },
+    "fields": {
+      "model": "Ønsket modell",
+      "dimensions": "Ønskede mål",
+      "concept": "Beskriv konseptet ditt",
+      "region": "By eller region for drift",
+      "comments": "Andre ønsker eller kommentarer",
+      "fullName": "Fullt navn",
+      "email": "E-post",
+      "phone": "Telefon",
+      "company": "Firmanavn"
+    },
+    "helpers": {
+      "model": "Har du en modell i tankene? Skriv navnet her, eller la feltet stå tomt.",
+      "dimensions": "Oppgi gjerne lengde, bredde og høyde. Ta med måleenhet.",
+      "concept": "Fortell gjerne om menyen, driftsformen og hvordan du vil bruke enheten."
+    },
+    "equipment": {
+      "label": "Ønsker til utstyr",
+      "hint": "Velg det du vil diskutere med oss. Tilgjengelige løsninger avhenger av modellen og produsentens bekreftelse.",
+      "cooking": "Matlagingsutstyr",
+      "refrigeration": "Kjøling",
+      "water": "Vasker og vannsystemer",
+      "ventilation": "Ventilasjon og avtrekk",
+      "storage": "Arbeidsflater og oppbevaring",
+      "lighting": "Belysning",
+      "branding": "Utvendig profilering og finish"
+    },
+    "privacy": {
+      "acknowledgement": "Jeg bekrefter at jeg har lest personvernerklæringen.",
+      "link": "Les personvernerklæringen",
+      "newTab": "(åpnes i en ny fane)"
+    },
+    "errors": {
+      "fullName": "Skriv inn fullt navn.",
+      "email": "Skriv inn e-postadressen din.",
+      "emailInvalid": "Skriv inn en gyldig e-postadresse.",
+      "privacy": "Bekreft at du har lest personvernerklæringen.",
+      "tooLong": "Bruk maksimalt {max} tegn."
+    },
+    "submit": "Send tilbudsforespørsel",
+    "submissionNote": "Skjemaet er ikke koblet til e-post ennå. Send forespørselen direkte via lenken nedenfor. Det du fyller inn her, tas ikke automatisk med i e-posten.",
+    "emailAlternative": "Send en e-post til"
+  },
   "UIPreview": {
     "eyebrow": "Utviklingsvisning",
     "title": "Felles UI-komponenter",
