@@ -94,6 +94,41 @@
       }
     }
   },
+  "FAQ": {
+    "metadata": {
+      "title": "Vanlige spørsmål | Norvogn",
+      "description": "Svar på vanlige spørsmål om matvogner, foodtrucks, tilpasning, tilbud, bestilling og levering hos Norvogn."
+    },
+    "introduction": {
+      "eyebrow": "SPØRSMÅL OG SVAR",
+      "heading": "Vanlige spørsmål.",
+      "description": "Her finner du svar om matvogner, foodtrucks, tilpasning og veien fra idé til bestilling."
+    },
+    "groups": {
+      "choice": {
+        "heading": "Valg og tilpasning",
+        "description": "Modeller, planløsning og utstyr."
+      },
+      "process": {
+        "heading": "Tilbud og bestilling",
+        "description": "Henvendelse, produksjon og levering."
+      }
+    },
+    "items": {
+      "comparison": {
+        "question": "Hva er forskjellen på en matvogn og en foodtruck?"
+      },
+      "preparation": {
+        "question": "Hva bør jeg ha klart før jeg kontakter dere?",
+        "answer": "Beskriv matkonseptet ditt, hvor enheten skal brukes, ønsket størrelse og hvor mange som skal jobbe samtidig. Del også ønsker til kjøkkenutstyr, oppbevaring og arbeidsflyt."
+      }
+    },
+    "contact": {
+      "heading": "Lurer du på noe mer?",
+      "description": "Fortell oss om konseptet ditt, så tar vi dialogen videre.",
+      "link": "Kontakt oss"
+    }
+  },
   "UIPreview": {
     "eyebrow": "Utviklingsvisning",
     "title": "Felles UI-komponenter",

@@ -94,6 +94,41 @@
       }
     }
   },
+  "FAQ": {
+    "metadata": {
+      "title": "Frequently asked questions | Norvogn",
+      "description": "Answers to common questions about food trailers, food trucks, customization, quotations, ordering and delivery at Norvogn."
+    },
+    "introduction": {
+      "eyebrow": "QUESTIONS & ANSWERS",
+      "heading": "Frequently asked questions.",
+      "description": "Find answers about food trailers, food trucks, customization, and the steps from your idea to an order."
+    },
+    "groups": {
+      "choice": {
+        "heading": "Choice and customization",
+        "description": "Models, layout and equipment."
+      },
+      "process": {
+        "heading": "Quotations and ordering",
+        "description": "Enquiries, manufacturing and delivery."
+      }
+    },
+    "items": {
+      "comparison": {
+        "question": "What is the difference between a food trailer and a food truck?"
+      },
+      "preparation": {
+        "question": "What should I prepare before contacting you?",
+        "answer": "Describe your food concept, where the unit will be used, your preferred dimensions and how many people will work at the same time. Also share your preferences for kitchen equipment, storage and workflow."
+      }
+    },
+    "contact": {
+      "heading": "Still have questions?",
+      "description": "Tell us about your concept and we can discuss it together.",
+      "link": "Contact us"
+    }
+  },
   "UIPreview": {
     "eyebrow": "Development preview",
     "title": "Shared UI components",
