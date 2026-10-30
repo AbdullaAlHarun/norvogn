@@ -12,6 +12,7 @@ type FooterNavigationProps = {
   items: ReadonlyArray<{
     href: keyof typeof routing.pathnames;
     label: string;
+    hash?: string;
   }>;
 };
 
@@ -20,9 +21,9 @@ function FooterNavigation({ locale, heading, items }: FooterNavigationProps) {
     <nav aria-label={heading}>
       <h2 className={styles.heading}>{heading}</h2>
       <ul className={styles.links}>
-        {items.map(({ href, label }) => (
+        {items.map(({ href, label, hash }) => (
           <li key={href}>
-            <a href={getPathname({ locale, href })}>{label}</a>
+            <a href={`${getPathname({ locale, href })}${hash ? `#${hash}` : ""}`}>{label}</a>
           </li>
         ))}
       </ul>
@@ -40,7 +41,7 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
   const services = [
     { href: "/matvogner", label: t("foodTrailers") },
     { href: "/foodtrucks", label: t("foodTrucks") },
-    { href: "/tilpasning", label: t("customization") },
+    { href: "/", hash: "home-customization-title", label: t("customization") },
     { href: "/be-om-tilbud", label: t("requestQuote") },
   ] as const;
   const companyLinks = [

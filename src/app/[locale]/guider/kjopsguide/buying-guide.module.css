@@ -1,0 +1,361 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(32px, 4vw, 56px) 0;
+  border-bottom: 1px solid var(--color-stone);
+}
+
+.inner,
+.choiceLayout,
+.planningLayout,
+.kitchenLayout,
+.followUpLayout {
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.heroHeading {
+  max-width: 34rem;
+}
+
+.hero .heroHeading h1 {
+  max-width: 21ch;
+  font-size: clamp(2.5rem, 1rem + 3vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+}
+
+.heroHeading h1 + p {
+  max-width: 32rem;
+  font-size: clamp(1rem, 0.875rem + 0.3vw, 1.125rem);
+  line-height: 1.7;
+}
+
+.heroMedia {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  margin-top: 28px;
+}
+
+.heroImage {
+  object-fit: cover;
+  object-position: 80% 60%;
+}
+
+.choice {
+  padding-block: 28px;
+  border-bottom: 1px solid var(--color-stone);
+}
+
+.choiceLayout,
+.planningLayout,
+.kitchenLayout,
+.followUpLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 28px;
+}
+
+.choiceHeading h2 {
+  font-size: clamp(1.5rem, 1rem + 1vw, 1.875rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.choiceHeading h2 + p {
+  max-width: 44ch;
+  margin-top: 12px;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.choiceContent {
+  min-width: 0;
+}
+
+.choiceOptions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.choiceOptions h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.choiceOptions p,
+.choiceNote {
+  margin: 0;
+  color: var(--ui-muted);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.choiceNote {
+  margin-top: 16px;
+  max-width: 85ch;
+}
+
+.planning,
+.kitchen {
+  padding-block: clamp(32px, 3vw, 48px);
+}
+
+.stageHeading h2 {
+  max-width: 22ch;
+  font-size: clamp(1.875rem, 1rem + 2vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+.stageHeading h2 + p {
+  max-width: 48ch;
+  font-size: clamp(1rem, 0.875rem + 0.25vw, 1.125rem);
+  line-height: 1.7;
+}
+
+.accentNote {
+  max-width: 54ch;
+  margin: 24px 0 0;
+  padding-inline-start: 16px;
+  border-inline-start: 2px solid var(--color-copper);
+  color: var(--ui-muted);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.planningGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.itemNumber {
+  display: block;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--color-copper);
+  color: color-mix(in srgb, var(--color-copper) 65%, var(--color-charcoal));
+  font-size: 1rem;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+
+.planningGrid h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+
+.planningGrid p {
+  margin: 0;
+  color: var(--ui-muted);
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.kitchenItems {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kitchenCard {
+  min-width: 0;
+  background: var(--color-warm-white);
+}
+
+.cardMedia {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: color-mix(in srgb, var(--color-stone) 85%, var(--color-charcoal));
+}
+
+.cardImage {
+  object-fit: cover;
+  object-position: 50% 45%;
+}
+
+.cookingPhoto {
+  transform: scale(3.2);
+  transform-origin: 82% 48%;
+}
+
+.waterIllustration {
+  transform: scale(2.3);
+  transform-origin: 42% 60%;
+}
+
+.ventilationPhoto {
+  transform: scale(3.8);
+  transform-origin: 60% 40%;
+}
+
+.worktopsPhoto {
+  transform: scale(3.5);
+  transform-origin: 49% 59%;
+}
+
+.exteriorPhoto {
+  object-position: 80% 50%;
+  transform: scale(2.4);
+  transform-origin: 110% 45%;
+}
+
+.electricalPhoto {
+  transform: scale(4.2);
+  transform-origin: 43% 35%;
+}
+
+.photoPending {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  margin: 0;
+  padding: 16px;
+  color: var(--color-charcoal);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.mediaLabel {
+  position: absolute;
+  inset-inline-start: 8px;
+  bottom: 8px;
+  max-width: calc(100% - 16px);
+  padding: 3px 6px;
+  background: var(--color-warm-white);
+  color: var(--color-charcoal);
+  font-size: 0.6875rem;
+  line-height: 1.5;
+}
+
+.cardCopy {
+  padding: 14px;
+}
+
+.cardCopy h3 {
+  margin: 0 0 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+
+.cardCopy p {
+  margin: 0;
+  color: var(--ui-muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.followUp {
+  padding-block: clamp(28px, 3vw, 40px);
+}
+
+.followUpLayout {
+  padding-top: 24px;
+  border-top: 1px solid var(--color-stone);
+}
+
+.followUpHeading h2 {
+  max-width: 25ch;
+  font-size: clamp(1.5rem, 1rem + 1vw, 2rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.followUpDescription {
+  max-width: 65ch;
+  margin: 0;
+  color: var(--ui-muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+@media (min-width: 560px) {
+  .choiceOptions,
+  .planningGrid,
+  .kitchenItems {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .planningGrid,
+  .kitchenItems {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .followUpLayout {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: 48px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding-block: clamp(40px, 4vw, 64px);
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(90deg, var(--color-warm-white) 0%, var(--color-warm-white) 45%, rgb(247 245 241 / 96%) 49%, rgb(247 245 241 / 0%) 68%);
+    pointer-events: none;
+  }
+
+  .heroMedia {
+    position: absolute;
+    z-index: -2;
+    inset-block: 0;
+    inset-inline-end: 0;
+    width: 72%;
+    margin: 0;
+    aspect-ratio: auto;
+  }
+
+  .heroImage {
+    object-position: 50% 60%;
+  }
+
+  .choiceLayout {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: 48px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .planningLayout {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: clamp(40px, 4vw, 64px);
+  }
+
+  .kitchenLayout {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    column-gap: 40px;
+  }
+}

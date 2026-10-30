@@ -8,6 +8,7 @@
     "foodTrailers": "Matvogner",
     "foodTrucks": "Foodtrucks",
     "customization": "Tilpasning",
+    "buyingGuide": "Kjøpsguide",
     "about": "Om oss",
     "contact": "Kontakt",
     "requestQuote": "Be om tilbud",
@@ -288,6 +289,122 @@
       "emailInvalid": "Skriv inn en gyldig e-postadresse.",
       "message": "Skriv en melding.",
       "consent": "Du må samtykke til at vi bruker opplysningene for å svare på henvendelsen."
+    }
+  },
+  "BuyingGuide": {
+    "metadata": {
+      "title": "Kjøpsguide | Norvogn",
+      "description": "Utforsk forskjellene mellom matvogner og foodtrucks, og hva du bør tenke gjennom når du velger en løsning for ditt matkonsept."
+    },
+    "introduction": {
+      "eyebrow": "KJØPSGUIDE",
+      "heading": "Fra idé til din egen matvogn.",
+      "description": "Å velge riktig matvogn eller foodtruck handler om mer enn utseende. Vi hjelper deg med å utforske løsninger som passer konseptet ditt, fra planløsning og utstyr til en individuell tilbudsprosess.",
+      "imageAlt": "Svart matvogn med åpen serveringsluke ved en moderne bygning i betong og tre, med utsikt mot en fjord."
+    },
+    "comparison": {
+      "heading": "Matvogn eller foodtruck?",
+      "trailer": {
+        "heading": "Matvogn",
+        "description": "En matvogn er en tilhenger som krever et egnet trekkjøretøy. Arbeidsplassen er i selve vognen.",
+        "consideration": "Tenk gjennom hvordan vognen skal flyttes, hvor den skal brukes, og hvordan den passer inn i den daglige driften.",
+        "imageAlt": "Matvogn i blankt rustfritt stål med åpen serveringsluke og to aksler utenfor en moderne industribygning."
+      },
+      "truck": {
+        "heading": "Foodtruck",
+        "description": "En foodtruck er et motorisert kjøretøy med en integrert arbeidsplass. Kjøretøy og matkonsept samles i én enhet.",
+        "consideration": "Tenk gjennom hvordan kjøring, parkering og servering skal fungere i den daglige driften.",
+        "imageAlt": "Rosa foodtruck i retrostil med førerhus, åpen serveringsluke og synlige hjul foran en bygning med trekledning."
+      },
+      "customization": "Begge løsninger kan tilpasses, avhengig av modellen og hvilke muligheter produsenten kan bekrefte. Planløsning, utstyr og utvendig design kan inngå i dialogen.",
+      "suitability": "Hva som passer best, avhenger av hvordan du vil drive virksomheten, hvor enheten skal brukes, og hvilke krav og behov du har."
+    },
+    "stage02": {
+      "label": "STEG 02",
+      "heading": "Planlegg størrelse og planløsning.",
+      "description": "Start med hvordan du vil jobbe. Ønsket størrelse, bemanning og driftssted gir et utgangspunkt for planløsningen vi kan diskutere med produsenten.",
+      "items": {
+        "dimensions": {
+          "heading": "Ønsket størrelse",
+          "description": "Del ønsket lengde, bredde og høyde på matvognen eller foodtrucken. Det gir grunnlag for valg av modell og fordeling av plass."
+        },
+        "workspace": {
+          "heading": "Arbeidsplass og bemanning",
+          "description": "Hvor mange skal jobbe samtidig, og med hvilke oppgaver? Det påvirker plass til arbeidsstasjoner og bevegelse."
+        },
+        "access": {
+          "heading": "Serveringsluker og dører",
+          "description": "Plassering av serveringsluker og dører må ses i sammenheng med kundebetjening, personalets adkomst og arbeidsflyten."
+        },
+        "storage": {
+          "heading": "Oppbevaring og tilberedning",
+          "description": "Beskriv behov for råvarer, emballasje og forberedelser. Vi ser på balansen mellom oppbevaring, arbeidsflater og utstyr."
+        },
+        "location": {
+          "heading": "Driftssted og mobilitet",
+          "description": "Hvor skal enheten brukes, hvor mye plass er tilgjengelig, og hvor ofte skal den flyttes? Det påvirker aktuelle størrelser og planløsninger."
+        }
+      },
+      "configuration": "Disse valgene ses i sammenheng når vi diskuterer et forslag til konfigurasjon. Løsningen må tilpasses den aktuelle modellen og avklares med produsenten."
+    },
+    "stage03": {
+      "label": "STEG 03",
+      "heading": "Tilpass kjøkkenet ditt.",
+      "description": "Ta utgangspunkt i menyen og måten du vil jobbe på. Vi går gjennom ønsker til utstyr, innredning og utvendig uttrykk som grunnlag for dialogen med produsenten.",
+      "confirmation": "Tilpasningsmulighetene avhenger av valgt modell og produsentens bekreftelse. Punktene nedenfor er temaer for dialog, ikke en oversikt over standardutstyr.",
+      "items": {
+        "cooking": {
+          "heading": "Matlaging og kjøling",
+          "description": "Diskuter koke-, steke- og kjøleutstyr ut fra menyen, oppbevaringsbehovet, tilgjengelig plass og arbeidsflyten.",
+          "imageAlt": "Utsnitt av kjøkkenområdet med utstyr og arbeidsbenk inne i en matvogn."
+        },
+        "water": {
+          "heading": "Vasker og vannsystemer",
+          "description": "Planlegg for håndvask, oppvask og vann til tilberedning. Vi diskuterer muligheter for vasker og vannsystemer med produsenten.",
+          "imageAlt": "Utsnitt av en designillustrasjon som viser vask og arbeidsbenker i en matvogn."
+        },
+        "ventilation": {
+          "heading": "Ventilasjon og avtrekk",
+          "description": "Matlagingen og ønsket utstyr er utgangspunktet for å avklare muligheter for ventilasjon og avtrekk med produsenten.",
+          "imageAlt": "Utsnitt av en avtrekkshette i rustfritt stål inne i en matvogn."
+        },
+        "worktops": {
+          "heading": "Arbeidsflater og oppbevaring",
+          "description": "Diskuter arbeidsbenker i rustfritt stål, skap og hyller. Plasseringen ses i sammenheng med arbeidsflyten og resten av kjøkkenet.",
+          "imageAlt": "Utsnitt av arbeidsflaten ved serveringsluken i en matvogn."
+        },
+        "electrical": {
+          "heading": "Elektriske systemer og belysning",
+          "description": "Beskriv strømbehovet til utstyret og hvor du ønsker arbeidslys. Mulighetene avklares for den aktuelle modellen og konfigurasjonen.",
+          "imageAlt": "Pendellampe over arbeidsområdet inne i en matvogn."
+        },
+        "exterior": {
+          "heading": "Utvendig finish og profilering",
+          "description": "Diskuter farger, overflater, logo og grafikk. Utvendige tilpasningsmuligheter bekreftes for den valgte modellen.",
+          "imageAlt": "Utsnitt av en svart matvogn som viser utvendig finish og detaljer ved serveringsluken."
+        }
+      },
+      "photoPending": "Detaljfoto kommer",
+      "illustrationLabel": "Designillustrasjon"
+    },
+    "stage01": {
+      "label": "STEG 01",
+      "heading": "Velg din løsning."
+    },
+    "stage04": {
+      "label": "STEG 04",
+      "heading": "Motta ditt individuelle tilbud.",
+      "description": "Når konsept, modell og ønskede tilpasninger er avklart, utarbeider Norvogn et individuelt tilbud. Vi går gjennom forslaget og de foreslåtte spesifikasjonene med deg."
+    },
+    "stage05": {
+      "label": "STEG 05",
+      "heading": "Gå gjennom tegninger og spesifikasjoner.",
+      "description": "Gå gjennom tilgjengelige tegninger, planløsning og foreslåtte spesifikasjoner sammen med oss. Eventuelle endringer og hva som skal inngå, avklares med produsenten før bestillingen bekreftes."
+    },
+    "stage06": {
+      "label": "STEG 06",
+      "heading": "Produksjon og levering.",
+      "description": "Etter at bestilling og spesifikasjoner er avklart, følger Norvogn opp dialogen med produsenten om produksjon og levering. Leveringsdetaljer og tidsrammer avklares for den enkelte bestilling."
     }
   },
   "DevelopmentPage": {

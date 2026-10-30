@@ -8,6 +8,7 @@
     "foodTrailers": "Food trailers",
     "foodTrucks": "Food trucks",
     "customization": "Customization",
+    "buyingGuide": "Buying Guide",
     "about": "About us",
     "contact": "Contact",
     "requestQuote": "Request a quote",
@@ -288,6 +289,122 @@
       "emailInvalid": "Enter a valid email address.",
       "message": "Enter a message.",
       "consent": "Please consent to us using your information to respond to your enquiry."
+    }
+  },
+  "BuyingGuide": {
+    "metadata": {
+      "title": "Buying guide | Norvogn",
+      "description": "Explore the differences between food trailers and food trucks, and what to consider when choosing a solution for your food concept."
+    },
+    "introduction": {
+      "eyebrow": "BUYING GUIDE",
+      "heading": "From idea to your own mobile food business.",
+      "description": "Choosing the right food trailer or food truck is about more than appearance. We help you explore solutions for your concept, from layout and equipment to an individual quotation.",
+      "imageAlt": "Black food trailer with an open serving hatch beside a modern concrete and timber building overlooking a fjord."
+    },
+    "comparison": {
+      "heading": "Food trailer or food truck?",
+      "trailer": {
+        "heading": "Food trailer",
+        "description": "A food trailer is a towable unit that requires an appropriate towing vehicle. The workspace is inside the trailer.",
+        "consideration": "Consider how the trailer will be moved, where it will be used, and how it fits into your day-to-day operation.",
+        "imageAlt": "Polished stainless-steel food trailer with an open serving hatch and two axles outside a modern industrial building."
+      },
+      "truck": {
+        "heading": "Food truck",
+        "description": "A food truck is a motorized vehicle with an integrated workspace. The vehicle and food concept come together in one unit.",
+        "consideration": "Consider how driving, parking, and serving customers will work in your day-to-day operation.",
+        "imageAlt": "Pink retro-style food truck with a cab, an open serving hatch, and visible wheels outside a timber-clad building."
+      },
+      "customization": "Both solutions can be customized, depending on the model and the options the manufacturer can confirm. Layout, equipment, and exterior design can be discussed.",
+      "suitability": "The right choice depends on how you plan to operate, where the unit will be used, and your specific requirements and needs."
+    },
+    "stage02": {
+      "label": "STAGE 02",
+      "heading": "Plan your dimensions and layout.",
+      "description": "Start with how you plan to work. Your preferred dimensions, staffing, and operating location provide a starting point for the layout we can discuss with the manufacturer.",
+      "items": {
+        "dimensions": {
+          "heading": "Preferred dimensions",
+          "description": "Share your preferred length, width, and height for the trailer or truck. These guide model selection and how the space could be allocated."
+        },
+        "workspace": {
+          "heading": "Workspace and staffing",
+          "description": "How many people will work at the same time, and on which tasks? This affects space for workstations and movement."
+        },
+        "access": {
+          "heading": "Serving windows and access doors",
+          "description": "Plan serving windows and doors around customer service, staff access, and workflow to make good use of the available space."
+        },
+        "storage": {
+          "heading": "Storage and preparation",
+          "description": "Describe your needs for ingredients, packaging, and preparation. We consider the balance between storage, work surfaces, and equipment."
+        },
+        "location": {
+          "heading": "Operating location and mobility",
+          "description": "Where will the unit be used, how much space is available, and how often will it move? These influence the dimensions and layouts to explore."
+        }
+      },
+      "configuration": "We consider these choices together when discussing a proposed configuration. The solution needs to suit the selected model and be confirmed with the manufacturer."
+    },
+    "stage03": {
+      "label": "STAGE 03",
+      "heading": "Customize your kitchen.",
+      "description": "Start with your menu and how you plan to work. We discuss your preferences for equipment, interior fittings, and exterior design as a basis for the conversation with the manufacturer.",
+      "confirmation": "Customization options depend on the selected model and manufacturer confirmation. The topics below are for discussion and do not describe standard equipment.",
+      "items": {
+        "cooking": {
+          "heading": "Cooking and refrigeration",
+          "description": "Discuss cooking and refrigeration equipment around your menu, storage needs, available space, and workflow.",
+          "imageAlt": "Detail of the kitchen area with equipment and a work surface inside a food trailer."
+        },
+        "water": {
+          "heading": "Sinks and water systems",
+          "description": "Plan for handwashing, washing up, and water for preparation. We discuss sink and water-system options with the manufacturer.",
+          "imageAlt": "Detail of a design illustration showing a sink and worktops inside a food trailer."
+        },
+        "ventilation": {
+          "heading": "Ventilation and extraction",
+          "description": "Your cooking methods and preferred equipment guide the discussion of ventilation and extraction options with the manufacturer.",
+          "imageAlt": "Detail of a stainless-steel extraction hood inside a food trailer."
+        },
+        "worktops": {
+          "heading": "Worktops and storage",
+          "description": "Discuss stainless-steel worktops, cabinets, and shelving. Their placement is considered alongside workflow and the rest of the kitchen.",
+          "imageAlt": "Detail of the work surface at the serving hatch of a food trailer."
+        },
+        "electrical": {
+          "heading": "Electrical systems and lighting",
+          "description": "Describe power needs for your equipment and where you need task lighting. System options depend on the model and configuration.",
+          "imageAlt": "Pendant light above the workspace inside a food trailer."
+        },
+        "exterior": {
+          "heading": "Exterior finishes and branding",
+          "description": "Discuss colours, finishes, logos, and graphics. Available exterior customization options are confirmed for the selected model.",
+          "imageAlt": "Detail of a black food trailer showing exterior finishes and the edge of the serving hatch."
+        }
+      },
+      "photoPending": "Detail photo pending",
+      "illustrationLabel": "Design illustration"
+    },
+    "stage01": {
+      "label": "STAGE 01",
+      "heading": "Choose your solution."
+    },
+    "stage04": {
+      "label": "STAGE 04",
+      "heading": "Receive your individual quotation.",
+      "description": "Once your concept, model, and preferred customization are clarified, Norvogn prepares an individual quotation. We review the proposal and suggested specifications with you."
+    },
+    "stage05": {
+      "label": "STAGE 05",
+      "heading": "Review drawings and specifications.",
+      "description": "Review the available drawings, layout, and proposed specifications with us. Any changes and what is included are clarified with the manufacturer before the order is confirmed."
+    },
+    "stage06": {
+      "label": "STAGE 06",
+      "heading": "Production and delivery.",
+      "description": "Once the order and specifications are agreed, Norvogn coordinates communication with the manufacturer about production and delivery. Delivery details and timelines are clarified for each specific order."
     }
   },
   "DevelopmentPage": {

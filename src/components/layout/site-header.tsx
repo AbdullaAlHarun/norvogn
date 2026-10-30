@@ -28,7 +28,7 @@ export async function SiteHeader({ locale }: { locale: Locale }) {
   const items = [
     { href: "/matvogner", label: t("foodTrailers") },
     { href: "/foodtrucks", label: t("foodTrucks") },
-    { href: "/tilpasning", label: t("customization") },
+    { href: "/guider/kjopsguide", label: t("buyingGuide") },
     { href: "/om-oss", label: t("about") },
     { href: "/kontakt", label: t("contact") },
   ] as const;
