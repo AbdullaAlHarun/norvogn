@@ -15,9 +15,10 @@ const temporaryDestination = {
 export async function FeaturedModels() {
   const locale = await getLocale();
   const t = await getTranslations("FeaturedModels");
+  const categories = await getTranslations("ProductCategories");
 
   return (
-    <Section background="warm" spacing="compact" aria-labelledby="featured-models-title">
+    <Section background="warm" spacing="compact" className={styles.section} aria-labelledby="featured-models-title">
       <Container>
         <SectionHeading
           id="featured-models-title"
@@ -29,31 +30,34 @@ export async function FeaturedModels() {
         <p className={styles.notice}>{t("temporaryNotice")}</p>
 
         <div className={styles.grid}>
-          {featuredModels.map(({ id }) => (
+          {featuredModels.map(({ id, category }) => (
             <article key={id} className={styles.model} aria-labelledby={`featured-${id}-title`}>
               <div className={styles.media}>
                 <div className={styles.placeholder}>{t("photoPending")}</div>
               </div>
-              <h3 id={`featured-${id}-title`} className={styles.title}>
-                {t(`models.${id}.name`)}
-              </h3>
-              <p className={styles.description}>{t(`models.${id}.description`)}</p>
-              <ButtonLink
-                {...temporaryDestination}
-                locale={locale}
-                variant="text"
-                arrow
-                className={styles.link}
-                aria-labelledby={`featured-${id}-link featured-${id}-title`}
-              >
-                <span id={`featured-${id}-link`}>{t("viewModel")}</span>
-              </ButtonLink>
+              <div className={styles.content}>
+                <p className={styles.category}>{categories(`${category}.title`)}</p>
+                <h3 id={`featured-${id}-title`} className={styles.title}>
+                  {t(`models.${id}.name`)}
+                </h3>
+                <p className={styles.description}>{t(`models.${id}.description`)}</p>
+                <ButtonLink
+                  {...temporaryDestination}
+                  locale={locale}
+                  variant="text"
+                  arrow
+                  className={styles.link}
+                  aria-labelledby={`featured-${id}-link featured-${id}-title`}
+                >
+                  <span id={`featured-${id}-link`}>{t("viewModel")}</span>
+                </ButtonLink>
+              </div>
             </article>
           ))}
         </div>
 
         <div className={styles.footer}>
-          <ButtonLink {...temporaryDestination} locale={locale} variant="text" arrow className={styles.link}>
+          <ButtonLink {...temporaryDestination} locale={locale} variant="secondary" arrow className={styles.viewAll}>
             {t("viewAll")}
           </ButtonLink>
         </div>

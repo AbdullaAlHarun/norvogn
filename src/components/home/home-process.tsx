@@ -39,9 +39,9 @@ export async function HomeProcess() {
   const t = await getTranslations("HomeProcess");
 
   return (
-    <Section background="warm" aria-labelledby="home-process-title">
+    <Section background="warm" spacing="compact" className={styles.section} aria-labelledby="home-process-title">
       <Container>
-        <div className={styles.inner}>
+        <div>
           <SectionHeading
             id="home-process-title"
             eyebrow={t("eyebrow")}

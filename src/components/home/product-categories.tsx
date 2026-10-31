@@ -16,7 +16,7 @@ export async function ProductCategories() {
   const t = await getTranslations("ProductCategories");
 
   return (
-    <Section background="warm" spacing="compact" aria-labelledby="product-categories-title">
+    <Section background="warm" spacing="compact" className={styles.section} aria-labelledby="product-categories-title">
       <Container>
         <SectionHeading
           id="product-categories-title"
@@ -37,11 +37,12 @@ export async function ProductCategories() {
                   src={image}
                   alt={t(`${key}.photoAlt`)}
                   fill
-                  sizes="(min-width: 1600px) 728px, (min-width: 800px) 45.5vw, (min-width: 768px) calc(47vw - 12px), (min-width: 667px) 94vw, calc(100vw - 40px)"
+                  sizes="(min-width: 1600px) 293px, (min-width: 1024px) 18vw, (min-width: 768px) 46vw, calc(100vw - 40px)"
                   className={styles.image}
                 />
               </div>
               <div className={styles.content}>
+                <p className={styles.label}>{t(`${key}.label`)}</p>
                 <h3 id={`category-${key}-title`} className={styles.title}>
                   {t(`${key}.title`)}
                 </h3>

@@ -266,12 +266,14 @@
     "heading": "Finn løsningen som passer deg",
     "introduction": "Enten du trenger en fleksibel matvogn eller en fullt utstyrt foodtruck, hjelper vi deg med å finne en løsning tilpasset ditt konsept.",
     "foodTrailers": {
+      "label": "På tilhenger",
       "title": "Matvogner",
       "description": "Fleksible matvogner tilpasset ditt konsept. Skap et funksjonelt kjøkken på hjul, bygget for din virksomhet.",
       "link": "Utforsk matvogner",
       "photoAlt": "Matvogn i blankt rustfritt stål med åpen serveringsluke og synlige hjul foran en moderne bygning."
     },
     "foodTrucks": {
+      "label": "Med motor",
       "title": "Foodtrucks",
       "description": "Kjøretøy og kjøkken i én løsning. Utforsk foodtrucks som kombinerer mobilitet, funksjonalitet og ditt unike konsept.",
       "link": "Utforsk foodtrucks",
@@ -306,6 +308,7 @@
     }
   },
   "HomeCustomization": {
+    "exploreCustomization": "Utforsk tilpasning",
     "eyebrow": "TILPASNING",
     "heading": "Din idé. Din matvogn.",
     "description": "Ingen konsepter er helt like. Vi hjelper deg med å tilpasse planløsning, utstyr og design, slik at matvognen passer måten du vil jobbe på.",
@@ -386,7 +389,7 @@
     "contact": {
       "heading": "Har du en idé? La oss snakke.",
       "button": "Kontakt oss",
-      "notice": "Kontaktsiden er under utvikling og er ikke tilgjengelig ennå."
+      "notice": "Fortell oss om ideen din. Vi hjelper deg med å utforske løsninger som passer konseptet ditt."
     }
   },
   "Contact": {

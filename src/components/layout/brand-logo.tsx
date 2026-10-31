@@ -7,9 +7,11 @@ type BrandLogoProps = {
   variant?: "dark" | "light";
 };
 
+const slogan = "DIN IDÉ. PÅ HJUL.";
+
 export function BrandLogo({ label, variant = "dark" }: BrandLogoProps) {
   return (
-    <Link href="/" aria-label={label} className={styles.brand} prefetch={false}>
+    <Link href="/" aria-label={`${label} – ${slogan}`} className={styles.brand} prefetch={false}>
       <Image
         src={`/brand/norvogn-${variant}.svg`}
         alt="Norvogn"
@@ -19,6 +21,7 @@ export function BrandLogo({ label, variant = "dark" }: BrandLogoProps) {
         unoptimized
         loading="eager"
       />
+      <span className={styles.slogan} lang="nb">{slogan}</span>
     </Link>
   );
 }

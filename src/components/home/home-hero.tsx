@@ -18,21 +18,21 @@ export async function HomeHero() {
       className={styles.hero}
     >
       <Container className={styles.stage}>
-        <SectionHeading
-          as="h1"
-          id="home-hero-title"
-          eyebrow={t("eyebrow")}
-          title={t("headline")}
-          className={styles.intro}
-        />
+        <div className={styles.content}>
+          <SectionHeading
+            as="h1"
+            id="home-hero-title"
+            eyebrow={t("eyebrow")}
+            title={t("headline")}
+            className={styles.intro}
+          />
 
-        <div className={styles.copy}>
           <p className={styles.description}>{t("description")}</p>
           <div className={styles.actions}>
             <ButtonLink href="/be-om-tilbud" locale={locale} arrow>
               {t("requestQuote")}
             </ButtonLink>
-            <ButtonLink href="/matvogner" locale={locale} variant="text">
+            <ButtonLink href="/matvogner" locale={locale} variant="secondary" arrow>
               {t("exploreTrailers")}
             </ButtonLink>
           </div>
@@ -44,7 +44,7 @@ export async function HomeHero() {
             alt={t("photoAlt")}
             width={1586}
             height={992}
-            sizes="(min-width: 1600px) 868px, (min-width: 1024px) calc(54.833vw - 10px), (min-width: 667px) 94vw, calc(100vw - 40px)"
+            sizes="(min-width: 1024px) 66vw, 100vw"
             preload
             className={styles.image}
           />

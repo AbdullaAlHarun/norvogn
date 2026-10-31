@@ -20,7 +20,7 @@ export async function HomeQuoteCta() {
             description={t("description")}
             className={styles.heading}
           />
-          <ButtonLink href="/be-om-tilbud" locale={locale} className={styles.button}>
+          <ButtonLink href="/be-om-tilbud" locale={locale} arrow className={styles.button}>
             {t("requestQuote")}
           </ButtonLink>
           <p className={styles.label}>{t("label")}</p>

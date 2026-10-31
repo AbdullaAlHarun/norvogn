@@ -3,64 +3,87 @@
   background: var(--color-warm-white);
 }
 
-.inner {
-  --ui-foreground: #FFFFFF;
-  --ui-surface: #49443F;
-  --ui-muted: #E6E0DA;
+.section > div {
+  max-width: 88rem;
+}
 
-  max-width: 80rem;
-  margin-inline: auto;
-  padding: clamp(28px, 3vw, 44px) clamp(20px, 4vw, 64px);
+.inner {
+  --ui-foreground: var(--color-warm-white);
+  --ui-surface: var(--color-charcoal);
+  --ui-muted: var(--color-stone);
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  padding: clamp(28px, 4vw, 48px);
   background: var(--ui-surface);
   color: var(--ui-foreground);
 }
 
 .heading {
-  max-width: 56rem;
+  min-width: 0;
+  max-width: 48rem;
 }
 
 .heading > p:first-child {
-  color: #D8C6B8;
+  color: var(--color-stone);
 }
 
 .heading h2 {
-  font-size: clamp(2rem, 1.25rem + 2.75vw, 3.5rem);
+  max-width: 22ch;
+  font-size: clamp(2rem, 1.25rem + 2.5vw, 3.25rem);
   font-weight: 500;
-  line-height: 1.08;
-  letter-spacing: -0.04em;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
 }
 
 .heading h2 + p {
-  max-width: 38rem;
-  margin-top: 20px;
-  font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
-  line-height: 1.75;
+  max-width: 54ch;
+  margin-top: 16px;
+  font-size: 1rem;
+  line-height: 1.7;
 }
 
 .section .button {
-  min-height: 52px;
-  margin-top: 24px;
-  padding: 13px 24px;
-  background: var(--color-copper);
-  color: #FFFFFF;
-  /* White on copper meets AA contrast for large, bold text. */
-  font-size: 1.1875rem;
-  font-weight: 700;
+  justify-self: start;
+  background: var(--color-warm-white);
+  color: var(--color-charcoal);
 }
 
 .section .button:hover,
 .section .button:active {
-  background: color-mix(in srgb, var(--color-copper) 88%, var(--color-charcoal));
+  background: var(--color-stone);
+}
+
+.section .button svg,
+.section .button:hover svg,
+.section .button:focus-visible svg {
+  color: color-mix(in srgb, var(--color-copper) 80%, var(--color-charcoal));
 }
 
 .label {
-  margin: 28px 0 0;
+  margin: 0;
   padding-top: 16px;
-  border-top: 1px solid #736C65;
-  color: #D8D0C8;
+  border-top: 1px solid color-mix(in srgb, var(--color-stone) 30%, var(--color-charcoal));
+  color: var(--color-stone);
   font-size: 0.6875rem;
   font-weight: 500;
   line-height: 1.8;
   letter-spacing: 0.08em;
-  text-wrap: balance;
+}
+
+@media (min-width: 1024px) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.4fr);
+    column-gap: 40px;
+  }
+
+  .section .button {
+    justify-self: end;
+  }
+
+  .label {
+    grid-column: 1 / -1;
+  }
 }

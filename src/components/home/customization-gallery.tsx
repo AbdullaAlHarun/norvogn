@@ -29,7 +29,7 @@ export function CustomizationGallery({ views, selectionLabel }: CustomizationGal
           src={selected.src}
           alt={selected.alt}
           fill
-          sizes="(min-width: 1280px) 640px, (min-width: 1024px) 55vw, (min-width: 720px) 640px, (min-width: 667px) 94vw, calc(100vw - 40px)"
+          sizes="(min-width: 1440px) 560px, (min-width: 1024px) 42vw, (min-width: 768px) 560px, calc(100vw - 80px)"
           className={styles.image}
         />
       </div>
@@ -43,9 +43,6 @@ export function CustomizationGallery({ views, selectionLabel }: CustomizationGal
             aria-controls={previewId}
             onClick={() => setSelectedIndex(index)}
           >
-            <span className={styles.thumbnailImage}>
-              <Image src={view.src} alt="" fill sizes="144px" className={styles.image} />
-            </span>
             <span>{view.label}</span>
           </button>
         ))}

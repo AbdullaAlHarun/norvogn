@@ -1,4 +1,5 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
+import { ButtonLink } from "@/components/ui/button";
 import { CustomizationGallery } from "@/components/home/customization-gallery";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
@@ -12,6 +13,7 @@ const designViews = [
 ] as const;
 
 export async function HomeCustomization() {
+  const locale = await getLocale();
   const t = await getTranslations("HomeCustomization");
   const views = designViews.map(({ key, src }) => ({
     key,
@@ -24,13 +26,18 @@ export async function HomeCustomization() {
     <Section background="warm" spacing="compact" className={styles.section} aria-labelledby="home-customization-title">
       <Container>
         <div className={styles.layout}>
-          <SectionHeading
-            id="home-customization-title"
-            eyebrow={t("eyebrow")}
-            title={t("heading")}
-            description={t("description")}
-            className={styles.heading}
-          />
+          <div className={styles.copy}>
+            <SectionHeading
+              id="home-customization-title"
+              eyebrow={t("eyebrow")}
+              title={t("heading")}
+              description={t("description")}
+              className={styles.heading}
+            />
+            <ButtonLink href="/guider/kjopsguide" hash="buying-guide-stage-03-title" locale={locale} arrow className={styles.cta}>
+              {t("exploreCustomization")}
+            </ButtonLink>
+          </div>
           <CustomizationGallery views={views} selectionLabel={t("selectionLabel")} />
         </div>
       </Container>
