@@ -26,8 +26,7 @@ function QuoteArrow() {
 export async function SiteHeader({ locale }: { locale: Locale }) {
   const t = await getTranslations("Navigation");
   const items = [
-    { href: "/matvogner", label: t("foodTrailers") },
-    { href: "/foodtrucks", label: t("foodTrucks") },
+    { href: "/matvogner", label: t("catalogue") },
     { href: "/guider/kjopsguide", label: t("buyingGuide") },
     { href: "/om-oss", label: t("about") },
     { href: "/kontakt", label: t("contact") },

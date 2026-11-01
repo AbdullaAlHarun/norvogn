@@ -10,7 +10,7 @@ type FooterNavigationProps = {
   locale: Locale;
   heading: string;
   items: ReadonlyArray<{
-    href: keyof typeof routing.pathnames;
+    href: Exclude<keyof typeof routing.pathnames, "/matvogner/[slug]">;
     label: string;
     hash?: string;
   }>;
@@ -39,8 +39,7 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
   }).format(new Date());
 
   const services = [
-    { href: "/matvogner", label: t("foodTrailers") },
-    { href: "/foodtrucks", label: t("foodTrucks") },
+    { href: "/matvogner", label: t("catalogue") },
     { href: "/", hash: "home-customization-title", label: t("customization") },
     { href: "/be-om-tilbud", label: t("requestQuote") },
   ] as const;

@@ -4,6 +4,7 @@
     "description": "Midlertidig utviklingsside for Norvogn. Nettstedet er under arbeid."
   },
   "Navigation": {
+    "catalogue": "Matvogner",
     "home": "Norvogn – forsiden",
     "foodTrailers": "Matvogner",
     "foodTrucks": "Foodtrucks",
@@ -21,6 +22,7 @@
     "skipToContent": "Hopp til innhold"
   },
   "Footer": {
+    "catalogue": "Matvogner",
     "home": "Norvogn – forsiden",
     "brandStatement": "Matvogner og foodtrucks, tilpasset din idé.",
     "slogan": "DIN IDÉ. PÅ HJUL.",
@@ -576,6 +578,269 @@
       "label": "STEG 06",
       "heading": "Produksjon og levering.",
       "description": "Etter at bestilling og spesifikasjoner er avklart, følger Norvogn opp dialogen med produsenten om produksjon og levering. Leveringsdetaljer og tidsrammer avklares for den enkelte bestilling."
+    }
+  },
+  "Catalogue": {
+    "metadata": {
+      "title": "Matvogner | Norvogn",
+      "description": "Utforsk Norvogns modeller av matvogner, foodtrucks og kiosker. Finn et utgangspunkt for ditt konsept og be om et individuelt tilbud."
+    },
+    "hero": {
+      "eyebrow": "Matvogner",
+      "heading": "Utforsk våre matvogner",
+      "description": "Se modeller av matvogner, foodtrucks og kiosker. Finn et utgangspunkt for ditt konsept, og snakk med oss om planløsning, utstyr og design.",
+      "guide": "Slik velger du riktig",
+      "imageAlt": "Illustrasjon av en blank matvogn med åpen serveringsluke i et utemiljø.",
+      "illustration": "Illustrasjonsbilde"
+    },
+    "quote": "Be om tilbud",
+    "viewModel": "Se modell",
+    "imagePending": "Produktbilde avventer bekreftelse",
+    "imageAlt": "Produktbilde av {model}",
+    "categories": {
+      "all": "Alle matvogner",
+      "trailer": "Matvogntilhengere",
+      "truck": "Motoriserte foodtrucks",
+      "kiosk": "Kiosker",
+      "unconfirmed": "Type ikke bekreftet"
+    },
+    "highlights": {
+      "label": "Fra modellvalg til tilbud",
+      "choice": { "heading": "Finn din modell", "description": "Utforsk ulike utgangspunkt" },
+      "customization": { "heading": "Tilpasset ditt konsept", "description": "Diskuter planløsning, utstyr og design" },
+      "quotation": { "heading": "Individuelt tilbud", "description": "Vi går gjennom behovene med deg" }
+    },
+    "grid": {
+      "heading": "Våre modeller",
+      "filter": "Filtrer etter type",
+      "note": "Modeller med uavklart type vises under «Alle matvogner». Motorisering og endelig utførelse må bekreftes for den enkelte modellen.",
+      "results": "modeller vises",
+      "empty": "Ingen modeller er foreløpig bekreftet som motoriserte foodtrucks. Se alle modellene, eller kontakt oss for å diskutere ønsket løsning.",
+      "reset": "Vis alle matvogner"
+    },
+    "models": {
+      "square": { "description": "Matvogntilhenger med rettlinjet form. Planløsning og utstyr avklares for ditt konsept." },
+      "airstream": { "description": "Matvogntilhenger beskrevet med overflate i blankt eller matt rustfritt stål." },
+      "bakas": { "description": "Kaffevogn med dekorativt ratt og dashbord. Endelig utførelse avklares med produsenten." },
+      "t1": { "description": "Modell oppført med kiosk-, tilhenger- og elektriske varianter. Aktuell utførelse må avklares." },
+      "whiteKiosk": { "description": "Kaffekiosk med metallpaneler. Farge, innredning og utstyr avklares individuelt." },
+      "highRoof": { "description": "Modell med høyt tak og muligheter for farge og dekor. Eventuell motorisering må bekreftes." },
+      "sideOpening": { "description": "Modell med serveringsåpning på siden og muligheter for fargevalg. Type og utførelse må bekreftes." },
+      "citroen": { "description": "Uttrykkelig oppført som tilhenger med høyt tak. Farge og innvendig utførelse kan diskuteres." },
+      "mirror": { "description": "Matvogntilhenger med speilblank overflate i rustfritt stål. Innredning avklares for ønsket bruk." }
+    },
+    "cta": {
+      "heading": "Tilpasset din virksomhet",
+      "description": "Fortell oss om konseptet ditt og ønskene dine for utstyr, innredning og design. Vi undersøker mulighetene for valgt modell og utarbeider et individuelt tilbud."
+    },
+    "detail": {
+      "back": "← Alle matvogner",
+      "status": "Modellinformasjon",
+      "pending": "Foreløpig modelloversikt",
+      "description": "Denne siden viser en kort introduksjon basert på tilgjengelig produktgrunnlag. Bilder, spesifikasjoner og hva som inngår, må bekreftes før bestilling. Ta kontakt for å diskutere modellen.",
+      "configuration": "Det er foreløpig ikke avklart om aktuell variant er tilhenger, kiosk eller motorisert. Modellnavnet alene bekrefter ikke motorisering."
+    }
+  },
+  "ProductDetail": {
+    "breadcrumb": "Brødsmulesti",
+    "gallery": {
+      "heading": "Produktfotografi",
+      "alt": "{model} – produktfoto {number}",
+      "thumbnail": "Vis produktfoto {number} av {model}"
+    },
+    "overview": {
+      "eyebrow": "Modellen",
+      "heading": "Et utgangspunkt for ditt konsept.",
+      "design": "Design og uttrykk",
+      "use": "Bruksområde",
+      "guide": "Les kjøpsguiden",
+      "configuration": "Utførelse og eventuell motorisering må bekreftes for denne modellen."
+    },
+    "models": {
+      "square": {
+        "design": "Rettlinjet matvogntilhenger med serveringsåpning på langsiden. Modellen gir et enkelt utgangspunkt for å diskutere innvendig planløsning og utvendig profilering.",
+        "use": "Et utgangspunkt for et mobilt mat- eller serveringskonsept. Ønsket meny og arbeidsflyt legger føringer for hvilke tilpasninger som bør avklares."
+      },
+      "airstream": {
+        "design": "Avrundet matvogntilhenger med rustfritt stål som en sentral del av uttrykket. Produktgrunnlaget beskriver blank eller matt overflate.",
+        "use": "For deg som vurderer servering av mat eller drikke fra en tilhenger. Meny, arbeidsflyt og utstyrsbehov avklares som del av konseptet."
+      },
+      "bakas": {
+        "design": "Kaffevogn med truckformet karosseri og serveringsåpning på siden. Produktgrunnlaget beskriver dekorativt ratt og dashbord; dette bekrefter ikke motorisering.",
+        "use": "Et utgangspunkt for en mobil kaffebar eller et annet drikkekonsept. Aktuell utførelse og innredning må avklares med produsenten."
+      },
+      "t1": {
+        "design": "T1-inspirert uttrykk med serveringsåpning på siden. Produktgrunnlaget omtaler kiosk-, tilhenger- og elektriske varianter.",
+        "use": "Et utgangspunkt for et mobilt serveringskonsept med et karakteristisk uttrykk. Valg av variant må avklares før planløsning og utstyr fastsettes."
+      },
+      "whiteKiosk": {
+        "design": "Hvit kaffekiosk med metallpaneler og vindusflater rundt serveringsområdet. Modellen er oppført som kiosk.",
+        "use": "Et utgangspunkt for en kaffebar eller et enkelt serveringskonsept fra en kiosk. Innredning og utstyrsbehov diskuteres ut fra ønsket bruk."
+      },
+      "highRoof": {
+        "design": "Modell med høyt tak og truckformet karosseri. Produktgrunnlaget beskriver muligheter for fargevalg og profilering, mens eventuell motorisering må bekreftes.",
+        "use": "For et serveringskonsept der utvendig uttrykk og innvendig tilpasning vurderes samlet. Den aktuelle varianten avklares med produsenten."
+      },
+      "sideOpening": {
+        "design": "Truckformet modell med serveringsåpning på siden. Produktgrunnlaget omtaler fargevalg og tilpasning av utvendig uttrykk, men fastslår ikke motorisering.",
+        "use": "Et utgangspunkt for servering fra sideluke. Meny, utstyrsbehov og hvordan vognen skal brukes, danner grunnlag for valg av utførelse."
+      },
+      "citroen": {
+        "design": "Tilhenger med høyt tak, ribbede karosseriflater og serveringsåpning på siden. Modellen er uttrykkelig oppført som tilhenger.",
+        "use": "For et mobilt serveringskonsept der tilhenger er ønsket løsning. Farger, innvendige overflater og innredning kan diskuteres ut fra konseptet."
+      },
+      "mirror": {
+        "design": "Avrundet matvogntilhenger med speilblank overflate i rustfritt stål. Serveringsluken inngår i det blanke karosseriuttrykket.",
+        "use": "Et utgangspunkt for servering av mat eller drikke fra en tilhenger. Behov for kjøkkenutstyr, oppbevaring og arbeidsflyt avklares for ønsket bruk."
+      }
+    },
+    "customization": {
+      "eyebrow": "Tilpasning",
+      "heading": "Formet rundt din virksomhet.",
+      "description": "Dette er temaer vi kan diskutere sammen. Tilgjengelige løsninger avhenger av valgt modell og må bekreftes av produsenten.",
+      "layout": { "heading": "Planløsning og arbeidsflyt", "description": "Beskriv hvordan du vil tilberede, servere og bevege deg i vognen. Vi diskuterer en mulig fordeling av arbeidsområdene." },
+      "equipment": { "heading": "Kjøkken og utstyr", "description": "Menyen og måten du vil jobbe på, gir et utgangspunkt for å diskutere kjøkkenutstyr og tilhørende behov." },
+      "storage": { "heading": "Oppbevaring", "description": "Del behovene dine for varer, redskaper og emballasje. Plassering av skap og hyller vurderes sammen med planløsningen." },
+      "finish": { "heading": "Farger og profilering", "description": "Diskuter ønsket farge, overflater, logo og dekor. Mulighetene avklares for den aktuelle modellen og utførelsen." }
+    },
+    "quotation": {
+      "eyebrow": "Neste steg",
+      "heading": "Fortell oss om din idé.",
+      "description": "Vi tar utgangspunkt i {model} og behovene til virksomheten din. Send en forespørsel, så går vi gjennom ønskene dine før vi utarbeider et individuelt tilbud."
+    },
+    "related": {
+      "eyebrow": "Se også",
+      "heading": "Utforsk flere modeller.",
+      "all": "Se alle matvogner"
+    }
+  },
+  "ProductFeatures": {
+    "heading": "Egenskaper og spesifikasjoner",
+    "noteLabel": "Bekreftelse fra produsenten",
+    "note": "Opplysningene er hentet fra tilgjengelig produsentinformasjon og beskriver ikke nødvendigvis standardutstyr. Endelig utstyr, utførelse og dokumentasjon må bekreftes i det individuelle tilbudet.",
+    "categories": {
+      "exterior": "Eksteriør og konstruksjon",
+      "kitchen": "Kjøkken og tekniske anlegg",
+      "chassis": "Chassis og mobilitet",
+      "other": "Øvrige detaljer"
+    },
+    "labels": {
+      "paint": "Lakkering",
+      "outlets": "Stikkontakter",
+      "combinedEntry": "Elektro, vann og hjul",
+      "axles": "Aksler",
+      "manufacturerTerm": "Dekk / støttebein",
+      "rainCurtain": "Regngardin og tetningslister",
+      "brakes": "Bremsesystem",
+      "floor": "Gulv",
+      "workbench": "Arbeidsbenk",
+      "identification": "VIN og veibruk",
+      "towBarBrakes": "Bremser for drag",
+      "lighting": "Belysning",
+      "electricalBox": "Elboks",
+      "water": "Vannsystem",
+      "wiring": "Elektroopplegg",
+      "towBar": "Drag",
+      "tyres": "Dekk",
+      "supports": "Støttebein/jekker",
+      "roadChassis": "Chassis og veibruk",
+      "wheels": "Hjul",
+      "decorativeControls": "Dekorativt førermiljø",
+      "kioskControls": "Dekor for kioskvariant",
+      "controls": "Ratt og dashbord",
+      "batteries": "Batterier",
+      "driverSeats": "Seter i elektrisk variant",
+      "decorativeTowBar": "Dekorativt drag",
+      "voltageOptions": "Spenningsalternativer",
+      "modelVariants": "Modellutførelser",
+      "graphicsLighting": "Dekor og belysning",
+      "optionalEngine": "Motor som tilvalg",
+      "standards": "Standarder og dokumentasjon",
+      "frontDesign": "Frontdesign",
+      "interior": "Innredning og arbeidsbord",
+      "colourOptions": "Fargevalg",
+      "power": "Strømtilkobling",
+      "electricalSystem": "Elektrosystem",
+      "servingWindow": "Serveringsvindu",
+      "axleRating": "Akselens komponentkapasitet",
+      "windowLatch": "Vinduslås",
+      "roadLighting": "Kjørelys og signallys",
+      "jointing": "Sammenføyning",
+      "cabinets": "Sideskap",
+      "interiorFinishes": "Innvendige materialvalg",
+      "doorLock": "Dørlås",
+      "workbenchJointing": "Overgang til arbeidsbenk",
+      "cabinetOptions": "Skaptilpasning"
+    },
+    "items": {
+      "twoTonePaint": "Tofarget lakkering.",
+      "countryOutlets": "Fire stikkontakter oppgitt som tilpasset kundens land; kontakttype og egnethet må bekreftes.",
+      "utilityPackage": "Elboks, vannopplegg, elektroopplegg og hjul.",
+      "axleVariants": "Utførelser med én eller to aksler.",
+      "ambiguousTyreJacks": "Produsenten oppgir «185 R15 Tire Jacks». Betegnelsen må avklares, blant annet om den gjelder dekk og støttebein/jekker.",
+      "brakes": "Bremsesystem.",
+      "aluminiumFloor": "Sklisikkert aluminiumsgulv.",
+      "steelWorkbench": "Arbeidsbenk i rustfritt stål.",
+      "vinRoadClaim": "VIN-identifikasjon oppgitt av produsenten. Veibruk og eventuell registrering i Norge må avklares ut fra dokumentasjonen for den konkrete utførelsen.",
+      "alKoBrakes": "Bremsesystem for drag oppgitt som «AL KO»; merke og utførelse må bekreftes.",
+      "countrySockets": "Fire stikkontakter oppgitt som tilpasset kundens land; kontakttype og egnethet må bekreftes.",
+      "ledLights": "LED-belysning.",
+      "electricalBox": "Elboks.",
+      "waterInstallation": "Vannopplegg.",
+      "electricalWiring": "Elektroopplegg.",
+      "steelTowBar": "Drag i rustfritt stål.",
+      "axle": "Aksel.",
+      "tyre185R15": "Dekkbetegnelse 185 R15.",
+      "jacks": "Støttebein/jekker (type må bekreftes).",
+      "roadChassisClaim": "Chassis omtalt av produsenten som beregnet for veibruk; egnethet og dokumentasjon for bruk i Norge må bekreftes.",
+      "wheels": "Hjul.",
+      "twinAxles": "To aksler.",
+      "tyre185R13": "Dekkbetegnelse 185 R13.",
+      "decorativeControls": "Dekorativt ratt og dashbord.",
+      "customerOutlets": "Fire stikkontakter oppgitt etter kundens standard; kontakttype og utførelse må bekreftes.",
+      "kioskControls": "Dekorativt ratt og dashbord oppgitt for kioskvarianten.",
+      "functionalControls": "Funksjonelt ratt og dashbord omtales; aktuell variant og funksjon må bekreftes.",
+      "batteries": "Fem vedlikeholdsfrie batterier oppgitt; batterispesifikasjoner og aktuell variant må bekreftes.",
+      "electricDriverSeats": "Førerseter oppgitt for den elektriske varianten.",
+      "decorativeTowBar": "Dekorativt drag oppgitt for tilhengervarianten; trekkfunksjon og utførelse må avklares.",
+      "exteriorPaint": "Utvendig lakkering.",
+      "tyre": "Dekk (betegnelse ikke oppgitt).",
+      "voltageThree": "Oppgitte spenningsalternativer: 110 V / 220 V / 380 V. Aktuell strømforsyning og utførelse må bekreftes.",
+      "tyre165R14": "Dekkbetegnelse 165 R14.",
+      "waterSystemIncluding": "Vannsystem med vasker, pumpe, vannvarmer og rent- og spillvannstanker.",
+      "modelSelection": "Valg av tilpassbar modell omtales; hvilke utførelser som tilbys, må avklares.",
+      "graphicsLighting": "Individuell tilpasning av dekor og belysning omtales.",
+      "optionalEngine": "Motor omtales som tilvalg. Produsenten oppgir hastighet opptil 40–60 km/t og rekkevidde opptil 80 km; aktuell utførelse og ytelse må bekreftes.",
+      "standardsClaim": "Produsenten oppgir samsvar med over 50 nasjonale standarder. Hvilke standarder som gjelder, og dokumentasjonen for dette, må avklares.",
+      "lightingClaim": "Belysningssystem omtalt med vekt på sikkerhet og visuelt uttrykk; utførelse og dokumentasjon må bekreftes.",
+      "frontAppearance": "Tilpasning av frontens utseende omtales i produsentbeskrivelsen.",
+      "interiorWorktops": "Innvendig rom omtalt som romslig, med arbeidsbord i rustfritt stål og sklisikkert aluminiumsgulv.",
+      "voltageTwo": "Oppgitte spenningsalternativer: 110 V / 220 V. Aktuell strømforsyning og utførelse må bekreftes.",
+      "tyre165R13": "Dekkbetegnelse 165 R13.",
+      "colourChoice": "Tilpassbart fargevalg.",
+      "waterSystem": "Vannsystem med vasker, pumpe, vannvarmer og rent- og spillvannstanker.",
+      "powerConnection": "Støpsel, strømvern og ekstern strømtilførsel.",
+      "electricalSafetyClaim": "Elektrosystem omtalt av produsenten med vekt på sikkerhet; utførelse, vernetiltak og dokumentasjon må bekreftes.",
+      "frontLighting": "Tilpassbart frontdesign med belysning.",
+      "sideServingWindow": "Sideåpnet vindu for servering og synlighet.",
+      "tyres185R15": "Dekkbetegnelse 185 R15.",
+      "ralColours": "Fargevalg etter RAL-fargekart.",
+      "waterSystemVariants": "Vannsystem med vasker omtalt for EU-/USA-utførelser, pumpe, vannvarmer og rent- og spillvannstanker; aktuelle komponenter må bekreftes.",
+      "powerConduit": "Støpsel, elektroføringer og ekstern strømtilførsel.",
+      "torsionAxleClaim": "Torsjonsaksel oppgitt av produsenten for 2 tonn; komponentens kapasitet og aktuell utførelse må bekreftes. Dette er ikke oppgitt som kjøretøyets nyttelast.",
+      "windowLatch": "Låsebeslag for vindu, omtalt som et sikkerhetstiltak.",
+      "roadLighting": "Bremselys, kjørelys, skiltlys og det produsenten omtaler som «triangle alarm light»; funksjon og utførelse må avklares.",
+      "smoothJointing": "Sammenføyningsprosess omtalt som grunnlag for en jevn, sømløs overflate.",
+      "sideCabinets": "Doble sideskap i rustfritt stål med låser.",
+      "interiorFinishes": "Tilpassbar innvendig utførelse med fliser eller vegger i rustfritt stål.",
+      "tyre165R15": "Dekkbetegnelse 165 R15.",
+      "waterSystemPipes": "Vannsystem med vasker, pumpe, vannvarmer, rent- og spillvannstanker samt rør.",
+      "electricalSystem": "Elektrosystem med støpsel, elektroføringer og ekstern strømtilførsel.",
+      "doorLock": "Dørlås med innvendige og utvendige sikkerhetsmekanismer, slik produsenten beskriver det.",
+      "brakeComponentsClaim": "Bremsesystem omtalt med komponenter av høy kvalitet; komponentenes spesifikasjoner må bekreftes.",
+      "workbenchJointing": "Sammenføyningsprosess for sømløs overgang mellom vegg og arbeidsbenk, slik produsenten beskriver det.",
+      "customCabinets": "Tilpassede doble skap i rustfritt stål med lås.",
+      "rainCurtain": "«Regngardin» med tetningslister, slik produsenten beskriver det; utførelse og beskyttelsesnivå må avklares."
     }
   },
   "DevelopmentPage": {

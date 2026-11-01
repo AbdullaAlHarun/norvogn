@@ -1,0 +1,258 @@
+[
+    {
+        "id": 1,
+        "name": "Square Food Trailer",
+        "dimensions": "Square Food Trailer",
+        "length": "2864",
+        "materials": "Outside and inside Environmental protection glass magnesium board",
+        "images": [
+            "Image/square1.jpg",
+            "Image/square2.jpg",
+            "Image/square3.jpg",
+            "Image/square4.jpg",
+            "Image/square5.jpg"
+        ],
+        "details": {
+            "features": [
+                "Two color paint",
+                "Customer country standard outlets (4 pcs)",
+                "Electric box, Water road, Electric road, Wheels",
+                "Double or single axles",
+                "185 R15 Tire Jacks",
+                "Brake system",
+                "Non-slip aluminum floor",
+                "Stainless steel workbench",
+                "VIN number - can drive on the road",
+                "AL KO tow bar brake system"
+            ]
+        }
+    },
+
+    {
+        "id": 2,
+        "name": "Air Stream Trailer",
+        "dimensions": "Standard (Customizable)",
+        "length": "Customizable",
+        "materials": "Outside and inside 304 mirror stainless steel or 304 matte stainless steel",
+        "images": [
+            "Image/airstream1.jpg",
+            "Image/airstream2.jpg",
+            "Image/airstream3.jpg",
+            "Image/airstream4.jpg",
+            "Image/airstream5.jpg"
+        ],
+        "details": {
+            "features": [
+                "Non-slip aluminum floor",
+                "Customer country standard socket (4 pcs)",
+                "LED lights",
+                "Electric box",
+                "Water road",
+                "Electric road",
+                "Stainless steel tow bar",
+                "Two color paint",
+                "Axle",
+                "185 R15 tire",
+                "Jacks",
+                "Can drive on the road chassis"
+            ]
+        }
+    },
+    {
+        "id": 3,
+        "name": "Bakas Lovely Coffee Truck",
+        "dimensions": "470*182*235 (Customizable)",
+        "length": "Customizable",
+        "materials": "Outside metal, inner wall wood plastic board",
+        "images": [
+            "Image/bakas1.jpg",
+            "Image/bakas2.jpg",
+            "Image/bakas3.jpg",
+            "Image/bakas4.jpg",
+            "Image/bakas4.jpg",
+            "Image/bakas5.jpg"
+        ],
+        "details": {
+            "features": [
+                "Two color paint",
+                "Customer country standard outlets (4 pcs)",
+                "Electric box",
+                "Water road",
+                "Electric road",
+                "Wheels",
+                "Double axles",
+                "185 R13 Tire",
+                "Jacks",
+                "Decoration steering wheel and dashboard"
+            ]
+        }
+    },
+    {
+        "id": 4,
+        "name": "Volkswagen T1 Truck",
+        "dimensions": "430*170*185 (Customizable)",
+        "length": "Customizable",
+        "materials": "Outside metal material, inside wall Environmentally friendly flame retardant extruded board",
+        "images": [
+            "Image/volkswagen1.jpg",
+            "Image/volkswagen2.jpg",
+            "Image/volkswagen3.jpg",
+            "Image/volkswagen4.jpg",
+            "Image/volkswagen5.jpg"
+        ],
+        "details": {
+            "features": [
+                "Two color paint",
+                "Customer standard outlets (4 pcs)",
+                "Electric box",
+                "Water road",
+                "Electric road",
+                "Wheels",
+                "Double axles",
+                "185 R13 Tire",
+                "Jacks",
+                "Brake system",
+                "Decoration steering wheel and dashboard (The KIOSK)",
+                "Really can use steering wheel and dashboard",
+                "5PCS Maintenance-free battery",
+                "Driver seats (The ELECTRIC)",
+                "Decoration Tow bar (The trailer)",
+                "Non-slip aluminum floor"
+            ]
+        }
+    },
+    {
+        "id": 5,
+        "name": "White Coffee Kiosk",
+        "dimensions": "280*150*235 (Customizable)",
+        "length": "Customizable",
+        "materials": "Outside and inside metal carved board",
+        "images": [
+            "Image/whitekiosk1.jpg",
+            "Image/whitekiosk2.jpg",
+            "Image/whitekiosk3.jpg",
+            "Image/whitekiosk4.jpg",
+            "Image/whitekiosk5.jpg"
+        ],
+        "details": {
+            "features": [
+                "Outside color paint",
+                "Customer country standard outlets (4 pcs)",
+                "Electric box",
+                "Water road",
+                "Electric road",
+                "Wheels",
+                "Tire",
+                "Jacks",
+                "Non-slip aluminum floor"
+            ]
+        }
+    },
+    {
+        "id": 6,
+        "name": "High Roof VW Truck",
+        "dimensions": "Customizable",
+        "length": "Customizable",
+        "materials": "Fiberglass/Galvanized sheet",
+        "images": [
+            "Image/highroofvw1.jpg",
+            "Image/highroofvw2.jpg",
+            "Image/highroofvw3.jpg",
+            "Image/highroofvw1.jpg"
+        ],
+        "details": {
+            "features": [
+                "110V/220V/380V Voltage",
+                "165R14 tires",
+                "Water system including sinks, pump, heater, clean & waste tanks",
+                "Customizable model selection",
+                "Independent design customization for stickers and lights",
+                "Can add engine - speeds up to 40-60 km/h, range up to 80km",
+                "Production meets over 50 national standards",
+                "Light system with high security and great visual effect",
+                "Beautiful customizable front face",
+                "Spacious interior with stainless steel work tables and non-slip aluminum flooring"
+            ]
+        }
+    },
+    {
+        "id": 7,
+        "name": "Side Opening Roof VW Food Truck",
+        "dimensions": "Customizable",
+        "length": "Customizable",
+        "materials": "Galvanized sheet steel",
+        "images": [
+            "Image/sideopeningvw1.jpg",
+            "Image/sideopeningvw2.jpg",
+            "Image/sideopeningvw3.jpg",
+            "Image/sideopeningvw1.jpg"
+        ],
+        "details": {
+            "features": [
+                "110V/220V Voltage",
+                "165R13 tires",
+                "Color customizable",
+                "Water system with sinks, pump, heater, clean & waste tanks",
+                "Plug, circuit breaker, external power source",
+                "Perfect circuit system with high security",
+                "Customizable front design with lighting",
+                "Spacious interior with stainless steel work tables and non-slip aluminum flooring",
+                "Side opening window for service and visibility"
+            ]
+        }
+    },
+    {
+        "id": 8,
+        "name": "Towable Citroen High Roof Food Trailer",
+        "dimensions": "16.4*6.6*7.38ft (Customizable)",
+        "length": "Customizable",
+        "materials": "Fiberglass/Galvanized sheet",
+        "images": [
+            "Image/towablecitroen1.jpg",
+            "Image/towablecitroen2.jpg",
+            "Image/towablecitroen3.jpg",
+            "Image/towablecitroen1.jpg"
+        ],
+        "details": {
+            "features": [
+                "110V/220V/380V Voltage",
+                "185 R15 Tires",
+                "Customized color from RAL color card",
+                "Water system with EU/USA sinks, pump, heater, clean & waste tanks",
+                "Plug, electric pipe, external power source",
+                "Torsion shaft capable of bearing 2 tons",
+                "Window latch for increased security",
+                "Brake lamp and drive lamp, triangle alarm light, number plate light",
+                "Seamless jointing process for a smooth finish",
+                "Double stainless steel side cabinets with locks",
+                "Customizable interior decoration with tile or stainless steel walls"
+            ]
+        }
+    },
+    {
+        "id": 9,
+        "name": "Mirror Stainless Steel Airstream Food Trailer",
+        "dimensions": "13.1*7.0*8.2ft (Customizable)",
+        "length": "Customizable",
+        "materials": "Stainless steel",
+        "images": [
+            "Image/mirroredairstream1.jpg",
+            "Image/mirroredairstream2.jpg",
+            "Image/mirroredairstream3.jpg",
+            "Image/mirroredairstream1.jpg"
+        ],
+        "details": {
+            "features": [
+                "165 R15 Tires",
+                "Water system with sinks, pump, heater, clean & waste tanks, pipes",
+                "Electric system with plug, electric pipe, external power source",
+                "Torsion shaft capable of bearing 2 tons",
+                "Door lock with internal and external safety mechanisms",
+                "Brake system with high-quality components",
+                "Jointing process for seamless wall and workbench connection",
+                "Custom double stainless steel cabinets with lock",
+                "Rain curtain equipped with sealing strips for better protection"
+            ]
+        }
+    }
+]

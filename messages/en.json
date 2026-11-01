@@ -4,6 +4,7 @@
     "description": "Temporary development page for Norvogn. The website is under construction."
   },
   "Navigation": {
+    "catalogue": "Mobile Food Units",
     "home": "Norvogn – home",
     "foodTrailers": "Food trailers",
     "foodTrucks": "Food trucks",
@@ -21,6 +22,7 @@
     "skipToContent": "Skip to content"
   },
   "Footer": {
+    "catalogue": "Mobile Food Units",
     "home": "Norvogn – home",
     "brandStatement": "Food trailers and food trucks, customized for your concept.",
     "slogan": "YOUR IDEA. ON WHEELS.",
@@ -576,6 +578,269 @@
       "label": "STAGE 06",
       "heading": "Production and delivery.",
       "description": "Once the order and specifications are agreed, Norvogn coordinates communication with the manufacturer about production and delivery. Delivery details and timelines are clarified for each specific order."
+    }
+  },
+  "Catalogue": {
+    "metadata": {
+      "title": "Mobile Food Units | Norvogn",
+      "description": "Explore Norvogn's food trailer, food truck and kiosk models. Find a starting point for your concept and request an individual quotation."
+    },
+    "hero": {
+      "eyebrow": "Mobile food units",
+      "heading": "Explore our mobile food units",
+      "description": "Explore food trailer, food truck and kiosk models. Find a starting point for your concept and discuss layouts, equipment and design with us.",
+      "guide": "Find the right solution",
+      "imageAlt": "Illustration of a polished food trailer with an open serving hatch in an outdoor setting.",
+      "illustration": "Illustrative image"
+    },
+    "quote": "Request a quote",
+    "viewModel": "View model",
+    "imagePending": "Product image awaiting confirmation",
+    "imageAlt": "Product photograph of {model}",
+    "categories": {
+      "all": "All models",
+      "trailer": "Food trailers",
+      "truck": "Motorized food trucks",
+      "kiosk": "Kiosks",
+      "unconfirmed": "Configuration unconfirmed"
+    },
+    "highlights": {
+      "label": "From model selection to quotation",
+      "choice": { "heading": "Find your model", "description": "Explore different starting points" },
+      "customization": { "heading": "Adapted to your concept", "description": "Discuss layouts, equipment and design" },
+      "quotation": { "heading": "Individual quotation", "description": "We review your needs with you" }
+    },
+    "grid": {
+      "heading": "Our models",
+      "filter": "Filter by type",
+      "note": "Models with an unconfirmed configuration appear under All models. Motorization and the final configuration must be confirmed for each model.",
+      "results": "models shown",
+      "empty": "No models are currently confirmed as motorized food trucks. Browse all models, or contact us to discuss your preferred configuration.",
+      "reset": "Show all models"
+    },
+    "models": {
+      "square": { "description": "A food trailer with a straight-sided design. Layout and equipment are discussed for your concept." },
+      "airstream": { "description": "A food trailer described with a polished or matte stainless-steel finish." },
+      "bakas": { "description": "A coffee unit with a decorative steering wheel and dashboard. The final configuration requires manufacturer confirmation." },
+      "t1": { "description": "Listed with kiosk, trailer and electric variants. The applicable configuration needs to be clarified." },
+      "whiteKiosk": { "description": "A coffee kiosk with metal panels. Colour, interior fittings and equipment are discussed individually." },
+      "highRoof": { "description": "A high-roof model with colour and branding options. Any motorized configuration must be confirmed." },
+      "sideOpening": { "description": "A model with a side serving opening and colour options. Its type and configuration must be confirmed." },
+      "citroen": { "description": "Explicitly listed as a towable high-roof trailer. Exterior colour and interior finishes can be discussed." },
+      "mirror": { "description": "A food trailer with a mirror-finish stainless-steel exterior. Interior fittings are discussed for your intended use." }
+    },
+    "cta": {
+      "heading": "Tailored to your business",
+      "description": "Tell us about your concept and your preferences for equipment, interior fittings and design. We explore the options for your chosen model and prepare an individual quotation."
+    },
+    "detail": {
+      "back": "← All models",
+      "status": "Model information",
+      "pending": "Preliminary model overview",
+      "description": "This page provides a brief introduction based on the available product source. Images, specifications and included equipment must be confirmed before ordering. Contact us to discuss this model.",
+      "configuration": "Whether the applicable variant is a trailer, kiosk or motorized unit has not yet been established. The model name alone does not confirm motorization."
+    }
+  },
+  "ProductDetail": {
+    "breadcrumb": "Breadcrumb",
+    "gallery": {
+      "heading": "Product photography",
+      "alt": "{model} – product photograph {number}",
+      "thumbnail": "Show photograph {number} of {model}"
+    },
+    "overview": {
+      "eyebrow": "The model",
+      "heading": "A starting point for your concept.",
+      "design": "Design and appearance",
+      "use": "Intended use",
+      "guide": "Read the Buying Guide",
+      "configuration": "The applicable configuration and any motorization must be confirmed for this model."
+    },
+    "models": {
+      "square": {
+        "design": "A straight-sided food trailer with a serving opening along the side. The model provides a starting point for discussing interior layout and exterior branding.",
+        "use": "A starting point for a mobile food or service concept. Your intended menu and workflow guide the customization options that need to be clarified."
+      },
+      "airstream": {
+        "design": "A rounded food trailer with a stainless-steel appearance. The product source describes polished or matte surface options.",
+        "use": "For those considering food or drink service from a trailer. Menu, workflow and equipment requirements are discussed as part of the concept."
+      },
+      "bakas": {
+        "design": "A coffee unit with a truck-shaped body and a side serving opening. The product source describes a decorative steering wheel and dashboard; these do not establish motorization.",
+        "use": "A starting point for a mobile coffee bar or another drinks concept. The applicable configuration and interior fittings require manufacturer confirmation."
+      },
+      "t1": {
+        "design": "A T1-inspired appearance with a side serving opening. The product source lists kiosk, trailer and electric variants.",
+        "use": "A starting point for a mobile service concept with a distinctive appearance. The applicable variant must be clarified before layout and equipment are agreed."
+      },
+      "whiteKiosk": {
+        "design": "A white coffee kiosk with metal panels and glazing around the serving area. The model is listed as a kiosk.",
+        "use": "A starting point for a coffee bar or a simple kiosk service concept. Interior fittings and equipment requirements are discussed for your intended use."
+      },
+      "highRoof": {
+        "design": "A high-roof model with a truck-shaped body. The product source describes colour and branding options, while any motorized configuration must be confirmed.",
+        "use": "For a service concept where exterior appearance and interior customization are considered together. The applicable variant is clarified with the manufacturer."
+      },
+      "sideOpening": {
+        "design": "A truck-shaped model with a side serving opening. The product source describes colour and exterior customization options but does not establish motorization.",
+        "use": "A starting point for service through a side hatch. Your menu, equipment needs and intended use guide the discussion of the applicable configuration."
+      },
+      "citroen": {
+        "design": "A high-roof trailer with ribbed body panels and a side serving opening. The model is explicitly listed as towable.",
+        "use": "For a mobile service concept where a trailer is the preferred solution. Colours, interior surfaces and fittings can be discussed for the concept."
+      },
+      "mirror": {
+        "design": "A rounded food trailer with a mirror-finish stainless-steel exterior. The serving hatch forms part of its polished body design.",
+        "use": "A starting point for food or drink service from a trailer. Kitchen equipment, storage and workflow requirements are discussed for your intended use."
+      }
+    },
+    "customization": {
+      "eyebrow": "Customization",
+      "heading": "Shaped around your business.",
+      "description": "These are topics we can discuss together. Available options depend on the selected model and require manufacturer confirmation.",
+      "layout": { "heading": "Layout and workflow", "description": "Describe how you intend to prepare, serve and move around the unit. We discuss a possible arrangement of the work areas." },
+      "equipment": { "heading": "Kitchen and equipment", "description": "Your menu and working methods provide a starting point for discussing kitchen equipment and the associated requirements." },
+      "storage": { "heading": "Storage", "description": "Share your requirements for ingredients, utensils and packaging. Cabinet and shelf positions are considered alongside the layout." },
+      "finish": { "heading": "Colours and branding", "description": "Discuss preferred colours, surfaces, logos and graphics. Options are clarified for the specific model and configuration." }
+    },
+    "quotation": {
+      "eyebrow": "Next step",
+      "heading": "Tell us about your idea.",
+      "description": "We start with {model} and the needs of your business. Send an inquiry so we can review your preferences before preparing an individual quotation."
+    },
+    "related": {
+      "eyebrow": "Discover more",
+      "heading": "Explore related models.",
+      "all": "View all models"
+    }
+  },
+  "ProductFeatures": {
+    "heading": "Features & specifications",
+    "noteLabel": "Manufacturer confirmation",
+    "note": "These details come from available manufacturer information and do not necessarily describe standard equipment. Final equipment, configuration and documentation must be confirmed in the individual quotation.",
+    "categories": {
+      "exterior": "Exterior & construction",
+      "kitchen": "Kitchen & utilities",
+      "chassis": "Chassis & mobility",
+      "other": "Other details"
+    },
+    "labels": {
+      "paint": "Paint finish",
+      "outlets": "Outlets",
+      "combinedEntry": "Electrical, water & wheels",
+      "axles": "Axles",
+      "manufacturerTerm": "Tyres / support jacks",
+      "rainCurtain": "Rain curtain & seals",
+      "brakes": "Braking system",
+      "floor": "Flooring",
+      "workbench": "Workbench",
+      "identification": "VIN & road use",
+      "towBarBrakes": "Tow-bar brakes",
+      "lighting": "Lighting",
+      "electricalBox": "Electrical box",
+      "water": "Water system",
+      "wiring": "Electrical wiring",
+      "towBar": "Tow bar",
+      "tyres": "Tyres",
+      "supports": "Support jacks",
+      "roadChassis": "Chassis & road use",
+      "wheels": "Wheels",
+      "decorativeControls": "Decorative controls",
+      "kioskControls": "Kiosk decoration",
+      "controls": "Driving controls",
+      "batteries": "Batteries",
+      "driverSeats": "Electric-variant seats",
+      "decorativeTowBar": "Decorative tow bar",
+      "voltageOptions": "Voltage options",
+      "modelVariants": "Model configurations",
+      "graphicsLighting": "Graphics & lighting",
+      "optionalEngine": "Optional engine",
+      "standards": "Standards documentation",
+      "frontDesign": "Front design",
+      "interior": "Interior & worktops",
+      "colourOptions": "Colour options",
+      "power": "Power connection",
+      "electricalSystem": "Electrical system",
+      "servingWindow": "Serving window",
+      "axleRating": "Axle component rating",
+      "windowLatch": "Window latch",
+      "roadLighting": "Road lighting",
+      "jointing": "Joint finish",
+      "cabinets": "Side cabinets",
+      "interiorFinishes": "Interior finish options",
+      "doorLock": "Door lock",
+      "workbenchJointing": "Workbench joint",
+      "cabinetOptions": "Cabinet customization"
+    },
+    "items": {
+      "twoTonePaint": "Two-tone paint.",
+      "countryOutlets": "Four outlets described as matched to the customer’s country; outlet type and suitability must be confirmed.",
+      "utilityPackage": "Electrical box, water installations, electrical wiring and wheels.",
+      "axleVariants": "Single- or twin-axle configurations.",
+      "ambiguousTyreJacks": "The manufacturer lists “185 R15 Tire Jacks”; whether this refers to tyres and support jacks must be clarified.",
+      "brakes": "Braking system.",
+      "aluminiumFloor": "Non-slip aluminium flooring.",
+      "steelWorkbench": "Stainless-steel workbench.",
+      "vinRoadClaim": "VIN identification is mentioned by the manufacturer. Road use and any registration in Norway must be clarified against documentation for the specific configuration.",
+      "alKoBrakes": "Tow-bar braking system listed as “AL KO”; brand and specification require confirmation.",
+      "countrySockets": "Four sockets described as matched to the customer’s country; socket type and suitability must be confirmed.",
+      "ledLights": "LED lighting.",
+      "electricalBox": "Electrical box.",
+      "waterInstallation": "Water installations.",
+      "electricalWiring": "Electrical wiring.",
+      "steelTowBar": "Stainless-steel tow bar.",
+      "axle": "Axle.",
+      "tyre185R15": "185 R15 tyres.",
+      "jacks": "Support jacks (type to be confirmed).",
+      "roadChassisClaim": "Chassis described by the manufacturer as intended for road use; suitability and documentation for use in Norway must be confirmed.",
+      "wheels": "Wheels.",
+      "twinAxles": "Twin axles.",
+      "tyre185R13": "185 R13 tyres.",
+      "decorativeControls": "Decorative steering wheel and dashboard.",
+      "customerOutlets": "Four outlets listed to the customer’s standard; outlet type and configuration must be confirmed.",
+      "kioskControls": "Decorative steering wheel and dashboard listed for the kiosk variant.",
+      "functionalControls": "Functional steering wheel and dashboard mentioned; the applicable variant and function must be confirmed.",
+      "batteries": "Five maintenance-free batteries listed; battery specifications and the applicable variant must be confirmed.",
+      "electricDriverSeats": "Driver seats listed for the electric variant.",
+      "decorativeTowBar": "Decorative tow bar listed for the trailer variant; towing function and configuration must be clarified.",
+      "exteriorPaint": "Exterior paint finish.",
+      "tyre": "Tyre (designation not specified).",
+      "voltageThree": "Listed voltage options: 110 V / 220 V / 380 V. The applicable supply and configuration must be confirmed.",
+      "tyre165R14": "165 R14 tyres.",
+      "waterSystemIncluding": "Water system with sinks, pump, water heater, and fresh- and waste-water tanks.",
+      "modelSelection": "Customizable model selection mentioned; available configurations must be clarified.",
+      "graphicsLighting": "Individual customization of graphics and lighting mentioned.",
+      "optionalEngine": "An engine is mentioned as an option. The manufacturer states speeds up to 40–60 km/h and range up to 80 km; the applicable configuration and performance must be confirmed.",
+      "standardsClaim": "The manufacturer claims conformity with more than 50 national standards. The applicable standards and supporting documentation must be clarified.",
+      "lightingClaim": "Lighting system described by the manufacturer as safe and visually effective; configuration and documentation must be confirmed.",
+      "frontAppearance": "Customizable front appearance, as described by the manufacturer.",
+      "interiorWorktops": "Interior described as spacious, with stainless-steel work tables and non-slip aluminium flooring.",
+      "voltageTwo": "Listed voltage options: 110 V / 220 V. The applicable supply and configuration must be confirmed.",
+      "tyre165R13": "165 R13 tyres.",
+      "colourChoice": "Customizable colour.",
+      "waterSystem": "Water system with sinks, pump, water heater, and fresh- and waste-water tanks.",
+      "powerConnection": "Plug, circuit breaker and external power supply.",
+      "electricalSafetyClaim": "Electrical circuit system described by the manufacturer as secure; design, protective measures and documentation must be confirmed.",
+      "frontLighting": "Customizable front design with lighting.",
+      "sideServingWindow": "Side-opening window for service and visibility.",
+      "tyres185R15": "185 R15 tyres.",
+      "ralColours": "Colour customization from the RAL colour chart.",
+      "waterSystemVariants": "Water system with sinks described for EU/USA configurations, pump, water heater, and fresh- and waste-water tanks; applicable components must be confirmed.",
+      "powerConduit": "Plug, electrical conduit and external power supply.",
+      "torsionAxleClaim": "Torsion axle described by the manufacturer as supporting 2 tonnes; the component rating and applicable configuration must be confirmed. This is not a stated vehicle payload.",
+      "windowLatch": "Window latch, described as improving security.",
+      "roadLighting": "Brake lights, driving lights, number-plate lights and the manufacturer’s “triangle alarm light”; function and configuration must be clarified.",
+      "smoothJointing": "Jointing process described as producing a smooth, seamless finish.",
+      "sideCabinets": "Double stainless-steel side cabinets with locks.",
+      "interiorFinishes": "Customizable interior finishes with tiled or stainless-steel walls.",
+      "tyre165R15": "165 R15 tyres.",
+      "waterSystemPipes": "Water system with sinks, pump, water heater, fresh- and waste-water tanks, and pipes.",
+      "electricalSystem": "Electrical system with plug, conduit and external power supply.",
+      "doorLock": "Door lock with internal and external safety mechanisms, as described by the manufacturer.",
+      "brakeComponentsClaim": "Braking system described as using high-quality components; component specifications must be confirmed.",
+      "workbenchJointing": "Jointing process for a seamless wall-to-workbench connection, as described by the manufacturer.",
+      "customCabinets": "Custom double stainless-steel cabinets with lock.",
+      "rainCurtain": "“Rain curtain” with sealing strips, as described by the manufacturer; design and protection level must be clarified."
     }
   },
   "DevelopmentPage": {

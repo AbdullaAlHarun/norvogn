@@ -1,12 +1,16 @@
-export type FeaturedModelPreview = {
-  id: "compactTrailer" | "modernTrailer" | "retroTruck" | "modernTruck";
-  category: "foodTrailers" | "foodTrucks";
-};
+import { getCatalogueModel } from "./catalogue";
 
-// Development previews only; replace with verified product data and imagery.
-export const featuredModels = [
-  { id: "compactTrailer", category: "foodTrailers" },
-  { id: "modernTrailer", category: "foodTrailers" },
-  { id: "retroTruck", category: "foodTrucks" },
-  { id: "modernTruck", category: "foodTrucks" },
-] as const satisfies readonly FeaturedModelPreview[];
+// Preserve the two-trailer / two-other-model order. Names, descriptions,
+// classifications and photographs come from the shared catalogue records.
+const featuredModelSlugs = [
+  "square-food-trailer",
+  "air-stream-trailer",
+  "volkswagen-t1-truck",
+  "high-roof-vw-truck",
+] as const;
+
+export const featuredModels = featuredModelSlugs.map((slug) => {
+  const model = getCatalogueModel(slug);
+  if (!model?.image) throw new Error(`Featured model requires a catalogue photograph: ${slug}`);
+  return { ...model, image: model.image };
+});

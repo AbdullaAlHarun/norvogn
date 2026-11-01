@@ -7,11 +7,11 @@ export const routing = defineRouting({
   // The URL determines the language, including for returning visitors.
   localeDetection: false,
   localeCookie: false,
-  // Mappings only: these pages will be implemented in later tasks.
+  // Shared internal route names with localized public paths.
   pathnames: {
     "/": "/",
-    "/matvogner": { nb: "/matvogner", en: "/food-trailers" },
-    "/foodtrucks": { nb: "/foodtrucks", en: "/food-trucks" },
+    "/matvogner": "/matvogner",
+    "/matvogner/[slug]": "/matvogner/[slug]",
     "/tilpasning": { nb: "/tilpasning", en: "/customization" },
     "/be-om-tilbud": { nb: "/tilbud", en: "/quote" },
     "/om-oss": { nb: "/om-oss", en: "/about" },

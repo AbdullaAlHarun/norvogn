@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useParams } from "next/navigation";
 import type { Locale } from "next-intl";
 import { getPathname, usePathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -20,7 +21,12 @@ export function LanguageSwitcher({
   englishLabel,
 }: LanguageSwitcherProps) {
   const pathname = usePathname();
-  const href = Object.hasOwn(routing.pathnames, pathname) ? pathname : "/";
+  const params = useParams<{ slug?: string }>();
+  const href = pathname === "/matvogner/[slug]" && params.slug
+    ? { pathname: "/matvogner/[slug]" as const, params: { slug: params.slug } }
+    : Object.hasOwn(routing.pathnames, pathname) && pathname !== "/matvogner/[slug]"
+      ? pathname
+      : "/";
 
   return (
     <nav aria-label={label} className={styles.languages}>

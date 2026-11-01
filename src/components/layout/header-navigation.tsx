@@ -7,7 +7,7 @@ import styles from "./header.module.css";
 type HeaderNavigationProps = {
   label: string;
   items: ReadonlyArray<{
-    href: keyof typeof routing.pathnames;
+    href: Exclude<keyof typeof routing.pathnames, "/matvogner/[slug]">;
     label: string;
   }>;
   variant?: "desktop" | "mobile";
@@ -25,7 +25,7 @@ export function HeaderNavigation({
       <ul className={variant === "desktop" ? styles.desktopLinks : styles.mobileLinks}>
         {items.map((item) => (
           <li key={item.href}>
-            <Link href={item.href} prefetch={false} aria-current={pathname === item.href ? "page" : undefined}>
+            <Link href={item.href} prefetch={false} aria-current={pathname === item.href ? "page" : pathname === "/matvogner/[slug]" && item.href === "/matvogner" ? "location" : undefined}>
               {item.label}
             </Link>
           </li>

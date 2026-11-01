@@ -8,7 +8,7 @@ import styles from "./product-categories.module.css";
 
 const categories = [
   { key: "foodTrailers", href: "/matvogner", image: "/images/home/food_trailer.png" },
-  { key: "foodTrucks", href: "/foodtrucks", image: "/images/home/food_truck.png" },
+  { key: "foodTrucks", href: "/matvogner", image: "/images/home/food_truck.png" },
 ] as const;
 
 export async function ProductCategories() {
