@@ -362,36 +362,55 @@
   "About": {
     "metadata": {
       "title": "About us | Norvogn",
-      "description": "Meet Norvogn AS, your Norwegian partner for food trailers, food trucks, and mobile food concepts."
+      "description": "Built by operators, for operators. Discover how firsthand experience running a mobile food business shaped Norvogn AS and our approach to mobile kitchens."
     },
     "hero": {
       "eyebrow": "ABOUT NORVOGN",
-      "heading": "Big ideas deserve room to grow.",
-      "imageAlt": "Polished stainless-steel food trailer with an open serving hatch and two axles outside a modern industrial building."
+      "heading": "Built by operators.\nFor operators.",
+      "description": "Practical experience. Purposeful design. Mobile kitchens built around your business.",
+      "imageAlt": "Front view of the Antiochia Grill food trailer with its serving hatch open, original branding and red outdoor seating."
     },
-    "introduction": {
-      "heading": "Your Norwegian partner for mobile food concepts.",
-      "description": "Norvogn AS helps businesses and entrepreneurs explore the possibilities of food trailers and food trucks. We work with international manufacturers and coordinate customer enquiries, customization, and orders in Norway. Our goal is to make it easier to find a mobile solution that fits each business concept, its requirements, and ambitions."
+    "story": {
+      "eyebrow": "WHERE IT ALL BEGAN",
+      "heading": "Experience from the inside.",
+      "introduction": "At Norvogn AS, our understanding of mobile kitchens goes beyond importing and supplying food trailers. We know what it takes to operate one.",
+      "experience": "Our journey began with our own mobile food business. Working inside compact kitchens, managing busy service periods and navigating everyday operational challenges taught us the importance of intelligent layouts, efficient workflows and practical equipment choices.",
+      "foodSafety": "We also experienced firsthand the challenges of meeting Norwegian food safety requirements.",
+      "foundation": "These experiences shaped our approach to mobile catering and became the foundation of Norvogn AS.",
+      "operatorAlt": "An operator preparing food beside a vertical grill inside the Antiochia Grill mobile kitchen.",
+      "foodAlt": "Gloved hands serving freshly prepared street food in bread through the mobile kitchen's serving hatch.",
+      "caption": "From daily service in the founders’ previous mobile food business."
     },
-    "focus": {
-      "heading": "What we focus on.",
-      "solutions": {
-        "heading": "Mobile solutions",
-        "description": "We help you explore food trailers and food trucks based on your concept and how you want to run your business."
+    "mission": {
+      "eyebrow": "OUR MISSION",
+      "heading": "From street food to Norvogn.",
+      "introduction": "We believe that a successful mobile food business starts with the right foundation.",
+      "description": "Our mission is to simplify the journey from business idea to mobile kitchen. By combining practical industry experience with customized solutions, we help entrepreneurs develop food trailers and kiosks suited to their concepts, menus and operational needs.",
+      "statement": "Every business is different. Your mobile kitchen should reflect that.",
+      "trailerAlt": "Front view of the Antiochia Grill food trailer with its serving hatch open, original branding and red outdoor seating.",
+      "settingAlt": "The Antiochia Grill food trailer beside a timber-clad building, with red and yellow barrel furniture and an outdoor seating area.",
+      "caption": "Antiochia Grill — the founders’ previous mobile food business."
+    },
+    "reasons": {
+      "heading": "Why Norvogn?",
+      "foodSafety": {
+        "heading": "Food safety in mind",
+        "description": "Our practical experience with Norwegian food safety requirements informs discussions about kitchen layouts, water systems, ventilation and suitable surfaces. We help you consider relevant requirements early in the planning process."
       },
-      "customization": {
-        "heading": "Tailored to your needs",
-        "description": "Together, we explore options for layout, equipment, and exterior design in discussion with the manufacturer."
+      "workflow": {
+        "heading": "Designed around your workflow",
+        "description": "In a mobile kitchen, every centimetre matters. We focus on practical layouts, efficient preparation areas, storage and working conditions to support your daily operations."
       },
-      "communication": {
-        "heading": "Clear communication",
-        "description": "We listen to your ideas and clarify questions and preferences along the way, building a clear foundation for an individual quotation."
+      "support": {
+        "heading": "Support throughout the journey",
+        "description": "From initial consultation and configuration to production and delivery, we help you navigate the process with clear communication and practical guidance."
       }
     },
-    "contact": {
-      "heading": "Have an idea? Let's talk.",
-      "button": "Contact us",
-      "notice": "Tell us about your food business idea. We'll help you explore the right solution for your concept."
+    "quotation": {
+      "eyebrow": "YOUR NEXT STEP",
+      "heading": "Your idea. On wheels.",
+      "description": "Whether you are launching your first mobile food business or expanding an existing concept, we are ready to discuss your next step.",
+      "button": "Request a quote"
     }
   },
   "Contact": {

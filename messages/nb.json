@@ -362,36 +362,55 @@
   "About": {
     "metadata": {
       "title": "Om oss | Norvogn",
-      "description": "Bli kjent med Norvogn AS, din norske samarbeidspartner for matvogner, foodtrucks og mobile matkonsepter."
+      "description": "Bli kjent med historien bak Norvogn AS. Praktisk erfaring fra egen mobil matvirksomhet danner grunnlaget for vår tilnærming til matvogner og mobile kjøkken."
     },
     "hero": {
       "eyebrow": "OM NORVOGN",
-      "heading": "Store ideer fortjener plass til å vokse.",
-      "imageAlt": "Blank matvogn i rustfritt stål med åpen serveringsluke og to aksler foran en moderne industribygning."
+      "heading": "Skapt av folk som kjenner bransjen.",
+      "description": "Praktisk erfaring. Gjennomtenkt design. Mobile kjøkken tilpasset din virksomhet.",
+      "imageAlt": "Antiochia Grill-matvognen sett forfra med åpen serveringsluke, original profilering og røde utemøbler."
     },
-    "introduction": {
-      "heading": "Din norske samarbeidspartner for mobile matkonsepter.",
-      "description": "Norvogn AS hjelper bedrifter og gründere med å utforske mulighetene innen matvogner og foodtrucks. Vi samarbeider med internasjonale produsenter og følger opp kundehenvendelser, tilpasninger og bestillinger i Norge. Målet vårt er å gjøre det enklere å finne en mobil løsning som passer virksomhetens konsept, behov og ambisjoner."
+    "story": {
+      "eyebrow": "DER DET HELE STARTET",
+      "heading": "Erfaring fra innsiden.",
+      "introduction": "Hos Norvogn AS handler det om mer enn import og salg av matvogner. Vi vet hva som kreves for å drive en mobil matvirksomhet.",
+      "experience": "Vår reise startet med vår egen mobile matvirksomhet. Gjennom arbeid i kompakte kjøkken, hektiske serveringsperioder og daglige driftsutfordringer lærte vi hvor viktig god planløsning, effektiv arbeidsflyt og riktig utstyr er.",
+      "foodSafety": "Vi har også førstehåndserfaring med utfordringene knyttet til norske krav til mattrygghet.",
+      "foundation": "Disse erfaringene formet vår tilnærming til mobile kjøkken og la grunnlaget for Norvogn AS.",
+      "operatorAlt": "En operatør tilbereder mat ved en vertikalgrill inne i det mobile kjøkkenet til Antiochia Grill.",
+      "foodAlt": "Hender med hansker serverer nylaget gatemat i brød gjennom serveringsluken i det mobile kjøkkenet.",
+      "caption": "Fra hverdagen i gründernes tidligere mobile matvirksomhet."
     },
-    "focus": {
-      "heading": "Dette legger vi vekt på.",
-      "solutions": {
-        "heading": "Mobile løsninger",
-        "description": "Vi hjelper deg med å utforske matvogner og foodtrucks med utgangspunkt i konseptet ditt og hvordan du ønsker å drive virksomheten."
+    "mission": {
+      "eyebrow": "VÅRT MÅL",
+      "heading": "Fra gatemat til Norvogn.",
+      "introduction": "Vi mener at en vellykket mobil matvirksomhet starter med et godt grunnlag.",
+      "description": "Vårt mål er å gjøre veien fra forretningsidé til mobilt kjøkken enklere. Ved å kombinere praktisk bransjeerfaring med tilpassede løsninger hjelper vi gründere med å utvikle matvogner og kiosker som passer deres konsept, meny og driftsbehov.",
+      "statement": "Alle virksomheter er forskjellige. Det bør også gjenspeiles i ditt mobile kjøkken.",
+      "trailerAlt": "Antiochia Grill-matvognen sett forfra med åpen serveringsluke, original profilering og røde utemøbler.",
+      "settingAlt": "Antiochia Grill-matvognen ved en bygning med trekledning, med røde og gule tønnemøbler og en utendørs sitteplass.",
+      "caption": "Antiochia Grill – gründernes tidligere mobile matvirksomhet."
+    },
+    "reasons": {
+      "heading": "Hvorfor velge Norvogn?",
+      "foodSafety": {
+        "heading": "Mattrygghet i fokus",
+        "description": "Vår praktiske erfaring med norske krav til mattrygghet danner grunnlaget for dialogen om kjøkkenløsninger, vannsystemer, ventilasjon og egnede overflater. Vi hjelper deg med å ta hensyn til relevante krav tidlig i planleggingsprosessen."
       },
-      "customization": {
-        "heading": "Tilpasning etter behov",
-        "description": "Sammen ser vi på muligheter for planløsning, utstyr og utvendig uttrykk, i dialog med produsenten."
+      "workflow": {
+        "heading": "Tilpasset din arbeidsflyt",
+        "description": "I et mobilt kjøkken teller hver centimeter. Vi fokuserer på praktiske planløsninger, effektive arbeidsområder, oppbevaring og gode arbeidsforhold som støtter den daglige driften."
       },
-      "communication": {
-        "heading": "Tett dialog",
-        "description": "Vi lytter til ideene dine og avklarer spørsmål og ønsker underveis, slik at vi får et tydelig grunnlag for et individuelt tilbud."
+      "support": {
+        "heading": "Oppfølging gjennom hele prosessen",
+        "description": "Fra den første samtalen og tilpasningen til produksjon og levering hjelper vi deg gjennom prosessen med tydelig kommunikasjon og praktisk veiledning."
       }
     },
-    "contact": {
-      "heading": "Har du en idé? La oss snakke.",
-      "button": "Kontakt oss",
-      "notice": "Fortell oss om ideen din. Vi hjelper deg med å utforske løsninger som passer konseptet ditt."
+    "quotation": {
+      "eyebrow": "DITT NESTE STEG",
+      "heading": "Din idé. På hjul.",
+      "description": "Enten du skal starte din første mobile matvirksomhet eller videreutvikle et eksisterende konsept, er vi klare til å diskutere ditt neste steg.",
+      "button": "Be om tilbud"
     }
   },
   "Contact": {
