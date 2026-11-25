@@ -45,7 +45,7 @@ export default async function QuotePage({
           description={t("introduction.description")}
           className={styles.heading}
         />
-        <NextIntlClientProvider locale={locale} messages={{ QuoteForm: messages.QuoteForm }}>
+        <NextIntlClientProvider locale={locale} messages={{ QuoteForm: messages.QuoteForm, InquiryForm: messages.InquiryForm }}>
           <QuoteForm
             initialModel={preferredModel(query.model)}
             privacyHref={getPathname({ locale, href: "/personvern" })}

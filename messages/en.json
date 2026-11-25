@@ -209,7 +209,7 @@
       "tooLong": "Use no more than {max} characters."
     },
     "submit": "Send quotation request",
-    "submissionNote": "The form is not connected to email yet. Send your enquiry directly using the link below. Your form entries are not included automatically.",
+    "submissionNote": "Norvogn reviews your request before preparing an individual quotation.",
     "emailAlternative": "Send an email to"
   },
   "UIPreview": {
@@ -468,7 +468,6 @@
   "ContactForm": {
     "heading": "Send us an enquiry",
     "requiredHint": "All fields are required unless marked optional.",
-    "developmentNotice": "Development preview: Submission is disabled. No information is sent from this form.",
     "fullName": "Full name",
     "email": "Email address",
     "phone": "Phone number (optional)",
@@ -865,5 +864,38 @@
   "DevelopmentPage": {
     "heading": "Norvogn – under development",
     "description": "This is a temporary development page. The website is under construction."
+  },
+  "InquiryForm": {
+    "noJavaScript": "JavaScript is required to submit this form. You can also contact us by email.",
+    "honeypot": "Leave this field empty.",
+    "submitting": "Sending …",
+    "errors": {
+      "required": "Complete this field.",
+      "emailInvalid": "Enter a valid email address.",
+      "tooLong": "Use no more than {max} characters.",
+      "invalid": "Check the value in this field."
+    },
+    "feedback": {
+      "success": "Your enquiry has been submitted. Norvogn will follow up your request.",
+      "validation": "Check the highlighted fields and try again.",
+      "invalidRequest": "The request could not be processed. Reload the page and try again.",
+      "requestTooLarge": "The request is too large. Shorten your text and try again.",
+      "rateLimited": "Too many requests have been made in a short time. Wait one minute before trying again.",
+      "unavailable": "Submission is temporarily unavailable. Your entries have been kept. Try again later or contact us by email.",
+      "failed": "We could not confirm that your enquiry was sent. Your entries have been kept. Retry with the same details, or contact us by email.",
+      "conflict": "We could not confirm this enquiry. Please contact us by email before submitting it again.",
+      "expired": "This submission attempt has expired. Please contact us by email before submitting the same enquiry again."
+    }
+  },
+  "InquiryEmail": {
+    "contactSubject": "Norvogn – New contact enquiry",
+    "quoteSubject": "Norvogn – New quotation request",
+    "contactHeading": "Contact enquiry",
+    "reference": "Reference",
+    "consent": "Consent to respond",
+    "privacy": "Privacy Policy acknowledged",
+    "acknowledged": "Confirmed",
+    "notProvided": "Not provided",
+    "footer": "This enquiry was submitted through the Norvogn website. Reply to this email to contact the sender."
   }
 }

@@ -209,7 +209,7 @@
       "tooLong": "Bruk maksimalt {max} tegn."
     },
     "submit": "Send tilbudsforespørsel",
-    "submissionNote": "Skjemaet er ikke koblet til e-post ennå. Send forespørselen direkte via lenken nedenfor. Det du fyller inn her, tas ikke automatisk med i e-posten.",
+    "submissionNote": "Norvogn går gjennom forespørselen din før vi utarbeider et individuelt tilbud.",
     "emailAlternative": "Send en e-post til"
   },
   "UIPreview": {
@@ -468,7 +468,6 @@
   "ContactForm": {
     "heading": "Send oss en henvendelse",
     "requiredHint": "Alle felt er obligatoriske med mindre de er merket som valgfrie.",
-    "developmentNotice": "Utviklingsvisning: Innsending er deaktivert. Opplysninger fra skjemaet sendes ikke.",
     "fullName": "Fullt navn",
     "email": "E-postadresse",
     "phone": "Telefonnummer (valgfritt)",
@@ -865,5 +864,38 @@
   "DevelopmentPage": {
     "heading": "Norvogn – under utvikling",
     "description": "Dette er en midlertidig utviklingsside. Nettstedet er under arbeid."
+  },
+  "InquiryForm": {
+    "noJavaScript": "JavaScript må være aktivert for å sende skjemaet. Du kan også kontakte oss på e-post.",
+    "honeypot": "La dette feltet stå tomt.",
+    "submitting": "Sender …",
+    "errors": {
+      "required": "Fyll ut dette feltet.",
+      "emailInvalid": "Skriv inn en gyldig e-postadresse.",
+      "tooLong": "Bruk maksimalt {max} tegn.",
+      "invalid": "Kontroller verdien i dette feltet."
+    },
+    "feedback": {
+      "success": "Henvendelsen er sendt. Norvogn følger opp forespørselen din.",
+      "validation": "Kontroller de markerte feltene og prøv igjen.",
+      "invalidRequest": "Forespørselen kunne ikke behandles. Last inn siden på nytt og prøv igjen.",
+      "requestTooLarge": "Forespørselen er for stor. Forkort teksten og prøv igjen.",
+      "rateLimited": "Det er sendt for mange forespørsler på kort tid. Vent ett minutt før du prøver igjen.",
+      "unavailable": "Innsending er midlertidig utilgjengelig. Opplysningene dine er beholdt. Prøv igjen senere eller kontakt oss på e-post.",
+      "failed": "Vi kunne ikke bekrefte at henvendelsen ble sendt. Opplysningene dine er beholdt. Prøv igjen med de samme opplysningene, eller kontakt oss på e-post.",
+      "conflict": "Vi kunne ikke bekrefte denne henvendelsen. Kontakt oss på e-post før du sender den på nytt.",
+      "expired": "Dette innsendingsforsøket er utløpt. Kontakt oss på e-post før du sender den samme henvendelsen på nytt."
+    }
+  },
+  "InquiryEmail": {
+    "contactSubject": "Norvogn – Ny kontakthenvendelse",
+    "quoteSubject": "Norvogn – Ny tilbudsforespørsel",
+    "contactHeading": "Kontakthenvendelse",
+    "reference": "Referanse",
+    "consent": "Samtykke til oppfølging",
+    "privacy": "Personvernerklæring lest",
+    "acknowledged": "Bekreftet",
+    "notProvided": "Ikke oppgitt",
+    "footer": "Henvendelsen er sendt fra Norvogns nettsted. Svar på denne e-posten for å kontakte avsenderen."
   }
 }

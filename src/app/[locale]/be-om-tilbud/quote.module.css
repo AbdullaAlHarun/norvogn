@@ -253,15 +253,29 @@ textarea.input {
   min-width: 0;
 }
 
-.form .submit:disabled {
+.form .submit {
   border-color: var(--color-stone);
   background: var(--color-stone);
   color: var(--color-charcoal);
-  cursor: not-allowed;
 }
 
-.form .submit:disabled svg {
+.form .submit svg,
+.form .submit:hover svg {
   color: var(--color-charcoal);
+}
+
+.form .submit:not(:disabled):hover {
+  background: var(--color-stone);
+}
+
+.feedback {
+  margin-top: 12px;
+  font-size: 0.8125rem;
+  line-height: 1.75;
+}
+
+.feedback[role="alert"] {
+  color: var(--quote-error);
 }
 
 .submissionNote {

@@ -82,7 +82,7 @@ export default async function ContactPage() {
                 <p>{t("quotation.description")}</p>
               </section>
             </aside>
-            <NextIntlClientProvider locale={locale} messages={{ ContactForm: messages.ContactForm }}>
+            <NextIntlClientProvider locale={locale} messages={{ ContactForm: messages.ContactForm, InquiryForm: messages.InquiryForm }}>
               <ContactForm />
             </NextIntlClientProvider>
           </div>

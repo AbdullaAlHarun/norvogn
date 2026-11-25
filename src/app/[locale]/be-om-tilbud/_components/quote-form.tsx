@@ -3,13 +3,13 @@
 import { useState, type ChangeEvent, type FocusEvent, type FormEvent, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
+import { InquiryFeedback, InquiryHoneypot } from "@/components/forms/inquiry-controls";
+import { focusFirstError, useInquirySubmission, type DisplayErrors } from "@/components/forms/use-inquiry-submission";
+import { equipmentOptions, productTypes, type InquiryField } from "@/lib/inquiries/contracts";
 import styles from "../quote.module.css";
 
 type RequiredField = "fullName" | "email" | "privacy";
-type Errors = Partial<Record<RequiredField, string>>;
-
-const equipmentOptions = ["cooking", "refrigeration", "water", "ventilation", "storage", "lighting", "branding"] as const;
-const productTypes = ["trailer", "truck", "unsure"] as const;
+type Errors = DisplayErrors;
 
 function FormSection({ number, title, description, children }: {
   number: string;
@@ -31,6 +31,8 @@ function FormSection({ number, title, description, children }: {
 
 export function QuoteForm({ initialModel, privacyHref }: { initialModel: string; privacyHref: string }) {
   const t = useTranslations("QuoteForm");
+  const status = useTranslations("InquiryForm");
+  const submission = useInquirySubmission("quote");
   const [errors, setErrors] = useState<Errors>({});
 
   function errorFor(field: RequiredField, control: HTMLInputElement): string {
@@ -50,6 +52,7 @@ export function QuoteForm({ initialModel, privacyHref }: { initialModel: string;
       id: `quote-${field}`,
       name: field,
       required: true,
+      disabled: submission.pending,
       "aria-invalid": Boolean(errors[field]),
       "aria-describedby": errors[field] ? `quote-${field}-error` : undefined,
       onBlur: (event: FocusEvent<HTMLInputElement>) => validateField(field, event.currentTarget),
@@ -59,39 +62,70 @@ export function QuoteForm({ initialModel, privacyHref }: { initialModel: string;
     };
   }
 
-  function fieldError(field: RequiredField) {
+  function fieldError(field: InquiryField) {
     return errors[field] ? (
       <p id={`quote-${field}-error`} className={styles.error} role="status">{errors[field]}</p>
     ) : null;
   }
 
-  function preventSubmission(event: FormEvent<HTMLFormElement>) {
+  function fieldState(field: InquiryField, hint?: string) {
+    return {
+      disabled: submission.pending,
+      "aria-invalid": Boolean(errors[field]),
+      "aria-describedby": [hint, errors[field] ? `quote-${field}-error` : undefined].filter(Boolean).join(" ") || undefined,
+    };
+  }
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (submission.pending) return;
+    submission.clearFeedback();
+    const form = event.currentTarget;
     const nextErrors: Errors = {};
-    let firstInvalid: HTMLInputElement | undefined;
     for (const field of ["fullName", "email", "privacy"] as const) {
-      const control = event.currentTarget.elements.namedItem(field);
+      const control = form.elements.namedItem(field);
       if (control instanceof HTMLInputElement) {
-        nextErrors[field] = errorFor(field, control);
-        if (nextErrors[field] && !firstInvalid) firstInvalid = control;
+        const error = errorFor(field, control);
+        if (error) nextErrors[field] = error;
       }
     }
     setErrors(nextErrors);
-    firstInvalid?.focus();
+    if (Object.keys(nextErrors).length) { focusFirstError(form, nextErrors); return; }
+    const data = new FormData(form);
+    const result = await submission.submit({
+      productType: String(data.get("productType") ?? ""), model: String(data.get("model") ?? ""),
+      dimensions: String(data.get("dimensions") ?? ""), equipment: data.getAll("equipment").map(String),
+      concept: String(data.get("concept") ?? ""), region: String(data.get("region") ?? ""),
+      comments: String(data.get("comments") ?? ""), fullName: String(data.get("fullName") ?? ""),
+      email: String(data.get("email") ?? ""), phone: String(data.get("phone") ?? ""),
+      company: String(data.get("company") ?? ""), privacy: data.get("privacy") === "acknowledged",
+      website: String(data.get("website") ?? ""),
+    });
+    if (!result) return;
+    if (result.ok) { form.reset(); setErrors({}); }
+    else {
+      const serverErrors = submission.displayErrors(result.fieldErrors);
+      setErrors(serverErrors);
+      focusFirstError(form, serverErrors);
+    }
   }
 
   return (
     <form
+      method="post"
+      action="/api/inquiries/quote"
       aria-labelledby="quote-title"
       aria-describedby="quote-required-hint quote-submission-note"
       className={styles.form}
+      aria-busy={submission.pending}
       noValidate
-      onSubmit={preventSubmission}
+      onSubmit={handleSubmit}
     >
       <p id="quote-required-hint" className={styles.requiredHint}>{t("requiredHint")}</p>
+      <InquiryHoneypot kind="quote" />
 
       <FormSection number="01" title={t("sections.solution.heading")} description={t("sections.solution.description")}>
-        <fieldset className={styles.choiceGroup}>
+        <fieldset className={styles.choiceGroup} {...fieldState("productType")}>
           <legend>{t("productType.label")}</legend>
           <div className={styles.productTypes}>
             {productTypes.map((type) => (
@@ -102,20 +136,23 @@ export function QuoteForm({ initialModel, privacyHref }: { initialModel: string;
             ))}
           </div>
         </fieldset>
+        {fieldError("productType")}
         <div className={styles.field}>
           <label htmlFor="quote-model">{t("fields.model")}</label>
-          <input id="quote-model" name="model" type="text" maxLength={100} defaultValue={initialModel} className={styles.input} aria-describedby="quote-model-hint" />
+          <input id="quote-model" name="model" type="text" maxLength={100} defaultValue={initialModel} className={styles.input} {...fieldState("model", "quote-model-hint")} />
           <p id="quote-model-hint" className={styles.hint}>{t("helpers.model")}</p>
+          {fieldError("model")}
         </div>
       </FormSection>
 
       <FormSection number="02" title={t("sections.requirements.heading")} description={t("sections.requirements.description")}>
         <div className={styles.field}>
           <label htmlFor="quote-dimensions">{t("fields.dimensions")}</label>
-          <input id="quote-dimensions" name="dimensions" type="text" maxLength={120} className={styles.input} aria-describedby="quote-dimensions-hint" />
+          <input id="quote-dimensions" name="dimensions" type="text" maxLength={120} className={styles.input} {...fieldState("dimensions", "quote-dimensions-hint")} />
           <p id="quote-dimensions-hint" className={styles.hint}>{t("helpers.dimensions")}</p>
+          {fieldError("dimensions")}
         </div>
-        <fieldset className={styles.choiceGroup} aria-describedby="quote-equipment-hint">
+        <fieldset className={styles.choiceGroup} {...fieldState("equipment", "quote-equipment-hint")}>
           <legend>{t("equipment.label")}</legend>
           <p id="quote-equipment-hint" className={styles.equipmentHint}>{t("equipment.hint")}</p>
           <div className={styles.equipment}>
@@ -127,21 +164,25 @@ export function QuoteForm({ initialModel, privacyHref }: { initialModel: string;
             ))}
           </div>
         </fieldset>
+        {fieldError("equipment")}
         <div className={styles.field}>
           <label htmlFor="quote-concept">{t("fields.concept")}</label>
-          <textarea id="quote-concept" name="concept" rows={4} maxLength={3000} className={styles.input} aria-describedby="quote-concept-hint" />
+          <textarea id="quote-concept" name="concept" rows={4} maxLength={3000} className={styles.input} {...fieldState("concept", "quote-concept-hint")} />
           <p id="quote-concept-hint" className={styles.hint}>{t("helpers.concept")}</p>
+          {fieldError("concept")}
         </div>
       </FormSection>
 
       <FormSection number="03" title={t("sections.project.heading")} description={t("sections.project.description")}>
         <div className={styles.field}>
           <label htmlFor="quote-region">{t("fields.region")}</label>
-          <input id="quote-region" name="region" type="text" autoComplete="address-level2" maxLength={160} className={styles.input} />
+          <input id="quote-region" name="region" type="text" autoComplete="address-level2" maxLength={160} className={styles.input} {...fieldState("region")} />
+          {fieldError("region")}
         </div>
         <div className={styles.field}>
           <label htmlFor="quote-comments">{t("fields.comments")}</label>
-          <textarea id="quote-comments" name="comments" rows={4} maxLength={3000} className={styles.input} />
+          <textarea id="quote-comments" name="comments" rows={4} maxLength={3000} className={styles.input} {...fieldState("comments")} />
+          {fieldError("comments")}
         </div>
       </FormSection>
 
@@ -159,11 +200,13 @@ export function QuoteForm({ initialModel, privacyHref }: { initialModel: string;
           </div>
           <div className={styles.field}>
             <label htmlFor="quote-phone">{t("fields.phone")}</label>
-            <input id="quote-phone" name="phone" type="tel" autoComplete="tel" maxLength={40} className={styles.input} />
+            <input id="quote-phone" name="phone" type="tel" autoComplete="tel" maxLength={40} className={styles.input} {...fieldState("phone")} />
+            {fieldError("phone")}
           </div>
           <div className={styles.field}>
             <label htmlFor="quote-company">{t("fields.company")}</label>
-            <input id="quote-company" name="company" type="text" autoComplete="organization" maxLength={160} className={styles.input} />
+            <input id="quote-company" name="company" type="text" autoComplete="organization" maxLength={160} className={styles.input} {...fieldState("company")} />
+            {fieldError("company")}
           </div>
         </div>
         <div>
@@ -181,11 +224,12 @@ export function QuoteForm({ initialModel, privacyHref }: { initialModel: string;
       </FormSection>
 
       <div className={styles.submission}>
-        <Button type="submit" disabled arrow aria-describedby="quote-submission-note" className={styles.submit}>
-          {t("submit")}
+        <Button type="submit" disabled={submission.pending} arrow aria-describedby="quote-submission-note" className={styles.submit}>
+          {submission.pending ? status("submitting") : t("submit")}
         </Button>
         <div className={styles.submissionMessage}>
           <p id="quote-submission-note" className={styles.submissionNote}>{t("submissionNote")}</p>
+          <InquiryFeedback feedback={submission.feedback} className={styles.feedback} />
           <a href="mailto:post@norvogn.no" className={styles.emailLink}>{t("emailAlternative")} <span>post@norvogn.no</span></a>
         </div>
       </div>
