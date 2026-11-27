@@ -11,6 +11,7 @@ export const routing = defineRouting({
   pathnames: {
     "/": "/",
     "/matvogner": "/matvogner",
+    "/campere": { nb: "/campere", en: "/campers" },
     "/matvogner/[slug]": "/matvogner/[slug]",
     "/tilpasning": { nb: "/tilpasning", en: "/customization" },
     "/be-om-tilbud": { nb: "/tilbud", en: "/quote" },

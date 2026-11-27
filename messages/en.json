@@ -5,6 +5,7 @@
   },
   "Navigation": {
     "catalogue": "Mobile Food Units",
+    "campers": "Campers",
     "home": "Norvogn – home",
     "foodTrailers": "Food trailers",
     "foodTrucks": "Food trucks",
@@ -20,6 +21,63 @@
     "norwegian": "Norwegian Bokmål",
     "english": "English",
     "skipToContent": "Skip to content"
+  },
+  "Campers": {
+    "metadata": {
+      "title": "Campers | Norvogn",
+      "description": "Explore examples of campers and their interiors. Talk to Norvogn about your requirements and an individual quotation."
+    },
+    "quoteButton": "Request a camper quote",
+    "hero": {
+      "eyebrow": "Campers from Norvogn",
+      "heading": "Your own space. On wheels.",
+      "description": "A place to spend time, with room for your ideas. Explore our campers and talk to us about what you need.",
+      "imageAlt": "Silver camper viewed from the front at an angle, showing its windows, entrance door and drawbar.",
+      "caption": "Example camper."
+    },
+    "introduction": {
+      "eyebrow": "Room for your plans",
+      "heading": "Start with how you want to use the space.",
+      "description": "Tell us how you intend to use your camper, what you need space for and the look you have in mind. We help you explore a solution around your plans.",
+      "examples": "The photographs show examples, not a fixed model or standard equipment package. Configuration and equipment are confirmed with the supplier before a quotation is prepared."
+    },
+    "interior": {
+      "eyebrow": "A look inside",
+      "heading": "Space for everyday moments along the way.",
+      "description": "A closer look at the interior, seating area and kitchenette.",
+      "overviewAlt": "Camper interior with light cabinets, a kitchenette on the right and a central passage through the fittings.",
+      "overviewCaption": "Interior overview",
+      "loungeAlt": "Curved seating area with grey cushions, light curtains and windows at the end of the camper.",
+      "loungeCaption": "Lounge seating",
+      "kitchenetteAlt": "Camper kitchenette with a sink, hob, overhead cabinets and extraction hood.",
+      "kitchenetteCaption": "Kitchenette"
+    },
+    "possibilities": {
+      "eyebrow": "A conversation about your needs",
+      "heading": "What should your camper make room for?",
+      "description": "We discuss your requirements and explore the possibilities with the supplier. The topics below guide that conversation. Available solutions are confirmed individually.",
+      "layout": {
+        "heading": "Layout and space requirements",
+        "description": "Tell us how you intend to use the camper and which functions you need space for. We explore potential layouts with the supplier."
+      },
+      "interior": {
+        "heading": "Interior and material preferences",
+        "description": "Share your preferences for colours, surfaces and furnishings. Available materials and finishes need to be confirmed for your configuration."
+      },
+      "facilities": {
+        "heading": "Kitchen and bathroom requirements",
+        "description": "Describe what you need from a kitchen and bathroom. We check with the supplier which arrangements and equipment may be available."
+      },
+      "customization": {
+        "heading": "Individual customization",
+        "description": "Have other ideas or requirements? We include them in the discussion and confirm what is possible before preparing a quotation."
+      }
+    },
+    "quotation": {
+      "eyebrow": "Let's talk campers",
+      "heading": "Tell us about your plans.",
+      "description": "Contact us with your ideas and requirements. Norvogn reviews your inquiry and discusses suitable solutions with you before preparing an individual quotation."
+    }
   },
   "Footer": {
     "catalogue": "Mobile Food Units",
@@ -265,8 +323,15 @@
     "photoAlt": "Polished food trailer with an open serving hatch, visible wheels and drawbar, photographed outdoors."
   },
   "ProductCategories": {
-    "heading": "Find the right solution for your business",
-    "introduction": "Whether you need a flexible food trailer or a fully equipped food truck, we help you find a solution tailored to your concept.",
+    "heading": "Find the right solution for your needs",
+    "introduction": "Explore our food trailers, food trucks and campers, with solutions tailored to your ideas.",
+    "campers": {
+      "label": "MOBILE LIVING",
+      "title": "Campers",
+      "description": "Explore mobile spaces shaped around your individual needs, with possibilities for layout, interior and equipment.",
+      "link": "Explore campers",
+      "photoAlt": "Silver camper viewed from the front at an angle, showing its windows, entrance door and drawbar."
+    },
     "foodTrailers": {
       "label": "Towable",
       "title": "Food trailers",

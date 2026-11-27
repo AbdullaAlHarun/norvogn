@@ -5,6 +5,7 @@
   },
   "Navigation": {
     "catalogue": "Matvogner",
+    "campers": "Campere",
     "home": "Norvogn – forsiden",
     "foodTrailers": "Matvogner",
     "foodTrucks": "Foodtrucks",
@@ -20,6 +21,63 @@
     "norwegian": "Norsk bokmål",
     "english": "Engelsk",
     "skipToContent": "Hopp til innhold"
+  },
+  "Campers": {
+    "metadata": {
+      "title": "Campere | Norvogn",
+      "description": "Utforsk eksempler på campere og innredning. Snakk med Norvogn om dine behov og et individuelt tilbud."
+    },
+    "quoteButton": "Be om tilbud på camper",
+    "hero": {
+      "eyebrow": "Campere fra Norvogn",
+      "heading": "Ditt eget rom. På hjul.",
+      "description": "Et sted å være, med plass til dine ideer. Utforsk camperne våre og snakk med oss om hva du trenger.",
+      "imageAlt": "Sølvfarget camper sett skrått forfra, med vinduer, inngangsdør og tilhengerdrag.",
+      "caption": "Eksempel på camper."
+    },
+    "introduction": {
+      "eyebrow": "Rom for dine planer",
+      "heading": "Det begynner med hvordan du vil bruke rommet.",
+      "description": "Fortell oss hvordan du vil bruke camperen, hva du trenger plass til og hvilket uttrykk du ønsker. Vi hjelper deg med å utforske en løsning med utgangspunkt i dine planer.",
+      "examples": "Bildene viser eksempler, ikke en fast modell eller standard utstyrspakke. Utførelse og utstyr avklares med leverandøren før et tilbud utarbeides."
+    },
+    "interior": {
+      "eyebrow": "Et blikk på innsiden",
+      "heading": "Plass til hverdagen underveis.",
+      "description": "Et nærmere blikk på innredningen, sittegruppen og kjøkkenet.",
+      "overviewAlt": "Camperinteriør med lyse skap, kjøkkenbenk til høyre og en gang gjennom innredningen.",
+      "overviewCaption": "Interiøroversikt",
+      "loungeAlt": "Buet sittegruppe med grå puter, lyse gardiner og vinduer i camperens ende.",
+      "loungeCaption": "Sittegruppe",
+      "kitchenetteAlt": "Kjøkkenbenk i camper med vask, kokeplate, overskap og avtrekkshette.",
+      "kitchenetteCaption": "Kjøkken"
+    },
+    "possibilities": {
+      "eyebrow": "Dine behov, vår samtale",
+      "heading": "Hva skal camperen romme for deg?",
+      "description": "Vi går gjennom ønskene dine og undersøker mulighetene med leverandøren. Punktene under er temaer for samtalen. Hvilke løsninger som kan tilbys, bekreftes individuelt.",
+      "layout": {
+        "heading": "Planløsning og plassbehov",
+        "description": "Fortell hvordan du vil bruke camperen, og hvilke funksjoner du trenger plass til. Vi undersøker aktuelle planløsninger med leverandøren."
+      },
+      "interior": {
+        "heading": "Interiør og materialønsker",
+        "description": "Del ønsker om farger, overflater og innredning. Tilgjengelige materialer og utførelser må bekreftes for den aktuelle løsningen."
+      },
+      "facilities": {
+        "heading": "Kjøkken og bad",
+        "description": "Beskriv behovene dine for kjøkken og bad. Vi avklarer med leverandøren hvilke løsninger og hvilket utstyr som er aktuelt."
+      },
+      "customization": {
+        "heading": "Individuelle tilpasninger",
+        "description": "Har du andre ønsker eller ideer? Vi tar dem med i dialogen og avklarer hva som lar seg gjennomføre før et tilbud utarbeides."
+      }
+    },
+    "quotation": {
+      "eyebrow": "La oss snakke om camper",
+      "heading": "Fortell oss om planene dine.",
+      "description": "Ta kontakt med ønsker og behov. Norvogn vurderer henvendelsen og avklarer aktuelle løsninger med deg før vi utarbeider et individuelt tilbud."
+    }
   },
   "Footer": {
     "catalogue": "Matvogner",
@@ -265,8 +323,15 @@
     "photoAlt": "Blank matvogn med åpen serveringsluke, synlige hjul og drag, fotografert utendørs."
   },
   "ProductCategories": {
-    "heading": "Finn løsningen som passer deg",
-    "introduction": "Enten du trenger en fleksibel matvogn eller en fullt utstyrt foodtruck, hjelper vi deg med å finne en løsning tilpasset ditt konsept.",
+    "heading": "Finn den rette løsningen for dine behov",
+    "introduction": "Utforsk våre matvogner, food trucks og campere, med løsninger tilpasset dine ideer.",
+    "campers": {
+      "label": "MOBILE BOENHETER",
+      "title": "Campere",
+      "description": "Utforsk mobile boenheter med muligheter for individuell tilpasning av planløsning, interiør og utstyr.",
+      "link": "Utforsk campere",
+      "photoAlt": "Sølvfarget camper sett skrått forfra, med vinduer, inngangsdør og tilhengerdrag."
+    },
     "foodTrailers": {
       "label": "På tilhenger",
       "title": "Matvogner",

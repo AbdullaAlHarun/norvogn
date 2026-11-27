@@ -27,6 +27,7 @@ export async function SiteHeader({ locale }: { locale: Locale }) {
   const t = await getTranslations("Navigation");
   const items = [
     { href: "/matvogner", label: t("catalogue") },
+    { href: "/campere", label: t("campers") },
     { href: "/guider/kjopsguide", label: t("buyingGuide") },
     { href: "/om-oss", label: t("about") },
     { href: "/kontakt", label: t("contact") },

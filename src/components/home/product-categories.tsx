@@ -9,6 +9,7 @@ import styles from "./product-categories.module.css";
 const categories = [
   { key: "foodTrailers", href: "/matvogner", image: "/images/home/food_trailer.png" },
   { key: "foodTrucks", href: "/matvogner", image: "/images/home/food_truck.png" },
+  { key: "campers", href: "/campere", image: "/images/campers/exterior.webp" },
 ] as const;
 
 export async function ProductCategories() {
@@ -37,7 +38,7 @@ export async function ProductCategories() {
                   src={image}
                   alt={t(`${key}.photoAlt`)}
                   fill
-                  sizes="(min-width: 1600px) 293px, (min-width: 1024px) 18vw, (min-width: 768px) 46vw, calc(100vw - 40px)"
+                  sizes="(min-width: 1408px) 421px, (min-width: 1024px) 30vw, (min-width: 768px) 46vw, calc(100vw - 40px)"
                   className={styles.image}
                 />
               </div>
