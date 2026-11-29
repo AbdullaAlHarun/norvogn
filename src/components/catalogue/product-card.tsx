@@ -2,6 +2,7 @@ import type { Locale } from "next-intl";
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import type { catalogueModels } from "@/data/catalogue";
+import { getCatalogueModelName } from "@/data/catalogue";
 import { getPathname } from "@/i18n/navigation";
 import { ModelArrow } from "./model-arrow";
 import { ProductImage } from "./product-image";
@@ -13,6 +14,7 @@ export async function ProductCard({ model, locale, idPrefix = "model" }: {
   idPrefix?: string;
 }) {
   const t = await getTranslations({ locale, namespace: "Catalogue" });
+  const name = getCatalogueModelName(model, locale);
   const id = `${idPrefix}-${model.id}`;
 
   return (
@@ -22,10 +24,10 @@ export async function ProductCard({ model, locale, idPrefix = "model" }: {
         prefetch={false}
         className={styles.card}
       >
-        <ProductImage model={model} pending={t("imagePending")} imageAlt={t("imageAlt", { model: model.name })} />
+        <ProductImage model={model} pending={t("imagePending")} imageAlt={t("imageAlt", { model: name })} />
         <div className={styles.cardCopy}>
           <p className={styles.category}>{t(`categories.${model.category}`)}</p>
-          <h3 id={`${id}-title`}>{model.name}</h3>
+          <h3 id={`${id}-title`}>{name}</h3>
           <p className={styles.description}>{t(`models.${model.key}.description`)}</p>
           <span className={styles.modelLink}>
             <span id={`${id}-link`}>{t("viewModel")}</span>

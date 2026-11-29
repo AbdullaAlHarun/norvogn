@@ -8,6 +8,11 @@ import highRoofImage from "../../public/images/catalogue/norvogn/highroofvw1-nor
 import sideOpeningImage from "../../public/images/catalogue/norvogn/sideopeningvw1-norvogn.webp";
 import citroenImage from "../../public/images/catalogue/norvogn/towablecitroen1-norvogn.webp";
 import mirrorImage from "../../public/images/catalogue/norvogn/mirroredairstream1-norvogn.webp";
+import compactExterior from "../../public/images/catalogue/compact/dsc02926-30.webp";
+import compactSide from "../../public/images/catalogue/compact/dsc02911-19.webp";
+import compactInterior from "../../public/images/catalogue/compact/dsc02930-33.webp";
+import compactReverse from "../../public/images/catalogue/compact/dsc02940-43.webp";
+import compactWorkArea from "../../public/images/catalogue/compact/dsc02932-35.webp";
 
 export type ModelCategory = "trailer" | "truck" | "kiosk" | "unconfirmed";
 
@@ -35,6 +40,7 @@ const definitions = [
   { id: 7, key: "sideOpening", slug: "side-opening-roof-vw-food-truck", category: "unconfirmed", classificationEvidence: "No propulsion or towable configuration established by source features." },
   { id: 8, key: "citroen", slug: "towable-citroen-high-roof-food-trailer", category: "trailer", classificationEvidence: "Explicitly described as towable in source." },
   { id: 9, key: "mirror", slug: "mirror-stainless-steel-airstream-food-trailer", category: "trailer", classificationEvidence: "Explicit trailer description with axle and brake system in source." },
+  { id: 10, key: "compact", slug: "compact-food-trailer", category: "trailer", classificationEvidence: "Explicit food-trailer entry on supplier catalogue 1 PDF page 24. Original photographs show a tow bar, distinct body profile, side/end serving openings and a drinks-service interior; not merely a colour variant of the page 25 Air Stream example." },
 ] as const satisfies readonly Omit<CatalogueModel, "image">[];
 
 export type ModelContentKey = (typeof definitions)[number]["key"];
@@ -46,6 +52,9 @@ const approvedImages = {
   1: squareImage, 2: airstreamImage, 3: bakasImage,
   4: t1Image, 5: kioskImage, 6: highRoofImage,
   7: sideOpeningImage, 8: citroenImage, 9: mirrorImage,
+  // Local development approved for Compact; image rights and clean originals
+  // remain pre-publication requirements. Existing embedded branding is retained.
+  10: compactExterior,
 } as const;
 
 export const catalogueModels = definitions.map((definition) => {
@@ -58,11 +67,17 @@ export const catalogueModels = definitions.map((definition) => {
     // Original records and image references are retained without reinterpretation.
     source,
     image: approvedImages[definition.id] as CatalogueModel["image"],
-    // Only approved Norvogn-branded assets belong in the public gallery.
-    // Source paths are retained separately; never duplicate an image for slots.
-    photographs: [approvedImages[definition.id]] satisfies CataloguePhotograph[],
+    // Source paths stay separate. Compact's original embedded marks are retained
+    // for the approved local review; never duplicate a photograph for slots.
+    photographs: definition.id === 10
+      ? [compactExterior, compactSide, compactInterior, compactReverse, compactWorkArea] satisfies CataloguePhotograph[]
+      : [approvedImages[definition.id]] satisfies CataloguePhotograph[],
   };
 });
+
+export function getCatalogueModelName(model: (typeof catalogueModels)[number], locale: "nb" | "en") {
+  return model.source.localizedNames?.[locale] ?? model.name;
+}
 
 export function getCatalogueModel(slug: string) {
   return catalogueModels.find((model) => model.slug === slug);
@@ -75,6 +90,7 @@ const relatedModelIds = {
   1: [2, 8, 9], 2: [9, 1, 8], 3: [5, 4, 6],
   4: [6, 7, 3], 5: [3, 1, 2], 6: [4, 7, 3],
   7: [6, 4, 3], 8: [1, 2, 9], 9: [2, 1, 8],
+  10: [2, 9, 1],
 } as const satisfies Record<ModelId, readonly ModelId[]>;
 
 export function getRelatedModels(id: ModelId) {

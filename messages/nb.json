@@ -702,6 +702,7 @@
       "reset": "Vis alle matvogner"
     },
     "models": {
+      "compact": { "description": "Kompakt matvogn for kaffe, drikke, takeaway og mindre matkonsepter. Planløsning og utstyr avklares ut fra dine behov." },
       "square": { "description": "Matvogntilhenger med rettlinjet form. Planløsning og utstyr avklares for ditt konsept." },
       "airstream": { "description": "Matvogntilhenger beskrevet med overflate i blankt eller matt rustfritt stål." },
       "bakas": { "description": "Kaffevogn med dekorativt ratt og dashbord. Endelig utførelse avklares med produsenten." },
@@ -740,6 +741,10 @@
       "configuration": "Utførelse og eventuell motorisering må bekreftes for denne modellen."
     },
     "models": {
+      "compact": {
+        "design": "Avrundet matvogn med et kompakt uttrykk og serveringsåpninger på siden og i enden i den avbildede utførelsen. Bildene viser et eksempel på innredning for drikkeservering.",
+        "use": "Kan være aktuell for en kaffebar, drikkeservering, takeaway eller et mindre matkonsept. Vi vurderer planløsning og utstyr sammen med deg ut fra meny, arbeidsflyt og driftsbehov."
+      },
       "square": {
         "design": "Rettlinjet matvogntilhenger med serveringsåpning på langsiden. Modellen gir et enkelt utgangspunkt for å diskutere innvendig planløsning og utvendig profilering.",
         "use": "Et utgangspunkt for et mobilt mat- eller serveringskonsept. Ønsket meny og arbeidsflyt legger føringer for hvilke tilpasninger som bør avklares."
@@ -808,6 +813,9 @@
       "other": "Øvrige detaljer"
     },
     "labels": {
+      "compactServing": "Serveringsåpninger",
+      "compactWorkAreas": "Arbeidsflater og oppbevaring",
+      "compactEquipment": "Utstyr etter behov",
       "paint": "Lakkering",
       "outlets": "Stikkontakter",
       "combinedEntry": "Elektro, vann og hjul",
@@ -856,6 +864,9 @@
       "cabinetOptions": "Skaptilpasning"
     },
     "items": {
+      "compactServing": "Bildene viser serveringsåpninger på siden og i enden av vognen.",
+      "compactWorkAreas": "Den avbildede innredningen har arbeidsflater og oppbevaring rundt en midtgang. Planløsningen avklares for din arbeidsflyt.",
+      "compactEquipment": "Utstyr velges og avtales individuelt ut fra meny og driftsbehov. Utstyret på bildene er eksempler.",
       "twoTonePaint": "Tofarget lakkering.",
       "countryOutlets": "Fire stikkontakter oppgitt som tilpasset kundens land; kontakttype og egnethet må bekreftes.",
       "utilityPackage": "Elboks, vannopplegg, elektroopplegg og hjul.",

@@ -1,6 +1,10 @@
-// Exact manufacturer wording is retained as the lookup key and on every
-// returned item. Never infer standard equipment, approvals or motorization.
+// Existing manufacturer wording is retained as the lookup key. Compact's
+// editorial observations and consultation topics are explicitly labelled.
+// Never infer standard equipment, approvals or motorization.
 const featureMessageKeys = {
+  "Photo observation: side and end serving openings": "compactServing",
+  "Photo observation: work surfaces and storage": "compactWorkAreas",
+  "Consultation topic: individually agreed equipment": "compactEquipment",
   "Two color paint": "twoTonePaint",
   "Customer country standard outlets (4 pcs)": "countryOutlets",
   "Electric box, Water road, Electric road, Wheels": "utilityPackage",
@@ -79,6 +83,9 @@ export type ProductFeatureCategory = (typeof productFeatureCategories)[number];
 // Presentation metadata only: the qualified translations and source wording
 // remain authoritative. Mixed or unclear source entries belong in Other details.
 const featurePresentation = {
+  compactServing: ["exterior", "compactServing"],
+  compactWorkAreas: ["kitchen", "compactWorkAreas"],
+  compactEquipment: ["kitchen", "compactEquipment"],
   twoTonePaint: ["exterior", "paint"],
   countryOutlets: ["kitchen", "outlets"],
   utilityPackage: ["other", "combinedEntry"],

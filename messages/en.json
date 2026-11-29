@@ -702,6 +702,7 @@
       "reset": "Show all models"
     },
     "models": {
+      "compact": { "description": "A compact serving trailer for coffee, beverages, takeaway and smaller food concepts. Layout and equipment are agreed around your requirements." },
       "square": { "description": "A food trailer with a straight-sided design. Layout and equipment are discussed for your concept." },
       "airstream": { "description": "A food trailer described with a polished or matte stainless-steel finish." },
       "bakas": { "description": "A coffee unit with a decorative steering wheel and dashboard. The final configuration requires manufacturer confirmation." },
@@ -740,6 +741,10 @@
       "configuration": "The applicable configuration and any motorization must be confirmed for this model."
     },
     "models": {
+      "compact": {
+        "design": "A rounded trailer with a compact profile and side and end serving openings in the configuration shown. The photographs present an example interior arranged for drinks service.",
+        "use": "A potential starting point for a coffee bar, beverage service, takeaway or a smaller food concept. We assess layout and equipment with you around your menu, workflow and operational requirements."
+      },
       "square": {
         "design": "A straight-sided food trailer with a serving opening along the side. The model provides a starting point for discussing interior layout and exterior branding.",
         "use": "A starting point for a mobile food or service concept. Your intended menu and workflow guide the customization options that need to be clarified."
@@ -808,6 +813,9 @@
       "other": "Other details"
     },
     "labels": {
+      "compactServing": "Serving openings",
+      "compactWorkAreas": "Work surfaces and storage",
+      "compactEquipment": "Equipment for your concept",
       "paint": "Paint finish",
       "outlets": "Outlets",
       "combinedEntry": "Electrical, water & wheels",
@@ -856,6 +864,9 @@
       "cabinetOptions": "Cabinet customization"
     },
     "items": {
+      "compactServing": "The photographs show serving openings on the side and end of the trailer.",
+      "compactWorkAreas": "The example interior has work surfaces and storage around a central aisle. The layout is agreed for your workflow.",
+      "compactEquipment": "Equipment is selected and agreed individually around your menu and operational needs. Equipment shown in photographs is illustrative.",
       "twoTonePaint": "Two-tone paint.",
       "countryOutlets": "Four outlets described as matched to the customer’s country; outlet type and suitability must be confirmed.",
       "utilityPackage": "Electrical box, water installations, electrical wiring and wheels.",

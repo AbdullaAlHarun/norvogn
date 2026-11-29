@@ -254,5 +254,31 @@
                 "Rain curtain equipped with sealing strips for better protection"
             ]
         }
+    },
+    {
+        "id": 10,
+        "name": "Compact Food Trailer",
+        "localizedNames": {
+            "nb": "Kompakt matvogn",
+            "en": "Compact Food Trailer"
+        },
+        "dimensions": "",
+        "length": "",
+        "materials": "",
+        "images": [
+            "Food Truck/加水印/Airstream/DSC02926-30.jpg",
+            "Food Truck/加水印/Airstream/DSC02911-19.jpg",
+            "Food Truck/加水印/Airstream/DSC02930-33.jpg",
+            "Food Truck/加水印/Airstream/DSC02940-43.jpg",
+            "Food Truck/加水印/Airstream/DSC02932-35.jpg"
+        ],
+        "details": {
+            "evidence": "Editorial photo observations and Norvogn consultation topics, not a manufacturer standard-equipment list. Separate supplier entry on catalogue 1 PDF page 24; page 25 depicts the existing Air Stream configuration. Dimensions and material claims are withheld pending confirmation.",
+            "features": [
+                "Photo observation: side and end serving openings",
+                "Photo observation: work surfaces and storage",
+                "Consultation topic: individually agreed equipment"
+            ]
+        }
     }
 ]
