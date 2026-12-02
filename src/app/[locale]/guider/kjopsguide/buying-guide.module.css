@@ -42,7 +42,7 @@
 
 .heroImage {
   object-fit: cover;
-  object-position: 80% 60%;
+  object-position: 50% 57%;
 }
 
 .choice {
@@ -314,7 +314,7 @@
     position: absolute;
     z-index: -1;
     inset: 0;
-    background: linear-gradient(90deg, var(--color-warm-white) 0%, var(--color-warm-white) 45%, rgb(247 245 241 / 96%) 49%, rgb(247 245 241 / 0%) 68%);
+    background: linear-gradient(90deg, var(--color-warm-white) 0%, var(--color-warm-white) 50%, rgb(247 245 241 / 96%) 54%, rgb(247 245 241 / 0%) 69%);
     pointer-events: none;
   }
 
@@ -329,7 +329,7 @@
   }
 
   .heroImage {
-    object-position: 50% 60%;
+    object-position: 50% 56%;
   }
 
   .choiceLayout {
@@ -339,6 +339,10 @@
 }
 
 @media (min-width: 1200px) {
+  .hero::after {
+    background: linear-gradient(90deg, var(--color-warm-white) 0%, var(--color-warm-white) 39%, rgb(247 245 241 / 96%) 43%, rgb(247 245 241 / 0%) 58%);
+  }
+
   .planningLayout {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     column-gap: clamp(40px, 4vw, 64px);

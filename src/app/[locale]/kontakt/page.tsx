@@ -39,10 +39,10 @@ export default async function ContactPage() {
             />
             <figure className={styles.heroMedia}>
               <Image
-                src="/images/contact/norvogn-contact-hero.png"
+                src="/images/contact/norvogn-contact-hero-authentic.webp"
                 alt={t("hero.imageAlt")}
-                width={1920}
-                height={819}
+                width={2400}
+                height={1600}
                 sizes="(min-width: 1362px) 1280px, (min-width: 667px) 94vw, calc(100vw - 40px)"
                 loading="eager"
                 className={styles.heroImage}

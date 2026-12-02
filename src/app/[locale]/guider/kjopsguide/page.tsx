@@ -47,7 +47,7 @@ export default async function BuyingGuidePage() {
         </Container>
         <div className={styles.heroMedia}>
           <Image
-            src="/images/contact/norvogn-contact-hero.png"
+            src="/images/guides/buying-guide-interior.webp"
             alt={t("introduction.imageAlt")}
             fill
             sizes="(min-width: 1024px) 72vw, 100vw"

@@ -40,10 +40,10 @@ export async function HomeHero() {
 
         <figure className={styles.media}>
           <Image
-            src="/images/home/norvogn-hero.png"
+            src="/images/home/norvogn-hero-refined.webp"
             alt={t("photoAlt")}
-            width={1586}
-            height={992}
+            width={2400}
+            height={1500}
             sizes="(min-width: 1024px) 66vw, 100vw"
             preload
             className={styles.image}
