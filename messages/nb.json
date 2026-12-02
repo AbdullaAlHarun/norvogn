@@ -617,12 +617,12 @@
         "water": {
           "heading": "Vasker og vannsystemer",
           "description": "Planlegg for håndvask, oppvask og vann til tilberedning. Vi diskuterer muligheter for vasker og vannsystemer med produsenten.",
-          "imageAlt": "Utsnitt av en designillustrasjon som viser vask og arbeidsbenker i en matvogn."
+          "imageAlt": "Vask og armatur ved arbeidsbenker i rustfritt stål inne i en matvogn."
         },
         "ventilation": {
           "heading": "Ventilasjon og avtrekk",
           "description": "Matlagingen og ønsket utstyr er utgangspunktet for å avklare muligheter for ventilasjon og avtrekk med produsenten.",
-          "imageAlt": "Utsnitt av en avtrekkshette i rustfritt stål inne i en matvogn."
+          "imageAlt": "Avtrekkshette med skråstilte metallfiltre inne i en matvogn."
         },
         "worktops": {
           "heading": "Arbeidsflater og oppbevaring",
@@ -632,7 +632,7 @@
         "electrical": {
           "heading": "Elektriske systemer og belysning",
           "description": "Beskriv strømbehovet til utstyret og hvor du ønsker arbeidslys. Mulighetene avklares for den aktuelle modellen og konfigurasjonen.",
-          "imageAlt": "Pendellampe over arbeidsområdet inne i en matvogn."
+          "imageAlt": "Runde taklamper og overskap inne i en matvogn."
         },
         "exterior": {
           "heading": "Utvendig finish og profilering",

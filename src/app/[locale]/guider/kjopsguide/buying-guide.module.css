@@ -200,14 +200,9 @@
   transform-origin: 82% 48%;
 }
 
-.waterIllustration {
-  transform: scale(2.3);
-  transform-origin: 42% 60%;
-}
-
-.ventilationPhoto {
-  transform: scale(3.8);
-  transform-origin: 60% 40%;
+.preparedPhoto {
+  object-fit: contain;
+  object-position: center;
 }
 
 .worktopsPhoto {
@@ -219,11 +214,6 @@
   object-position: 80% 50%;
   transform: scale(2.4);
   transform-origin: 110% 45%;
-}
-
-.electricalPhoto {
-  transform: scale(4.2);
-  transform-origin: 43% 35%;
 }
 
 .photoPending {

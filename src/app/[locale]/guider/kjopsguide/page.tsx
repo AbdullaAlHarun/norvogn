@@ -19,13 +19,15 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function BuyingGuidePage() {
   const t = await getTranslations("BuyingGuide");
 
+  const croppedImageSizes = "(min-width: 768px) 1100px, 1400px";
+  const preparedImageSizes = "(min-width: 1440px) 274px, (min-width: 1200px) 20vw, (min-width: 768px) 30vw, (min-width: 560px) 45vw, calc(100vw - 40px)";
   const kitchenTopics = [
-    { key: "cooking", image: "/images/home/food_trailer.png", crop: styles.cookingPhoto },
-    { key: "water", image: "/images/customization/norvogn_trailer_interior_v2.png", crop: styles.waterIllustration },
-    { key: "ventilation", image: "/images/home/food_trailer.png", crop: styles.ventilationPhoto },
-    { key: "worktops", image: "/images/home/food_trailer.png", crop: styles.worktopsPhoto },
-    { key: "electrical", image: "/images/home/food_trailer.png", crop: styles.electricalPhoto },
-    { key: "exterior", image: "/images/contact/norvogn-contact-hero.png", crop: styles.exteriorPhoto },
+    { key: "cooking", image: "/images/home/food_trailer.png", crop: styles.cookingPhoto, sizes: croppedImageSizes },
+    { key: "water", image: "/images/guides/water-system-norvogn.webp", crop: styles.preparedPhoto, sizes: preparedImageSizes },
+    { key: "ventilation", image: "/images/guides/ventilation-norvogn.webp", crop: styles.preparedPhoto, sizes: preparedImageSizes },
+    { key: "worktops", image: "/images/home/food_trailer.png", crop: styles.worktopsPhoto, sizes: croppedImageSizes },
+    { key: "electrical", image: "/images/guides/ceiling-lighting-norvogn.webp", crop: styles.preparedPhoto, sizes: preparedImageSizes },
+    { key: "exterior", image: "/images/contact/norvogn-contact-hero.png", crop: styles.exteriorPhoto, sizes: croppedImageSizes },
   ] as const;
 
   return (
@@ -119,7 +121,7 @@ export default async function BuyingGuidePage() {
               <p className={styles.accentNote}>{t("stage03.confirmation")}</p>
             </div>
             <ul className={styles.kitchenItems}>
-              {kitchenTopics.map(({ key, image, crop }) => (
+              {kitchenTopics.map(({ key, image, crop, sizes }) => (
                 <li key={key} className={styles.kitchenCard}>
                   <div className={styles.cardMedia}>
                     {image ? (
@@ -127,11 +129,10 @@ export default async function BuyingGuidePage() {
                         src={image}
                         alt={t(`stage03.items.${key}.imageAlt`)}
                         fill
-                        sizes="(min-width: 768px) 1100px, 1400px"
+                        sizes={sizes}
                         className={`${styles.cardImage} ${crop}`}
                       />
                     ) : <p className={styles.photoPending}>{t("stage03.photoPending")}</p>}
-                    {key === "water" && <span className={styles.mediaLabel}>{t("stage03.illustrationLabel")}</span>}
                   </div>
                   <div className={styles.cardCopy}>
                     <h3>{t(`stage03.items.${key}.heading`)}</h3>
