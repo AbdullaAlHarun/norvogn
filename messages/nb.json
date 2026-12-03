@@ -3,6 +3,47 @@
     "title": "Norvogn | Under utvikling",
     "description": "Midlertidig utviklingsside for Norvogn. Nettstedet er under arbeid."
   },
+  "CustomerProjects": {
+    "eyebrow": "VÅRE LEVERANSER",
+    "heading": "Fra idé til virkelighet.",
+    "introduction": "Se hvordan vi gjør kundens idé til en mobil løsning, tilpasset deres behov og konsept.",
+    "status": "Levert i Norge",
+    "projects": {
+      "classic": {
+        "title": "Klassisk design. Nye muligheter.",
+        "description": "En spesialtilpasset mobil matenhet med klassisk design, levert til en av våre kunder i Norge."
+      }
+    },
+    "gallery": {
+      "open": "Se prosjektbilder",
+      "close": "Lukk",
+      "previous": "Forrige bilde",
+      "next": "Neste bilde",
+      "position": "Bilde {current} av {total}"
+    },
+    "photos": {
+      "openHatch": {
+        "alt": "Grønn mobil matenhet med åpen serveringsluke, sett skrått forfra på en verkstedplass.",
+        "caption": "Åpen serveringsluke"
+      },
+      "transport": {
+        "alt": "Grønn mobil matenhet med lukket serveringsluke på lasteplanet til en rød Viking-transportbil.",
+        "caption": "Under transport"
+      },
+      "delivery": {
+        "alt": "Grønn mobil matenhet med åpen serveringsluke utenfor en MENY-butikk.",
+        "caption": "Utenfor en MENY-butikk"
+      },
+      "front": {
+        "alt": "Grønn mobil matenhet sett skrått forfra med lukket serveringsluke, ved fraktcontainere.",
+        "caption": "Sett skrått forfra"
+      },
+      "side": {
+        "alt": "Grønn mobil matenhet sett fra siden med lukket serveringsluke og fraktcontainere i bakgrunnen.",
+        "caption": "Sett fra siden"
+      }
+    }
+  },
   "Navigation": {
     "catalogue": "Matvogner",
     "campers": "Campere",

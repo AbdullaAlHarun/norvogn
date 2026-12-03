@@ -3,6 +3,47 @@
     "title": "Norvogn | Under development",
     "description": "Temporary development page for Norvogn. The website is under construction."
   },
+  "CustomerProjects": {
+    "eyebrow": "OUR DELIVERIES",
+    "heading": "From concept to reality.",
+    "introduction": "See how we turn our customers’ ideas into mobile solutions tailored to their needs and concepts.",
+    "status": "Delivered in Norway",
+    "projects": {
+      "classic": {
+        "title": "Classic design. New possibilities.",
+        "description": "A customized mobile food unit with classic styling, delivered to one of our customers in Norway."
+      }
+    },
+    "gallery": {
+      "open": "View project gallery",
+      "close": "Close",
+      "previous": "Previous image",
+      "next": "Next image",
+      "position": "Image {current} of {total}"
+    },
+    "photos": {
+      "openHatch": {
+        "alt": "Green mobile food unit with its serving hatch open, viewed from the front at an industrial yard.",
+        "caption": "Open serving hatch"
+      },
+      "transport": {
+        "alt": "Green mobile food unit with its serving hatch closed on the bed of a red Viking transport truck.",
+        "caption": "During transport"
+      },
+      "delivery": {
+        "alt": "Green mobile food unit with its serving hatch open outside a MENY supermarket.",
+        "caption": "Outside a MENY supermarket"
+      },
+      "front": {
+        "alt": "Front three-quarter view of the green mobile food unit with its serving hatch closed beside shipping containers.",
+        "caption": "Front three-quarter view"
+      },
+      "side": {
+        "alt": "Side view of the green mobile food unit with its serving hatch closed and shipping containers behind it.",
+        "caption": "Side profile"
+      }
+    }
+  },
   "Navigation": {
     "catalogue": "Mobile Food Units",
     "campers": "Campers",

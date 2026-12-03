@@ -1,0 +1,298 @@
+.section {
+  padding-block: 30px 44px;
+}
+
+.container {
+  max-width: 88rem;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 64px;
+  align-items: end;
+  margin-bottom: 28px;
+}
+
+.heading h2 {
+  font-size: clamp(1.875rem, 3vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+}
+
+.introduction {
+  max-width: 45ch;
+  padding-bottom: 2px;
+  color: var(--ui-muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.project + .project {
+  margin-top: 48px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+}
+
+.lead {
+  position: relative;
+  min-width: 0;
+  aspect-ratio: 5 / 4;
+  overflow: hidden;
+}
+
+.lead img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.support {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 16px;
+  min-height: 0;
+}
+
+.support figure {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.support img {
+  object-fit: cover;
+  object-position: 50% 58%;
+}
+
+.details {
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+  align-items: end;
+  margin-top: 24px;
+}
+
+.description {
+  max-width: 680px;
+  min-width: 0;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 9px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.status::before {
+  content: "";
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  background: var(--color-copper);
+  border-radius: 50%;
+}
+
+.description h3 {
+  font-size: clamp(1.4375rem, 2vw, 1.75rem);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.035em;
+}
+
+.projectDescription {
+  max-width: 65ch;
+  margin-top: 10px;
+  color: var(--ui-muted);
+  font-size: 0.9375rem;
+  line-height: 1.75;
+}
+
+.galleryAction {
+  flex: none;
+  gap: 24px;
+  align-self: end;
+  min-height: 46px;
+  padding: 6px 0;
+  border: 0;
+  border-bottom: 1px solid var(--color-copper);
+  border-radius: 0;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  letter-spacing: 0;
+  text-align: start;
+}
+
+.dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 24px 32px;
+  border: 0;
+  background: var(--color-charcoal);
+  color: var(--color-warm-white);
+}
+
+.dialog::backdrop {
+  background: var(--color-charcoal);
+}
+
+.dialogLayout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  height: 100%;
+  gap: 20px;
+}
+
+.dialogHeader, .dialogFooter {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.dialogHeader p {
+  min-width: 0;
+}
+
+.closeButton, .galleryControls button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--color-muted-grey);
+  background: transparent;
+  color: var(--color-warm-white);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.closeButton {
+  flex-shrink: 0;
+}
+
+.dialogImage {
+  position: relative;
+  flex: 1;
+  min-height: 160px;
+}
+
+.dialogImage img {
+  object-fit: contain;
+}
+
+.caption {
+  min-width: 0;
+  max-width: 75ch;
+  color: var(--color-stone);
+}
+
+.position {
+  font-size: 0.75rem;
+}
+
+.galleryControls {
+  display: flex;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
+.galleryControls button {
+  width: 44px;
+  height: 44px;
+  padding: 8px;
+  font-size: 1rem;
+}
+
+.dialog button:focus-visible {
+  outline-color: var(--color-warm-white);
+  box-shadow: 0 0 0 3px var(--color-charcoal);
+}
+
+.dialog button:hover {
+  border-color: var(--color-warm-white);
+}
+
+@media (max-width: 767px) {
+  .section {
+    padding-block: 24px 36px;
+  }
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .introduction {
+    font-size: 0.9375rem;
+  }
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .lead {
+    aspect-ratio: 1137 / 852;
+  }
+  .support {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 12px;
+  }
+  .support figure {
+    aspect-ratio: 3 / 4;
+  }
+  .support img {
+    object-fit: contain;
+    object-position: center;
+  }
+  .details {
+    display: block;
+    margin-top: 22px;
+  }
+  .galleryAction {
+    margin-top: 20px;
+  }
+  .dialog {
+    padding: 16px 20px;
+  }
+  .dialogHeader {
+    font-size: 0.75rem;
+  }
+  .dialogFooter {
+    align-items: start;
+    font-size: 0.8125rem;
+  }
+  .galleryControls {
+    gap: 8px;
+  }
+}
+
+@media (max-height: 480px) {
+  .dialogLayout {
+    height: auto;
+  }
+  .dialogImage {
+    flex: none;
+    height: 50dvh;
+  }
+}
