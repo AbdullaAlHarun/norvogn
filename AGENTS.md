@@ -29,7 +29,7 @@ Build a trustworthy, premium, bilingual digital showroom that turns product disc
 - Use `next-intl` for localization if compatible with the installed Next.js version; verify the current integration instructions before installing.
 - Use Zod for server-side validation when implementing forms.
 - Resend will handle transactional inquiry email in the relevant later phase.
-- GitHub hosts source code; Netlify is the planned deployment provider; Domeno is the planned domain/mailbox provider.
+- GitHub hosts source code; Cloudflare Workers through OpenNext is the selected deployment target (replacing Netlify); Domeno is the planned domain/mailbox provider. See `docs/cloudflare-deployment.md` for migration and protected deployment acceptance.
 - Domain `norvogn.no` has **not** yet been purchased. Do not configure production DNS or claim production email is live.
 - Version 1 uses typed local product data; **no CMS, database, admin dashboard, authentication, payment system, or customer accounts**.
 - Do not add dependencies, services, or architectural complexity without explaining why they are needed.
@@ -175,7 +175,7 @@ Do not build the form backend or configure Resend before its approved phase.
 5. **Customization and forms** — guided inquiry experience and validation.
 6. **Email integration** — Resend, security, delivery handling, localized notifications.
 7. **SEO and QA** — accessibility, performance, metadata, tests.
-8. **Deployment** — Netlify, domain/DNS, email verification, launch checks.
+8. **Deployment** — Cloudflare Workers, domain/DNS, email verification, launch checks.
 
 Do not skip phases or implement later-phase functionality without explicit approval.
 

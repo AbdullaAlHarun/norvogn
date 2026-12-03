@@ -2,6 +2,12 @@
 
 3 December 2026. Starting commit: `0362b7fb82b08adc6a3db9d39863b0dceb016c9a`.
 
+Migration follow-up: Cloudflare Workers through OpenNext now replaces the Netlify
+hosting target described in this historical report. See
+[Cloudflare migration](cloudflare-deployment.md) for current configuration and
+acceptance gates. Existing content approvals remain in effect; Cloudflare
+processor/transfer verification replaces the Netlify-specific hosting gate.
+
 ## Corrections
 
 Both privacy policies retain the approved ten-section layout and controller details: Norvogn AS, organization number 938 723 176, Lysaker torg 5, 1366 Lysaker, Norway, post@norvogn.no.

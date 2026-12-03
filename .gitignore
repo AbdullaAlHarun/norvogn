@@ -16,6 +16,10 @@
 # next.js
 /.next/
 /out/
+/.open-next/
+/.wrangler/
+.dev.vars
+.dev.vars.*
 
 # Local Task 09 design proposal and review assets
 /design/task-09-customer-project/

@@ -58,7 +58,7 @@ export default async function PrivacyPage() {
                 br: () => <br />,
                 email: (chunks) => <a href="mailto:post@norvogn.no">{chunks}</a>,
                 authority: (chunks) => <a href="https://www.datatilsynet.no/">{chunks}</a>,
-                netlify: (chunks) => <a href="https://www.netlify.com/pdf/netlify-dpa.pdf">{chunks}</a>,
+                cloudflare: (chunks) => <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">{chunks}</a>,
                 resend: (chunks) => <a href="https://resend.com/security/gdpr">{chunks}</a>,
                 domene: (chunks) => <a href="https://www.domene.no/brukerbetingelser/">{chunks}</a>,
                 legalName: company.legalName,

@@ -14,7 +14,7 @@ globalThis.fetch = noNetwork;
 
 // Transpile the small server module graph in memory; no extra test dependency,
 // generated source files, dotenv loading or changes to the Next.js build config.
-function loadServer(entry) {
+function loadServer(entry, mocks = {}) {
   const cache = new Map();
   function load(file) {
     if (cache.has(file)) return cache.get(file).exports;
@@ -28,6 +28,8 @@ function loadServer(entry) {
       }).outputText;
       const resolve = (id) => {
         if (id === "server-only") return {};
+        if (Object.hasOwn(mocks, id)) return mocks[id];
+        if (id.startsWith("@/")) return load(`${path.resolve("src", id.slice(2))}.ts`);
         if (!id.startsWith(".")) return require(id);
         const target = path.resolve(path.dirname(file), id);
         return load(existsSync(target) ? target : `${target}.ts`);
@@ -51,6 +53,65 @@ const quote = (overrides = {}) => ({
 const request = (body, headers = {}) => new Request("https://norvogn.example/api/inquiries/contact", {
   method: "POST", headers: { origin: "https://norvogn.example", "content-type": "application/json", ...headers },
   body: typeof body === "string" ? body : JSON.stringify(body),
+});
+
+test("Cloudflare inquiry limiting shares the IP/domain bucket and fails closed", async () => {
+  const { checkInquiryRateLimit } = loadServer("rate-limit");
+  const keys = [];
+  const binding = { limit: async ({ key }) => { keys.push(key); return { success: keys.length === 1 }; } };
+  const contactRequest = new Request("https://norvogn.example/api/inquiries/contact", { headers: { "CF-Connecting-IP": "192.0.2.1", "X-Forwarded-For": "spoofed" } });
+  const quoteRequest = new Request("https://norvogn.example/api/inquiries/quote", { headers: { "CF-Connecting-IP": "192.0.2.1", "X-Forwarded-For": "different" } });
+  assert.equal(await checkInquiryRateLimit(contactRequest, binding), "allowed");
+  assert.equal(await checkInquiryRateLimit(quoteRequest, binding), "limited");
+  assert.deepEqual(keys, ["norvogn.example:192.0.2.1", "norvogn.example:192.0.2.1"]);
+  assert.equal(await checkInquiryRateLimit(contactRequest), "unavailable");
+  assert.equal(await checkInquiryRateLimit(contactRequest, { limit: async () => { throw Error("binding failure"); } }), "unavailable");
+  const unidentified = [];
+  await checkInquiryRateLimit(new Request("https://norvogn.example/api/inquiries/contact"), { limit: async ({ key }) => { unidentified.push(key); return { success: true }; } });
+  assert.deepEqual(unidentified, ["norvogn.example:unidentified"]);
+});
+
+test("inquiry routes enforce platform protection before reaching delivery", async () => {
+  let contextCalls = 0;
+  let deliveryCalls = 0;
+  let contextFailure = false;
+  let binding;
+  const { POST } = loadServer("../../app/api/inquiries/[kind]/route", {
+    "@opennextjs/cloudflare": { getCloudflareContext: async () => {
+      contextCalls++;
+      if (contextFailure) throw Error("private platform error");
+      return { env: { INQUIRY_RATE_LIMITER: binding } };
+    } },
+    "@/lib/inquiries/handler": { handleInquiry: async (_request, kind) => {
+      deliveryCalls++;
+      return Response.json({ ok: true, kind });
+    } },
+  });
+  const invoke = (kind = "contact") => POST(request(contact()), { params: Promise.resolve({ kind }) });
+  assert.equal((await invoke("unknown")).status, 404);
+  assert.equal(contextCalls, 0);
+  for (const failure of [false, true]) {
+    contextFailure = failure;
+    const unavailable = await invoke();
+    assert.equal(unavailable.status, 503);
+    assert.deepEqual(await unavailable.json(), { ok: false, code: "unavailable" });
+    assert.equal(unavailable.headers.get("cache-control"), "no-store");
+  }
+  contextFailure = false;
+  binding = { limit: async () => ({ success: false }) };
+  const limited = await invoke("quote");
+  assert.equal(limited.status, 429);
+  assert.equal(limited.headers.get("retry-after"), "60");
+  assert.equal(limited.headers.get("cache-control"), "no-store");
+  assert.deepEqual(await limited.json(), { ok: false, code: "rateLimited" });
+  assert.equal(deliveryCalls, 0);
+  binding = { limit: async () => ({ success: true }) };
+  for (const kind of ["contact", "quote"]) {
+    const allowed = await invoke(kind);
+    assert.equal(allowed.status, 200);
+    assert.deepEqual(await allowed.json(), { ok: true, kind });
+  }
+  assert.equal(deliveryCalls, 2);
 });
 
 async function withEmailEnv(callback) {
