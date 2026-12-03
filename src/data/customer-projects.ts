@@ -12,6 +12,9 @@ type CustomerProject = {
 };
 
 // Owner-confirmed delivery in Norway. Image order is editorial, not chronological.
+// On 2026-12-03 the owner approved public website publication of these five
+// photographs (Norvogn7, 6, 5, 2, 1), preserving existing treatments and layouts.
+// Permission record: docs/task13-launch-readiness.md.
 // Norvogn4 is withheld pending the person's publication permission; Norvogn8 is a render.
 // Neither the customer's identity nor the unit's motorization is established here.
 export const customerProjects = [

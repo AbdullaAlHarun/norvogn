@@ -39,7 +39,7 @@ export default async function PrivacyPage() {
           <header className={styles.header}>
             <h1 id="privacy-title">{t("title")}</h1>
             <p className={styles.updated}>
-              {t("lastUpdated")} <time dateTime="2026-10-30">{t("date")}</time>
+              {t("lastUpdated")} <time dateTime="2026-12-03">{t("date")}</time>
             </p>
             <p className={styles.introduction}>{t("introduction")}</p>
           </header>
@@ -58,6 +58,9 @@ export default async function PrivacyPage() {
                 br: () => <br />,
                 email: (chunks) => <a href="mailto:post@norvogn.no">{chunks}</a>,
                 authority: (chunks) => <a href="https://www.datatilsynet.no/">{chunks}</a>,
+                netlify: (chunks) => <a href="https://www.netlify.com/pdf/netlify-dpa.pdf">{chunks}</a>,
+                resend: (chunks) => <a href="https://resend.com/security/gdpr">{chunks}</a>,
+                domene: (chunks) => <a href="https://www.domene.no/brukerbetingelser/">{chunks}</a>,
                 legalName: company.legalName,
                 organizationNumber: company.organizationNumber,
                 street: company.address.street,

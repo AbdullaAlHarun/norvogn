@@ -6,6 +6,8 @@ import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
+// Owner approved all four existing showroom images for public website use on
+// 2026-12-03. Permission record: docs/task13-launch-readiness.md.
 import exterior from "../../../../public/images/campers/exterior.webp";
 import interior from "../../../../public/images/campers/interior.webp";
 import lounge from "../../../../public/images/campers/lounge.webp";

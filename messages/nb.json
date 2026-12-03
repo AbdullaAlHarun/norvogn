@@ -159,7 +159,7 @@
     },
     "title": "Personvernerklæring",
     "lastUpdated": "Sist oppdatert:",
-    "date": "30. oktober 2026",
+    "date": "3. desember 2026",
     "introduction": "Norvogn AS tar personvernet ditt på alvor. Denne personvernerklæringen forklarer hvordan vi behandler personopplysninger når du besøker nettstedet vårt, kontakter oss, ber om et tilbud eller inngår en avtale med oss.",
     "sections": {
       "controller": {
@@ -168,31 +168,31 @@
       },
       "data": {
         "heading": "Hvilke personopplysninger behandler vi?",
-        "body": "<p>Når du kontakter oss eller ber om et tilbud, kan vi behandle:</p><ul><li>Navn og eventuelt firmanavn</li><li>E-postadresse og telefonnummer</li><li>Opplysninger du oppgir i meldinger og henvendelser</li><li>Ønsker og behov knyttet til matvogn, foodtruck, størrelse, utstyr og tilpasninger</li><li>Opplysninger som er nødvendige for å utarbeide tilbud, inngå avtaler og følge opp bestillinger</li></ul><p>Nettstedet og tjenesteleverandørene som benyttes, kan også behandle tekniske opplysninger som IP-adresse, tidspunkt for forespørsler og nødvendig drifts- og sikkerhetsinformasjon.</p><p>Vi ber deg om ikke å sende sensitive personopplysninger som ikke er nødvendige for henvendelsen.</p>"
+        "body": "<p>Kontaktskjemaet ber om navn, e-postadresse og melding. Telefonnummer er valgfritt. Tilbudsskjemaet ber om navn og e-postadresse; du kan også oppgi telefonnummer, firmanavn, produkttype, modell, ønskede mål, utstyr, matkonsept, leveringsområde og kommentarer. Ikke send sensitive opplysninger eller informasjon som er unødvendig for henvendelsen.</p><p>Innsendingen inneholder også språk, en referanse for å håndtere forsøk på gjentatt innsending og bekreftelsen på at personvernerklæringen er lest. IP-adresse, tidspunkt, forespurt nettadresse og nødvendig teknisk informasjon kan behandles ved hosting, feilsøking og beskyttelse mot misbruk.</p><p>Skjemaopplysninger sendes til Norvogns e-postmottak. Applikasjonen har ingen kundedatabase og lagrer ikke skjemainnhold i nettleserens varige lagring. E-postleverandørene behandler meldingsinnhold og leveringsdata.</p>"
       },
       "purposes": {
         "heading": "Formål og behandlingsgrunnlag",
-        "body": "<p>Vi behandler personopplysninger for å:</p><p><strong>Besvare henvendelser:</strong> Vi bruker kontaktopplysningene dine og innholdet i henvendelsen for å svare på spørsmål og følge opp kommunikasjonen. Behandlingsgrunnlaget er normalt vår berettigede interesse i å håndtere relevante henvendelser, jf. GDPR artikkel 6 nr. 1 bokstav f.</p><p><strong>Utarbeide tilbud:</strong> Vi bruker opplysninger om dine behov og ønsket produkt for å vurdere mulige løsninger og utarbeide individuelle tilbud. Behandlingsgrunnlaget kan være GDPR artikkel 6 nr. 1 bokstav b når du ber om tiltak før en eventuell avtale, eller bokstav f når vi følger opp en generell forretningshenvendelse.</p><p><strong>Gjennomføre avtaler:</strong> Dersom du blir kunde, behandler vi nødvendige opplysninger for å administrere bestilling, leveranse og kundekommunikasjon, jf. GDPR artikkel 6 nr. 1 bokstav b der dette gjelder en avtale med deg som privatperson. For kontaktpersoner hos bedriftskunder kan bokstav f være relevant.</p><p><strong>Oppfylle lovpålagte plikter:</strong> Vi oppbevarer nødvendige opplysninger når dette kreves etter blant annet bokførings- og regnskapsregler, jf. GDPR artikkel 6 nr. 1 bokstav c.</p><p><strong>Beskytte og drifte nettstedet:</strong> Nødvendig teknisk behandling kan skje for sikkerhet, feilretting og stabil drift, basert på vår berettigede interesse, jf. GDPR artikkel 6 nr. 1 bokstav f.</p>"
+        "body": "<p><strong>Besvare henvendelser:</strong> Vi bruker opplysningene for å svare på spørsmål og følge opp dialogen. Behandlingsgrunnlaget er vår berettigede interesse i relevant kundekommunikasjon, jf. GDPR artikkel 6 nr. 1 bokstav f. Det samme gjelder kontaktpersoner som henvender seg på vegne av en virksomhet.</p><p><strong>Utarbeide tilbud og gjennomføre avtaler:</strong> Når du som privatperson ber om et tilbud med sikte på en avtale, behandler vi nødvendige opplysninger for tiltak på din anmodning før avtaleinngåelse, jf. artikkel 6 nr. 1 bokstav b. Dette grunnlaget gjelder også nødvendig oppfølging av en avtale med deg. Kommunikasjon med bedriftskunders kontaktpersoner bygger på bokstav f.</p><p><strong>Lovpålagte plikter:</strong> Nødvendig oppbevaring av regnskaps- og avtaledokumentasjon bygger på artikkel 6 nr. 1 bokstav c der loven krever det.</p><p><strong>Sikkerhet og drift:</strong> Teknisk behandling og begrensning av misbruk bygger på vår berettigede interesse i et sikkert og tilgjengelig nettsted, jf. artikkel 6 nr. 1 bokstav f.</p><p>Avkryssingen i skjemaene bekrefter at du har lest personvernerklæringen. Den er ikke et samtykke til markedsføring. Skjemaene tilbyr ikke automatisk profilering eller automatiserte avgjørelser om tilbud. Du kan kontakte oss for informasjon om interesseavveiningen.</p>"
       },
       "retention": {
         "heading": "Hvor lenge lagrer vi opplysningene?",
-        "body": "<p>Vi oppbevarer personopplysninger bare så lenge det er nødvendig for formålet de ble samlet inn for.</p><p>For henvendelser og tilbud som ikke fører til en avtale, er vårt mål å slette eller anonymisere opplysningene senest <strong>12 måneder etter siste relevante kontakt</strong>.</p><p>Opplysninger kan oppbevares lenger ved dokumenterte unntak dersom det er nødvendig for å håndtere en pågående sak, dokumentere rettskrav eller oppfylle lovpålagte plikter.</p><p>Opplysninger knyttet til gjennomførte kjøp, fakturaer og regnskapsdokumentasjon oppbevares i samsvar med gjeldende lovkrav.</p>"
+        "body": "<p>Lagringstiden avhenger av om henvendelsen fortsatt følges opp, om den fører til en avtale, og om opplysninger er nødvendige for lovpålagte plikter eller et konkret rettskrav.</p><p>Henvendelser som ikke fører til en avtale, gjennomgås og unødvendig korrespondanse slettes senest <strong>12 måneder etter siste relevante kontakt</strong>. Opplysninger kan oppbevares lenger når det er nødvendig for en dokumentert pågående sak, en lovpålagt plikt eller et konkret rettskrav.</p><p>Gjennomgangen omfatter innboks, sendt e-post, arkiv, papirkurv og eventuelle lokale kopier. Unødvendige meldinger og vedlegg slettes. Slettingen håndteres gjennom gjennomgang av e-post, ikke automatisk i applikasjonen.</p><p>Du kan be om sletting ved å kontakte <email>post@norvogn.no</email>. En slik forespørsel må vurderes opp mot eventuelle lovpålagte oppbevaringskrav og konkrete rettskrav. Fakturaer og annen regnskapsdokumentasjon omfattes av lovens egne oppbevaringskrav.</p><p>Leverandørenes driftslogger og sikkerhetskopier kan ha andre lagringstider enn Norvogns korrespondanse. Sletting av e-post hos Norvogn innebærer ikke nødvendigvis umiddelbar sletting av alle leverandørkopier. Kontakt oss for informasjon om lagring og sletting hos leverandørene.</p>"
       },
       "recipients": {
         "heading": "Hvem kan motta personopplysningene?",
-        "body": "<p>Personopplysninger kan behandles av leverandører som hjelper oss med nødvendig drift, hosting, e-postkommunikasjon og andre tekniske tjenester.</p><p>Når det er nødvendig for å vurdere eller gjennomføre en bestilling, kan relevante opplysninger om produktønsker og spesifikasjoner deles med produsenter eller andre samarbeidspartnere. Vi begrenser delingen til det som er nødvendig, og deler ikke kundens kontaktopplysninger med produsenter uten et relevant formål og behandlingsgrunnlag.</p><p>Vi selger ikke personopplysningene dine.</p>"
+        "body": "<p>Følgende leverandører inngår i behandlingen av henvendelser:</p><ul><li><strong>Netlify:</strong> Valgt leverandør for hosting av nettstedet og serverbehandling av skjemainnsendinger, inkludert teknisk drift og beskyttelse mot misbruk.</li><li><strong>Resend:</strong> Leverer e-post fra skjemaene til Norvogn via senderregionen Irland (eu-west-1), med det verifiserte avsendersubdomenet send.norvogn.no. Resend behandler meldingsinnhold, kontaktopplysninger og leveringsdata.</li><li><strong>domene.no (Domene AS):</strong> Leverer bedriftens e-posttjeneste, som mottar og oppbevarer henvendelser og brukes til videre korrespondanse.</li></ul><p>Relevant produktgrunnlag kan deles med produsenter når det er nødvendig for å vurdere en forespørsel. Dette gir ikke en generell tillatelse til å dele personlige kontaktopplysninger. Opplysninger kan også måtte utleveres når loven krever det. Vi selger ikke personopplysningene dine.</p>"
       },
       "transfers": {
         "heading": "Overføring av opplysninger utenfor EØS",
-        "body": "<p>Noen leverandører eller produsenter kan befinne seg utenfor Det europeiske økonomiske samarbeidsområdet (EØS).</p><p>Dersom personopplysninger overføres utenfor EØS, skal vi sørge for at overføringen har et gyldig rettslig grunnlag og nødvendige beskyttelsestiltak etter GDPR. Opplysninger om faktiske mottakerland og overføringsmekanismer må fremgå av den endelige erklæringen når disse er kartlagt.</p>"
+        "body": "<p>En europeisk senderregion hos Resend gjelder utsendelsen av e-post. Resend opplyser at kundedata, inkludert meldingsinnhold og leveringslogger, lagres og behandles i USA. Regionvalget innebærer derfor ikke at opplysningene bare behandles i EØS. Netlify benytter også internasjonal infrastruktur og underleverandører.</p><p>Leverandørene publiserer informasjon om databehandling og overføringer: <netlify>Netlifys databehandleravtale</netlify>, <resend>Resends personverninformasjon</resend> og <domene>domene.no sine vilkår og databehandleravtale</domene>.</p><p>Kontakt <email>post@norvogn.no</email> for informasjon om mottakere, behandling utenfor EØS og overføringsgrunnlag.</p>"
       },
       "cookies": {
         "heading": "Informasjonskapsler og tekniske data",
-        "body": "<p>Nettstedet bruker tekniske funksjoner for navigasjon, språkvalg og visning av innhold. Den nåværende applikasjonskoden setter ikke informasjonskapsler og bruker ikke localStorage eller sessionStorage. Språkvalget følger nettadressen og lagres ikke i en informasjonskapsel.</p><p>Vi har ikke implementert analyseverktøy, sporingspiksler, markedsføringsteknologi eller innebygget tredjepartsinnhold.</p><p>Teknisk behandling hos den endelige hostingleverandøren må gjennomgås før publisering. Eventuelle endringer i informasjonskapsler eller lignende teknologier skal beskrives i denne erklæringen.</p><p>Eventuelle analyse- eller markedsføringsteknologier som krever samtykke, skal ikke aktiveres før gyldig samtykke er innhentet.</p>"
+        "body": "<p>Applikasjonen setter ikke informasjonskapsler og bruker ikke localStorage eller sessionStorage. Språket følger nettadressen. Skjemainnhold og referansen for gjentatt innsending holdes midlertidig i minnet på siden, ikke i varig nettleserlagring.</p><p>Det er ikke installert analyseverktøy, sporingspiksler, markedsføringsskript eller innebygget tredjepartsinnhold. Netlify behandler nødvendige tekniske opplysninger for å levere og beskytte nettstedet.</p>"
       },
       "rights": {
         "heading": "Dine rettigheter",
-        "body": "<p>Etter personvernregelverket kan du, avhengig av situasjonen, ha rett til å:</p><ul><li>Få informasjon om hvordan opplysningene dine behandles</li><li>Be om innsyn i personopplysningene dine</li><li>Få uriktige opplysninger rettet</li><li>Be om sletting av opplysninger</li><li>Be om begrensning av behandlingen</li><li>Protestere mot behandling som bygger på berettiget interesse</li><li>Få utlevert opplysninger i et strukturert format når vilkårene for dataportabilitet er oppfylt</li></ul><p>Du kan kontakte oss på <email>post@norvogn.no</email> for å utøve rettighetene dine.</p>"
+        "body": "<p>Avhengig av vilkårene i personvernregelverket kan du:</p><ul><li>Be om informasjon og innsyn i personopplysningene dine</li><li>Be om retting av uriktige opplysninger</li><li>Be om sletting eller begrensning av behandlingen</li><li>Protestere mot behandling basert på berettiget interesse</li><li>Be om dataportabilitet når vilkårene er oppfylt</li></ul><p>Kontakt <email>post@norvogn.no</email> for å utøve rettighetene dine. Vi skal normalt svare innen én måned. Ved behov kan vi be om opplysninger som er nødvendige for å bekrefte identiteten din. Rettighetene kan være begrenset av lovpålagte oppbevaringskrav eller andre lovlige unntak.</p>"
       },
       "complaints": {
         "heading": "Klage til Datatilsynet",
@@ -591,14 +591,14 @@
     "email": "E-postadresse",
     "phone": "Telefonnummer (valgfritt)",
     "message": "Melding",
-    "consent": "Jeg samtykker til at Norvogn bruker opplysningene jeg sender inn for å svare på henvendelsen min.",
+    "consent": "Jeg har lest personvernerklæringen og forstår at Norvogn bruker opplysningene for å besvare henvendelsen min.",
     "submit": "Send henvendelse",
     "errors": {
       "fullName": "Skriv inn fullt navn.",
       "email": "Skriv inn e-postadressen din.",
       "emailInvalid": "Skriv inn en gyldig e-postadresse.",
       "message": "Skriv en melding.",
-      "consent": "Du må samtykke til at vi bruker opplysningene for å svare på henvendelsen."
+      "consent": "Bekreft at du har lest personvernerklæringen."
     }
   },
   "BuyingGuide": {
@@ -964,7 +964,7 @@
       "power": "Strømtilkobling",
       "electricalSystem": "Elektrosystem",
       "servingWindow": "Serveringsvindu",
-      "axleRating": "Akselens komponentkapasitet",
+      "axleRating": "Aksler og lasteevne",
       "windowLatch": "Vinduslås",
       "roadLighting": "Kjørelys og signallys",
       "jointing": "Sammenføyning",
@@ -979,7 +979,7 @@
       "compactWorkAreas": "Den avbildede innredningen har arbeidsflater og oppbevaring rundt en midtgang. Planløsningen avklares for din arbeidsflyt.",
       "compactEquipment": "Utstyr velges og avtales individuelt ut fra meny og driftsbehov. Utstyret på bildene er eksempler.",
       "twoTonePaint": "Tofarget lakkering.",
-      "countryOutlets": "Fire stikkontakter oppgitt som tilpasset kundens land; kontakttype og egnethet må bekreftes.",
+      "countryOutlets": "Stikkontakter omtales i produsentgrunnlaget; antall, kontakttype og egnethet for norsk bruk må bekreftes.",
       "utilityPackage": "Elboks, vannopplegg, elektroopplegg og hjul.",
       "axleVariants": "Utførelser med én eller to aksler.",
       "ambiguousTyreJacks": "Produsenten oppgir «185 R15 Tire Jacks». Betegnelsen må avklares, blant annet om den gjelder dekk og støttebein/jekker.",
@@ -988,61 +988,61 @@
       "steelWorkbench": "Arbeidsbenk i rustfritt stål.",
       "vinRoadClaim": "VIN-identifikasjon oppgitt av produsenten. Veibruk og eventuell registrering i Norge må avklares ut fra dokumentasjonen for den konkrete utførelsen.",
       "alKoBrakes": "Bremsesystem for drag oppgitt som «AL KO»; merke og utførelse må bekreftes.",
-      "countrySockets": "Fire stikkontakter oppgitt som tilpasset kundens land; kontakttype og egnethet må bekreftes.",
+      "countrySockets": "Stikkontakter omtales i produsentgrunnlaget; antall, kontakttype og egnethet for norsk bruk må bekreftes.",
       "ledLights": "LED-belysning.",
       "electricalBox": "Elboks.",
       "waterInstallation": "Vannopplegg.",
       "electricalWiring": "Elektroopplegg.",
       "steelTowBar": "Drag i rustfritt stål.",
       "axle": "Aksel.",
-      "tyre185R15": "Dekkbetegnelse 185 R15.",
+      "tyre185R15": "Produsentopplysning: dekkbetegnelse 185 R15. Må bekreftes for valgt utførelse.",
       "jacks": "Støttebein/jekker (type må bekreftes).",
-      "roadChassisClaim": "Chassis omtalt av produsenten som beregnet for veibruk; egnethet og dokumentasjon for bruk i Norge må bekreftes.",
+      "roadChassisClaim": "Chassis, veibruk og eventuell registrering i Norge må avklares ut fra dokumentasjonen for den konkrete utførelsen.",
       "wheels": "Hjul.",
       "twinAxles": "To aksler.",
-      "tyre185R13": "Dekkbetegnelse 185 R13.",
+      "tyre185R13": "Produsentopplysning: dekkbetegnelse 185 R13. Må bekreftes for valgt utførelse.",
       "decorativeControls": "Dekorativt ratt og dashbord.",
-      "customerOutlets": "Fire stikkontakter oppgitt etter kundens standard; kontakttype og utførelse må bekreftes.",
+      "customerOutlets": "Stikkontakter omtales i produsentgrunnlaget; antall, kontakttype og egnethet for norsk bruk må bekreftes.",
       "kioskControls": "Dekorativt ratt og dashbord oppgitt for kioskvarianten.",
       "functionalControls": "Funksjonelt ratt og dashbord omtales; aktuell variant og funksjon må bekreftes.",
-      "batteries": "Fem vedlikeholdsfrie batterier oppgitt; batterispesifikasjoner og aktuell variant må bekreftes.",
+      "batteries": "Batterier omtales for enkelte varianter; antall, type, kapasitet og aktuell utførelse må bekreftes.",
       "electricDriverSeats": "Førerseter oppgitt for den elektriske varianten.",
       "decorativeTowBar": "Dekorativt drag oppgitt for tilhengervarianten; trekkfunksjon og utførelse må avklares.",
       "exteriorPaint": "Utvendig lakkering.",
       "tyre": "Dekk (betegnelse ikke oppgitt).",
-      "voltageThree": "Oppgitte spenningsalternativer: 110 V / 220 V / 380 V. Aktuell strømforsyning og utførelse må bekreftes.",
-      "tyre165R14": "Dekkbetegnelse 165 R14.",
+      "voltageThree": "Strømforsyning, spenning og tilkoblinger må bekreftes for valgt utførelse og bruk i Norge.",
+      "tyre165R14": "Produsentopplysning: dekkbetegnelse 165 R14. Må bekreftes for valgt utførelse.",
       "waterSystemIncluding": "Vannsystem med vasker, pumpe, vannvarmer og rent- og spillvannstanker.",
       "modelSelection": "Valg av tilpassbar modell omtales; hvilke utførelser som tilbys, må avklares.",
       "graphicsLighting": "Individuell tilpasning av dekor og belysning omtales.",
-      "optionalEngine": "Motor omtales som tilvalg. Produsenten oppgir hastighet opptil 40–60 km/t og rekkevidde opptil 80 km; aktuell utførelse og ytelse må bekreftes.",
-      "standardsClaim": "Produsenten oppgir samsvar med over 50 nasjonale standarder. Hvilke standarder som gjelder, og dokumentasjonen for dette, må avklares.",
-      "lightingClaim": "Belysningssystem omtalt med vekt på sikkerhet og visuelt uttrykk; utførelse og dokumentasjon må bekreftes.",
+      "optionalEngine": "Eventuell motorisering, ytelse og tilhørende dokumentasjon må avklares for den konkrete utførelsen.",
+      "standardsClaim": "Gjeldende krav, samsvarsdokumentasjon og eventuelle godkjenninger må verifiseres for den konkrete modellen og bruken i Norge.",
+      "lightingClaim": "Belysningsløsning og tilhørende dokumentasjon må bekreftes for valgt utførelse.",
       "frontAppearance": "Tilpasning av frontens utseende omtales i produsentbeskrivelsen.",
       "interiorWorktops": "Innvendig rom omtalt som romslig, med arbeidsbord i rustfritt stål og sklisikkert aluminiumsgulv.",
-      "voltageTwo": "Oppgitte spenningsalternativer: 110 V / 220 V. Aktuell strømforsyning og utførelse må bekreftes.",
-      "tyre165R13": "Dekkbetegnelse 165 R13.",
+      "voltageTwo": "Strømforsyning, spenning og tilkoblinger må bekreftes for valgt utførelse og bruk i Norge.",
+      "tyre165R13": "Produsentopplysning: dekkbetegnelse 165 R13. Må bekreftes for valgt utførelse.",
       "colourChoice": "Tilpassbart fargevalg.",
       "waterSystem": "Vannsystem med vasker, pumpe, vannvarmer og rent- og spillvannstanker.",
       "powerConnection": "Støpsel, strømvern og ekstern strømtilførsel.",
-      "electricalSafetyClaim": "Elektrosystem omtalt av produsenten med vekt på sikkerhet; utførelse, vernetiltak og dokumentasjon må bekreftes.",
+      "electricalSafetyClaim": "Elektroanleggets utførelse, vernetiltak og dokumentasjon må avklares for valgt modell og bruk i Norge.",
       "frontLighting": "Tilpassbart frontdesign med belysning.",
       "sideServingWindow": "Sideåpnet vindu for servering og synlighet.",
-      "tyres185R15": "Dekkbetegnelse 185 R15.",
+      "tyres185R15": "Produsentopplysning: dekkbetegnelse 185 R15. Må bekreftes for valgt utførelse.",
       "ralColours": "Fargevalg etter RAL-fargekart.",
-      "waterSystemVariants": "Vannsystem med vasker omtalt for EU-/USA-utførelser, pumpe, vannvarmer og rent- og spillvannstanker; aktuelle komponenter må bekreftes.",
+      "waterSystemVariants": "Vannsystem med vasker, pumpe, vannvarmer og rent- og spillvannstanker omtales i produsentgrunnlaget. Aktuelle komponenter og egnethet må bekreftes.",
       "powerConduit": "Støpsel, elektroføringer og ekstern strømtilførsel.",
-      "torsionAxleClaim": "Torsjonsaksel oppgitt av produsenten for 2 tonn; komponentens kapasitet og aktuell utførelse må bekreftes. Dette er ikke oppgitt som kjøretøyets nyttelast.",
-      "windowLatch": "Låsebeslag for vindu, omtalt som et sikkerhetstiltak.",
+      "torsionAxleClaim": "Akseltype, tillatt aksellast, totalvekt og nyttelast må dokumenteres for den konkrete utførelsen.",
+      "windowLatch": "Låsebeslag for vindu omtales; utførelse må bekreftes.",
       "roadLighting": "Bremselys, kjørelys, skiltlys og det produsenten omtaler som «triangle alarm light»; funksjon og utførelse må avklares.",
       "smoothJointing": "Sammenføyningsprosess omtalt som grunnlag for en jevn, sømløs overflate.",
       "sideCabinets": "Doble sideskap i rustfritt stål med låser.",
       "interiorFinishes": "Tilpassbar innvendig utførelse med fliser eller vegger i rustfritt stål.",
-      "tyre165R15": "Dekkbetegnelse 165 R15.",
+      "tyre165R15": "Produsentopplysning: dekkbetegnelse 165 R15. Må bekreftes for valgt utførelse.",
       "waterSystemPipes": "Vannsystem med vasker, pumpe, vannvarmer, rent- og spillvannstanker samt rør.",
       "electricalSystem": "Elektrosystem med støpsel, elektroføringer og ekstern strømtilførsel.",
-      "doorLock": "Dørlås med innvendige og utvendige sikkerhetsmekanismer, slik produsenten beskriver det.",
-      "brakeComponentsClaim": "Bremsesystem omtalt med komponenter av høy kvalitet; komponentenes spesifikasjoner må bekreftes.",
+      "doorLock": "Innvendig og utvendig dørlåsing omtales i produsentgrunnlaget; utførelse må bekreftes.",
+      "brakeComponentsClaim": "Bremsesystemets komponenter, egnethet og dokumentasjon må bekreftes for valgt utførelse.",
       "workbenchJointing": "Sammenføyningsprosess for sømløs overgang mellom vegg og arbeidsbenk, slik produsenten beskriver det.",
       "customCabinets": "Tilpassede doble skap i rustfritt stål med lås.",
       "rainCurtain": "«Regngardin» med tetningslister, slik produsenten beskriver det; utførelse og beskyttelsesnivå må avklares."
@@ -1079,7 +1079,7 @@
     "quoteSubject": "Norvogn – Ny tilbudsforespørsel",
     "contactHeading": "Kontakthenvendelse",
     "reference": "Referanse",
-    "consent": "Samtykke til oppfølging",
+    "consent": "Personvernerklæring lest",
     "privacy": "Personvernerklæring lest",
     "acknowledged": "Bekreftet",
     "notProvided": "Ikke oppgitt",

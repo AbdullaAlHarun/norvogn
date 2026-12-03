@@ -108,6 +108,6 @@ Automated accessibility checks are not a complete manual WCAG certification. Tem
 2. Verify the deployed domain in Search Console, submit the existing bilingual sitemap, inspect representative localized canonical/hreflang URLs and monitor indexing. No analytics scripts have been installed.
 3. Run Google's live Rich Results Test against deployed Organization and breadcrumb pages. Eligibility does not guarantee a search feature.
 4. Use real Search Console query and enquiry data to refine titles, price explanations and model language. Do not add thin pages for overlapping keywords.
-5. Keep specification verification and publication rights as separate launch prerequisites. Norvogn4 remains excluded pending publication permission; Norvogn8 remains excluded. Compact source comments still require publication rights confirmation. No new photograph permissions are inferred from this SEO task.
+5. Keep specification verification separate from publication permissions. The owner subsequently approved public website publication of all five Compact, four Camper and five selected customer-project images and reaffirmed the nine manufacturer catalogue photographs in Task 13. See [the publication register](task13-launch-readiness.md). Norvogn4 remains withheld and Norvogn8 remains excluded.
 
 Suggested commit after owner approval: `feat: refine bilingual commercial SEO and structured data`

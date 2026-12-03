@@ -45,15 +45,16 @@ const definitions = [
 
 export type ModelContentKey = (typeof definitions)[number]["key"];
 
-// The project owner confirmed these source photographs are verified and
-// authorized for Norvogn on 2026-10-31, including rebranding GO VENTURE marks.
+// The project owner authorized the nine manufacturer lead photographs on
+// 2026-10-31, including rebranding GO VENTURE marks, and reaffirmed public use
+// on 2026-12-03. See docs/task13-launch-readiness.md for the permission record.
 // Norvogn copies retain the original dimensions; original source files remain.
 const approvedImages = {
   1: squareImage, 2: airstreamImage, 3: bakasImage,
   4: t1Image, 5: kioskImage, 6: highRoofImage,
   7: sideOpeningImage, 8: citroenImage, 9: mirrorImage,
-  // Local development approved for Compact; image rights and clean originals
-  // remain pre-publication requirements. Existing embedded branding is retained.
+  // Owner approved all five existing Compact images for public website use on
+  // 2026-12-03, preserving their current treatments and embedded branding.
   10: compactExterior,
 } as const;
 
@@ -68,7 +69,7 @@ export const catalogueModels = definitions.map((definition) => {
     source,
     image: approvedImages[definition.id] as CatalogueModel["image"],
     // Source paths stay separate. Compact's original embedded marks are retained
-    // for the approved local review; never duplicate a photograph for slots.
+    // under the owner's public-use approval; never duplicate a photograph for slots.
     photographs: definition.id === 10
       ? [compactExterior, compactSide, compactInterior, compactReverse, compactWorkArea] satisfies CataloguePhotograph[]
       : [approvedImages[definition.id]] satisfies CataloguePhotograph[],

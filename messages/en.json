@@ -159,7 +159,7 @@
     },
     "title": "Privacy Policy",
     "lastUpdated": "Last updated:",
-    "date": "30 October 2026",
+    "date": "3 December 2026",
     "introduction": "Norvogn AS respects your privacy. This Privacy Policy explains how we process personal data when you visit our website, contact us, request a quotation or enter into an agreement with us.",
     "sections": {
       "controller": {
@@ -168,31 +168,31 @@
       },
       "data": {
         "heading": "Personal data we process",
-        "body": "<p>When you contact us or request a quotation, we may process:</p><ul><li>Your name and, where applicable, company name</li><li>Email address and telephone number</li><li>Information included in your messages and enquiries</li><li>Your preferences concerning food trailers, food trucks, dimensions, equipment and customization</li><li>Information needed to prepare quotations, enter into agreements and manage orders</li></ul><p>Our website and its service providers may also process technical information, such as IP addresses, request timestamps and information necessary for operations and security.</p><p>Please avoid sending sensitive personal data that is not necessary for your enquiry.</p>"
+        "body": "<p>The contact form requires your name, email address and message. A telephone number is optional. The quotation form requires your name and email address; you can also provide a telephone number, company name, product type, model, preferred dimensions, equipment, food concept, delivery area and comments. Please do not send sensitive data or information unnecessary for your enquiry.</p><p>Submissions also include the language, a reference used to handle repeated submission attempts, and acknowledgement that the Privacy Policy has been read. Hosting, troubleshooting and abuse prevention may involve your IP address, request time, requested URL and necessary technical information.</p><p>Form details are sent to Norvogn by email. The application has no customer database and does not save form contents in persistent browser storage. Email providers process message contents and delivery data.</p>"
       },
       "purposes": {
         "heading": "Purposes and legal bases",
-        "body": "<p>We process personal data for the following purposes:</p><p><strong>Responding to enquiries:</strong> We use your contact details and message to respond and maintain relevant correspondence. The legal basis is normally our legitimate interest in handling business enquiries under GDPR Article 6(1)(f).</p><p><strong>Preparing quotations:</strong> We use information about your requirements to evaluate possible solutions and prepare individual quotations. The legal basis may be Article 6(1)(b), where processing is necessary to take steps at your request before entering into a contract, or Article 6(1)(f) for general business enquiries.</p><p><strong>Managing agreements:</strong> If you become a customer, we process information necessary for orders, delivery coordination and customer communication. Article 6(1)(b) may apply to contracts with individuals, while Article 6(1)(f) may apply to business contact persons.</p><p><strong>Meeting legal obligations:</strong> We retain records where required by applicable accounting and bookkeeping legislation under Article 6(1)(c).</p><p><strong>Operating and protecting the website:</strong> Necessary technical processing may be carried out for security, troubleshooting and reliable operation, based on our legitimate interests under Article 6(1)(f).</p>"
+        "body": "<p><strong>Responding to enquiries:</strong> We use your details to answer questions and follow up the discussion. The legal basis is our legitimate interest in relevant customer communication under GDPR Article 6(1)(f). This also applies to contacts acting on behalf of a business.</p><p><strong>Preparing quotations and performing contracts:</strong> When you request a quotation as an individual with a view to entering a contract, necessary processing for steps at your request before entering that contract relies on Article 6(1)(b). This basis also covers necessary performance of a contract with you. Communication with business customers’ contact persons relies on Article 6(1)(f).</p><p><strong>Legal obligations:</strong> Retention of necessary accounting and contractual records relies on Article 6(1)(c) where required by law.</p><p><strong>Security and operation:</strong> Technical processing and abuse prevention rely on our legitimate interest in a secure, available website under Article 6(1)(f).</p><p>The form checkboxes acknowledge that you have read the Privacy Policy. They do not provide consent to marketing. The forms do not provide automated profiling or automated quotation decisions. Contact us for information about our legitimate-interest assessment.</p>"
       },
       "retention": {
         "heading": "How long we retain personal data",
-        "body": "<p>We retain personal data only for as long as necessary for the relevant purpose.</p><p>For enquiries and quotations that do not result in an agreement, our aim is to delete or anonymize the information within <strong>12 months of the last meaningful contact</strong>.</p><p>Information may be retained longer under documented exceptions when necessary for an ongoing matter, the establishment or defence of legal claims, or compliance with legal obligations.</p><p>Records associated with completed purchases, invoices and accounting documentation are retained for the periods required by applicable law.</p>"
+        "body": "<p>Retention depends on whether an enquiry is still being followed up, whether it leads to a contract, and whether information is needed for a legal obligation or a specific legal claim.</p><p>Enquiries that do not result in a contract are reviewed and unnecessary correspondence is deleted no later than <strong>12 months after the last meaningful contact</strong>. Information may be retained longer when necessary for a documented ongoing matter, a statutory obligation or a specific legal claim.</p><p>The review covers inboxes, sent mail, archives, trash and any local copies. Unnecessary messages and attachments are deleted. Deletion is handled through mailbox review, not automatically by the application.</p><p>To request deletion, contact <email>post@norvogn.no</email>. Requests must be assessed against any statutory retention duties and specific legal claims. Invoices and other accounting records are subject to statutory retention requirements.</p><p>Provider operational logs and backups may have different retention periods from Norvogn’s correspondence. Deleting email at Norvogn does not necessarily remove every provider copy immediately. Contact us for information about provider retention and deletion.</p>"
       },
       "recipients": {
         "heading": "Who may receive personal data",
-        "body": "<p>Personal data may be processed by service providers supporting website hosting, email communication and other necessary technical operations.</p><p>Where necessary to evaluate or fulfil an order, relevant product requirements and specifications may be shared with manufacturers or other business partners. We limit such sharing to what is necessary and do not share customer contact details with manufacturers without an appropriate purpose and legal basis.</p><p>We do not sell your personal data.</p>"
+        "body": "<p>The following providers are involved in handling enquiries:</p><ul><li><strong>Netlify:</strong> The selected provider for website hosting and server-side processing of form submissions, including technical operation and abuse prevention.</li><li><strong>Resend:</strong> Delivers form emails to Norvogn through the Ireland (eu-west-1) sending region, using the verified sending subdomain send.norvogn.no. Resend processes message contents, contact details and delivery data.</li><li><strong>domene.no (Domene AS):</strong> Provides the business email service that receives and stores enquiries and is used for further correspondence.</li></ul><p>Relevant product requirements may be shared with manufacturers when needed to evaluate an enquiry. This does not provide general permission to share personal contact details. Information may also have to be disclosed where required by law. We do not sell your personal data.</p>"
       },
       "transfers": {
         "heading": "Transfers outside the EEA",
-        "body": "<p>Some service providers or manufacturers may be located outside the European Economic Area (EEA).</p><p>Where personal data is transferred outside the EEA, we will ensure that an appropriate legal transfer mechanism and safeguards are in place under the GDPR. The final policy must identify actual recipient countries and applicable safeguards once these arrangements have been verified.</p>"
+        "body": "<p>A European sending region in Resend determines where emails are sent from. Resend states that customer data, including message contents and delivery logs, is stored and processed in the United States. Selecting that region therefore does not restrict processing to the EEA. Netlify also uses international infrastructure and subprocessors.</p><p>The providers publish information about processing and transfers: <netlify>Netlify’s Data Processing Agreement</netlify>, <resend>Resend’s data protection information</resend> and <domene>domene.no’s terms and Data Processing Agreement</domene>.</p><p>Contact <email>post@norvogn.no</email> for information about recipients, processing outside the EEA and transfer mechanisms.</p>"
       },
       "cookies": {
         "heading": "Cookies and technical information",
-        "body": "<p>Our website uses technical functionality for navigation, language selection and displaying content. The current application code does not set cookies or use localStorage or sessionStorage. Your language follows the URL and is not stored in a cookie.</p><p>We have not implemented analytics tools, tracking pixels, marketing technology or embedded third-party content.</p><p>Technical processing by the final hosting provider must be reviewed before publication. Any changes to cookies or similar technologies must be described in this policy.</p><p>Any analytics or marketing technologies requiring consent must not be activated before valid consent has been obtained.</p>"
+        "body": "<p>The application does not set cookies or use localStorage or sessionStorage. The URL determines the language. Form contents and the repeated-submission reference are held temporarily in page memory, not persistent browser storage.</p><p>No analytics tools, tracking pixels, marketing scripts or embedded third-party content are installed. Netlify processes necessary technical information to deliver and protect the website.</p>"
       },
       "rights": {
         "heading": "Your rights",
-        "body": "<p>Depending on the circumstances, you may have the right to:</p><ul><li>Receive information about the processing of your personal data</li><li>Request access to your personal data</li><li>Request correction of inaccurate information</li><li>Request deletion of personal data</li><li>Request restriction of processing</li><li>Object to processing based on legitimate interests</li><li>Request data portability where the legal conditions are met</li></ul><p>To exercise your rights, contact <email>post@norvogn.no</email>.</p>"
+        "body": "<p>Subject to the applicable legal conditions, you may:</p><ul><li>Request information and access to your personal data</li><li>Request correction of inaccurate information</li><li>Request erasure or restriction of processing</li><li>Object to processing based on legitimate interests</li><li>Request data portability where the conditions are met</li></ul><p>Contact <email>post@norvogn.no</email> to exercise your rights. We must normally respond within one month. Where needed, we may request information necessary to verify your identity. Rights may be limited by statutory retention duties or other lawful exceptions.</p>"
       },
       "complaints": {
         "heading": "Complaints",
@@ -591,14 +591,14 @@
     "email": "Email address",
     "phone": "Phone number (optional)",
     "message": "Message",
-    "consent": "I consent to Norvogn using the information I submit to respond to my enquiry.",
+    "consent": "I have read the Privacy Policy and understand that Norvogn uses my information to respond to my enquiry.",
     "submit": "Send enquiry",
     "errors": {
       "fullName": "Enter your full name.",
       "email": "Enter your email address.",
       "emailInvalid": "Enter a valid email address.",
       "message": "Enter a message.",
-      "consent": "Please consent to us using your information to respond to your enquiry."
+      "consent": "Please confirm that you have read the Privacy Policy."
     }
   },
   "BuyingGuide": {
@@ -964,7 +964,7 @@
       "power": "Power connection",
       "electricalSystem": "Electrical system",
       "servingWindow": "Serving window",
-      "axleRating": "Axle component rating",
+      "axleRating": "Axles and load capacity",
       "windowLatch": "Window latch",
       "roadLighting": "Road lighting",
       "jointing": "Joint finish",
@@ -979,7 +979,7 @@
       "compactWorkAreas": "The example interior has work surfaces and storage around a central aisle. The layout is agreed for your workflow.",
       "compactEquipment": "Equipment is selected and agreed individually around your menu and operational needs. Equipment shown in photographs is illustrative.",
       "twoTonePaint": "Two-tone paint.",
-      "countryOutlets": "Four outlets described as matched to the customer’s country; outlet type and suitability must be confirmed.",
+      "countryOutlets": "Outlets are mentioned in the manufacturer information; quantity, outlet type and suitability for use in Norway require confirmation.",
       "utilityPackage": "Electrical box, water installations, electrical wiring and wheels.",
       "axleVariants": "Single- or twin-axle configurations.",
       "ambiguousTyreJacks": "The manufacturer lists “185 R15 Tire Jacks”; whether this refers to tyres and support jacks must be clarified.",
@@ -988,61 +988,61 @@
       "steelWorkbench": "Stainless-steel workbench.",
       "vinRoadClaim": "VIN identification is mentioned by the manufacturer. Road use and any registration in Norway must be clarified against documentation for the specific configuration.",
       "alKoBrakes": "Tow-bar braking system listed as “AL KO”; brand and specification require confirmation.",
-      "countrySockets": "Four sockets described as matched to the customer’s country; socket type and suitability must be confirmed.",
+      "countrySockets": "Outlets are mentioned in the manufacturer information; quantity, outlet type and suitability for use in Norway require confirmation.",
       "ledLights": "LED lighting.",
       "electricalBox": "Electrical box.",
       "waterInstallation": "Water installations.",
       "electricalWiring": "Electrical wiring.",
       "steelTowBar": "Stainless-steel tow bar.",
       "axle": "Axle.",
-      "tyre185R15": "185 R15 tyres.",
+      "tyre185R15": "Manufacturer-listed tyre designation: 185 R15. Requires confirmation for the selected configuration.",
       "jacks": "Support jacks (type to be confirmed).",
-      "roadChassisClaim": "Chassis described by the manufacturer as intended for road use; suitability and documentation for use in Norway must be confirmed.",
+      "roadChassisClaim": "The chassis, road use and any registration in Norway must be clarified against documentation for the specific configuration.",
       "wheels": "Wheels.",
       "twinAxles": "Twin axles.",
-      "tyre185R13": "185 R13 tyres.",
+      "tyre185R13": "Manufacturer-listed tyre designation: 185 R13. Requires confirmation for the selected configuration.",
       "decorativeControls": "Decorative steering wheel and dashboard.",
-      "customerOutlets": "Four outlets listed to the customer’s standard; outlet type and configuration must be confirmed.",
+      "customerOutlets": "Outlets are mentioned in the manufacturer information; quantity, outlet type and suitability for use in Norway require confirmation.",
       "kioskControls": "Decorative steering wheel and dashboard listed for the kiosk variant.",
       "functionalControls": "Functional steering wheel and dashboard mentioned; the applicable variant and function must be confirmed.",
-      "batteries": "Five maintenance-free batteries listed; battery specifications and the applicable variant must be confirmed.",
+      "batteries": "Batteries are mentioned for some variants; quantity, type, capacity and the applicable configuration require confirmation.",
       "electricDriverSeats": "Driver seats listed for the electric variant.",
       "decorativeTowBar": "Decorative tow bar listed for the trailer variant; towing function and configuration must be clarified.",
       "exteriorPaint": "Exterior paint finish.",
       "tyre": "Tyre (designation not specified).",
-      "voltageThree": "Listed voltage options: 110 V / 220 V / 380 V. The applicable supply and configuration must be confirmed.",
-      "tyre165R14": "165 R14 tyres.",
+      "voltageThree": "Power supply, voltage and connections must be confirmed for the selected configuration and use in Norway.",
+      "tyre165R14": "Manufacturer-listed tyre designation: 165 R14. Requires confirmation for the selected configuration.",
       "waterSystemIncluding": "Water system with sinks, pump, water heater, and fresh- and waste-water tanks.",
       "modelSelection": "Customizable model selection mentioned; available configurations must be clarified.",
       "graphicsLighting": "Individual customization of graphics and lighting mentioned.",
-      "optionalEngine": "An engine is mentioned as an option. The manufacturer states speeds up to 40–60 km/h and range up to 80 km; the applicable configuration and performance must be confirmed.",
-      "standardsClaim": "The manufacturer claims conformity with more than 50 national standards. The applicable standards and supporting documentation must be clarified.",
-      "lightingClaim": "Lighting system described by the manufacturer as safe and visually effective; configuration and documentation must be confirmed.",
+      "optionalEngine": "Any motorization, performance and supporting documentation must be clarified for the specific configuration.",
+      "standardsClaim": "Applicable requirements, conformity documentation and any approvals must be verified for the specific model and its intended use in Norway.",
+      "lightingClaim": "The lighting configuration and supporting documentation must be confirmed for the selected variant.",
       "frontAppearance": "Customizable front appearance, as described by the manufacturer.",
       "interiorWorktops": "Interior described as spacious, with stainless-steel work tables and non-slip aluminium flooring.",
-      "voltageTwo": "Listed voltage options: 110 V / 220 V. The applicable supply and configuration must be confirmed.",
-      "tyre165R13": "165 R13 tyres.",
+      "voltageTwo": "Power supply, voltage and connections must be confirmed for the selected configuration and use in Norway.",
+      "tyre165R13": "Manufacturer-listed tyre designation: 165 R13. Requires confirmation for the selected configuration.",
       "colourChoice": "Customizable colour.",
       "waterSystem": "Water system with sinks, pump, water heater, and fresh- and waste-water tanks.",
       "powerConnection": "Plug, circuit breaker and external power supply.",
-      "electricalSafetyClaim": "Electrical circuit system described by the manufacturer as secure; design, protective measures and documentation must be confirmed.",
+      "electricalSafetyClaim": "Electrical design, protective measures and documentation must be clarified for the selected model and its use in Norway.",
       "frontLighting": "Customizable front design with lighting.",
       "sideServingWindow": "Side-opening window for service and visibility.",
-      "tyres185R15": "185 R15 tyres.",
+      "tyres185R15": "Manufacturer-listed tyre designation: 185 R15. Requires confirmation for the selected configuration.",
       "ralColours": "Colour customization from the RAL colour chart.",
-      "waterSystemVariants": "Water system with sinks described for EU/USA configurations, pump, water heater, and fresh- and waste-water tanks; applicable components must be confirmed.",
+      "waterSystemVariants": "A water system with sinks, pump, water heater and fresh- and waste-water tanks is mentioned in the manufacturer information. Components and suitability must be confirmed.",
       "powerConduit": "Plug, electrical conduit and external power supply.",
-      "torsionAxleClaim": "Torsion axle described by the manufacturer as supporting 2 tonnes; the component rating and applicable configuration must be confirmed. This is not a stated vehicle payload.",
-      "windowLatch": "Window latch, described as improving security.",
+      "torsionAxleClaim": "Axle type, permitted axle load, gross vehicle weight and payload must be documented for the specific configuration.",
+      "windowLatch": "A window latch is mentioned; the configuration requires confirmation.",
       "roadLighting": "Brake lights, driving lights, number-plate lights and the manufacturer’s “triangle alarm light”; function and configuration must be clarified.",
       "smoothJointing": "Jointing process described as producing a smooth, seamless finish.",
       "sideCabinets": "Double stainless-steel side cabinets with locks.",
       "interiorFinishes": "Customizable interior finishes with tiled or stainless-steel walls.",
-      "tyre165R15": "165 R15 tyres.",
+      "tyre165R15": "Manufacturer-listed tyre designation: 165 R15. Requires confirmation for the selected configuration.",
       "waterSystemPipes": "Water system with sinks, pump, water heater, fresh- and waste-water tanks, and pipes.",
       "electricalSystem": "Electrical system with plug, conduit and external power supply.",
-      "doorLock": "Door lock with internal and external safety mechanisms, as described by the manufacturer.",
-      "brakeComponentsClaim": "Braking system described as using high-quality components; component specifications must be confirmed.",
+      "doorLock": "Internal and external door locking is mentioned in the manufacturer information; the configuration requires confirmation.",
+      "brakeComponentsClaim": "Braking components, suitability and supporting documentation must be confirmed for the selected configuration.",
       "workbenchJointing": "Jointing process for a seamless wall-to-workbench connection, as described by the manufacturer.",
       "customCabinets": "Custom double stainless-steel cabinets with lock.",
       "rainCurtain": "“Rain curtain” with sealing strips, as described by the manufacturer; design and protection level must be clarified."
@@ -1079,7 +1079,7 @@
     "quoteSubject": "Norvogn – New quotation request",
     "contactHeading": "Contact enquiry",
     "reference": "Reference",
-    "consent": "Consent to respond",
+    "consent": "Privacy Policy read",
     "privacy": "Privacy Policy acknowledged",
     "acknowledged": "Confirmed",
     "notProvided": "Not provided",
