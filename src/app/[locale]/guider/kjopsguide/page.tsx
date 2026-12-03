@@ -5,6 +5,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { getPathname } from "@/i18n/navigation";
 import styles from "./buying-guide.module.css";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -19,6 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function BuyingGuidePage() {
+  const locale = await getLocale();
   const t = await getTranslations("BuyingGuide");
 
   const croppedImageSizes = "(min-width: 768px) 1100px, 1400px";
@@ -157,7 +159,10 @@ export default async function BuyingGuidePage() {
                 title={t(`stage${number}.heading`)}
                 className={styles.followUpHeading}
               />
-              <p className={styles.followUpDescription}>{t(`stage${number}.description`)}</p>
+              <p className={styles.followUpDescription}>{number === "04" ? t.rich("stage04.description", {
+                quote: (chunks) => <a href={getPathname({ locale, href: "/be-om-tilbud" })} className="underline underline-offset-4">{chunks}</a>,
+                price: (chunks) => <a href={`${getPathname({ locale, href: "/guider/vanlige-sporsmal" })}#faq-price`} className="underline underline-offset-4">{chunks}</a>,
+              }) : t(`stage${number}.description`)}</p>
             </div>
           </Container>
         </Section>

@@ -24,7 +24,7 @@ export async function ProductCard({ model, locale, idPrefix = "model" }: {
         prefetch={false}
         className={styles.card}
       >
-        <ProductImage model={model} pending={t("imagePending")} imageAlt={t("imageAlt", { model: name })} />
+        <ProductImage model={model} pending={t("imagePending")} imageAlt={t(`models.${model.key}.imageAlt`)} />
         <div className={styles.cardCopy}>
           <p className={styles.category}>{t(`categories.${model.category}`)}</p>
           <h3 id={`${id}-title`}>{name}</h3>

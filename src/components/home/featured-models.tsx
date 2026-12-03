@@ -40,7 +40,7 @@ export async function FeaturedModels() {
                 <div className={styles.media}>
                   <Image
                     src={image.src}
-                    alt={catalogue("imageAlt", { model: name })}
+                    alt={catalogue(`models.${key}.imageAlt`)}
                     fill
                     sizes="(min-width: 1440px) 315px, (min-width: 1024px) 23vw, (min-width: 600px) 45vw, calc(100vw - 40px)"
                     className={styles.image}

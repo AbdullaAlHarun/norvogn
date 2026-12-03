@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
+import { getPathname } from "@/i18n/navigation";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -8,6 +9,7 @@ import { CustomerProjectGallery } from "./customer-project-gallery";
 import styles from "./customer-project-showcase.module.css";
 
 export async function CustomerProjectShowcase() {
+  const locale = await getLocale();
   const t = await getTranslations("CustomerProjects");
 
   return (
@@ -45,7 +47,7 @@ export async function CustomerProjectShowcase() {
                 <div className={styles.description}>
                   <p className={styles.status}>{t("status")}</p>
                   <h3 id={titleId}>{title}</h3>
-                  <p className={styles.projectDescription}>{t(`projects.${project.contentKey}.description`)}</p>
+                  <p className={styles.projectDescription}>{t.rich(`projects.${project.contentKey}.description`, { models: (chunks) => <a href={getPathname({ locale, href: "/matvogner" })} className="underline underline-offset-4">{chunks}</a> })}</p>
                 </div>
                 <CustomerProjectGallery
                   photos={photographs}

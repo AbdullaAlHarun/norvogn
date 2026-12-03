@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "Norvogn | Food trailers and mobile food concepts",
-    "description": "Explore food trailers, food trucks and customization options from Norvogn. Find a solution for your food concept and request an individual quotation.",
+    "title": "Custom food trailers & food trucks in Norway | Norvogn",
+    "description": "Explore food trailers, food truck concepts and mobile kitchens from Norvogn. Choose a model and discuss layout, equipment and a tailored quotation.",
     "socialImageAlt": "Green mobile food unit with its serving hatch open, delivered through a Norvogn customer project.",
     "socialBrandAlt": "Norvogn’s official logo with wheel symbol and the slogan “DIN IDÉ. PÅ HJUL.”"
   },
@@ -20,7 +20,7 @@
     "projects": {
       "classic": {
         "title": "Classic design. New possibilities.",
-        "description": "A customized mobile food unit with classic styling, delivered to one of our customers in Norway."
+        "description": "A customized <models>mobile food unit with classic styling</models>, delivered to one of our customers in Norway."
       }
     },
     "gallery": {
@@ -74,14 +74,14 @@
   },
   "Campers": {
     "metadata": {
-      "title": "Campers | Norvogn",
-      "description": "Explore examples of campers and their interiors. Talk to Norvogn about your requirements and an individual quotation."
+      "title": "Camper interiors & layouts | Norvogn showroom",
+      "description": "Explore camper interior and layout examples from Norvogn. Discuss how you plan to use your mobile living space and request an individual quotation."
     },
     "quoteButton": "Request a camper quote",
     "hero": {
       "eyebrow": "Campers from Norvogn",
       "heading": "Your own space. On wheels.",
-      "description": "A place to spend time, with room for your ideas. Explore our campers and talk to us about what you need.",
+      "description": "Explore camper interiors and layouts for mobile living. The photographs show examples; talk to us about how you plan to use the space.",
       "imageAlt": "Silver camper viewed from the front at an angle, showing its windows, entrance door and drawbar.",
       "caption": "Example camper."
     },
@@ -206,13 +206,13 @@
   },
   "FAQ": {
     "metadata": {
-      "title": "Frequently asked questions | Norvogn",
-      "description": "Answers to common questions about food trailers, food trucks, customization, quotations, ordering and delivery at Norvogn."
+      "title": "Food trailer & food truck costs: FAQs | Norvogn",
+      "description": "What affects food trailer and food truck costs? Find answers about model choice, customization and tailored quotations from Norvogn, without fixed prices."
     },
     "introduction": {
       "eyebrow": "QUESTIONS & ANSWERS",
-      "heading": "Frequently asked questions.",
-      "description": "Find answers about food trailers, food trucks, customization, and the steps from your idea to an order."
+      "heading": "Food trailer FAQs.",
+      "description": "Find answers about food trailer and food truck costs, customization and buying. Each quotation is prepared around your concept and requirements."
     },
     "groups": {
       "choice": {
@@ -230,7 +230,11 @@
       },
       "preparation": {
         "question": "What should I prepare before contacting you?",
-        "answer": "Describe your food concept, where the unit will be used, your preferred dimensions and how many people will work at the same time. Also share your preferences for kitchen equipment, storage and workflow."
+        "answer": "Start with the <guide>food trailer and food truck buying guide</guide>. Share your menu, operating location, workflow and equipment preferences to help us discuss the options."
+      },
+      "price": {
+        "question": "How much does a food trailer or food truck cost?",
+        "answer": "Food trailer and food truck costs depend on the model, kitchen layout, equipment and customization. We do not publish fixed prices. <quote>Request a tailored quotation</quote> for your concept."
       }
     },
     "contact": {
@@ -241,13 +245,13 @@
   },
   "Quote": {
     "metadata": {
-      "title": "Request a quote | Norvogn",
-      "description": "Describe your concept and preferences for a food trailer or food truck as a starting point for an individual quotation from Norvogn."
+      "title": "Request a food trailer or food truck quote | Norvogn",
+      "description": "Request a tailored food trailer or food truck quotation. Share your preferred model, food concept and equipment needs so Norvogn can review the options."
     },
     "introduction": {
       "eyebrow": "YOUR IDEA. ON WHEELS.",
       "heading": "Let's shape your idea.",
-      "description": "Tell us what you want to create. Your concept, requirements and preferred solution are the starting point for an individual quotation."
+      "description": "Describe your food concept, preferred model and equipment. Norvogn reviews the options with you before preparing a tailored food trailer or food truck quotation."
     }
   },
   "QuoteForm": {
@@ -367,9 +371,9 @@
   "HomeHero": {
     "eyebrow": "FOOD TRAILERS & FOOD TRUCKS",
     "headline": "Big ideas. On wheels.",
-    "description": "We supply food trailers and food trucks tailored to your concept. From the first idea to a solution built around your business.",
+    "description": "Food trailers and food trucks for food businesses in Norway. We help you choose a model and discuss kitchen layout, equipment and an individual quote.",
     "requestQuote": "Request a quote",
-    "exploreTrailers": "Explore food trailers",
+    "exploreTrailers": "View food trailer models",
     "photoAlt": "Silver food trailer viewed at an angle, with open serving hatches and twin axles outside a factory building."
   },
   "ProductCategories": {
@@ -425,10 +429,10 @@
     }
   },
   "HomeCustomization": {
-    "exploreCustomization": "Explore customization",
+    "exploreCustomization": "Plan your customization",
     "eyebrow": "CUSTOMIZATION",
     "heading": "Your idea. Your food trailer.",
-    "description": "No two concepts are exactly alike. We help you customize the layout, equipment, and design to create a food trailer that works for your business.",
+    "description": "A custom food trailer or food truck starts with your menu and workflow. We discuss kitchen layout, equipment and branding around your concept.",
     "selectionLabel": "Choose a food trailer view",
     "views": {
       "exterior": {
@@ -476,8 +480,8 @@
   },
   "About": {
     "metadata": {
-      "title": "About us | Norvogn",
-      "description": "Built by operators, for operators. Discover how firsthand experience running a mobile food business shaped Norvogn AS and our approach to mobile kitchens."
+      "title": "About Norvogn AS | Mobile food unit supplier in Norway",
+      "description": "Meet Norvogn AS, a supplier of customized food trailers and mobile kitchens in Norway. Learn how hands-on food business experience shapes our approach."
     },
     "hero": {
       "eyebrow": "ABOUT NORVOGN",
@@ -530,8 +534,8 @@
   },
   "Contact": {
     "metadata": {
-      "title": "Contact | Norvogn",
-      "description": "Contact Norvogn AS about food trailers, food trucks, and customization for your mobile food concept."
+      "title": "Contact Norvogn AS | Food trailer & mobile kitchen advice",
+      "description": "Contact Norvogn AS about food trailers, food truck concepts and mobile kitchens in Norway. Discuss your business idea, model choice and customization."
     },
     "hero": {
       "eyebrow": "CONTACT NORVOGN",
@@ -599,13 +603,13 @@
   },
   "BuyingGuide": {
     "metadata": {
-      "title": "Buying guide | Norvogn",
-      "description": "Explore the differences between food trailers and food trucks, and what to consider when choosing a solution for your food concept."
+      "title": "Buying a food trailer or food truck | Norvogn guide",
+      "description": "Planning to buy a food trailer or food truck? Compare layouts, kitchen equipment and customization options before requesting an individual quotation."
     },
     "introduction": {
       "eyebrow": "BUYING GUIDE",
       "heading": "From idea to your own mobile food business.",
-      "description": "Choosing the right food trailer or food truck is about more than appearance. We help you explore solutions for your concept, from layout and equipment to an individual quotation.",
+      "description": "Thinking of buying a food trailer or food truck? Explore model choice, kitchen layout, equipment and the steps towards an individual quotation.",
       "imageAlt": "Interior of a food trailer with stainless-steel worktops, cabinets, dispensing taps and drinks-service equipment."
     },
     "comparison": {
@@ -700,7 +704,7 @@
     "stage04": {
       "label": "STAGE 04",
       "heading": "Receive your individual quotation.",
-      "description": "Once your concept, model, and preferred customization are clarified, Norvogn prepares an individual quotation. We review the proposal and suggested specifications with you."
+      "description": "Once you have considered models and equipment, <quote>request a tailored quotation</quote>. Read <price>what affects the cost</price> before sending your enquiry."
     },
     "stage05": {
       "label": "STAGE 05",
@@ -715,14 +719,14 @@
   },
   "Catalogue": {
     "metadata": {
-      "title": "Mobile Food Units | Norvogn",
-      "description": "Explore Norvogn's food trailer, food truck and kiosk models. Find a starting point for your concept and request an individual quotation."
+      "title": "Food trailers for sale & mobile food units | Norvogn",
+      "description": "Compare food trailers, coffee kiosks and food truck-style units from Norvogn. Explore ten models and discuss customization for your food business."
     },
     "hero": {
       "eyebrow": "Mobile food units",
-      "heading": "Explore our mobile food units",
-      "description": "Explore food trailer, food truck and kiosk models. Find a starting point for your concept and discuss layouts, equipment and design with us.",
-      "guide": "Find the right solution",
+      "heading": "Food trailers for sale",
+      "description": "Compare food trailers, food truck-style units and kiosks. Explore the models and see a <project>customer project delivered in Norway</project> as an example of customization.",
+      "guide": "Food trailer buying guide",
       "imageAlt": "Illustration of a polished food trailer with an open serving hatch in an outdoor setting.",
       "illustration": "Illustrative image"
     },
@@ -752,16 +756,73 @@
       "reset": "Show all models"
     },
     "models": {
-      "compact": { "description": "A compact serving trailer for coffee, beverages, takeaway and smaller food concepts. Layout and equipment are agreed around your requirements." },
-      "square": { "description": "A food trailer with a straight-sided design. Layout and equipment are discussed for your concept." },
-      "airstream": { "description": "A food trailer described with a polished or matte stainless-steel finish." },
-      "bakas": { "description": "A coffee unit with a decorative steering wheel and dashboard. The final configuration requires manufacturer confirmation." },
-      "t1": { "description": "Listed with kiosk, trailer and electric variants. The applicable configuration needs to be clarified." },
-      "whiteKiosk": { "description": "A coffee kiosk with metal panels. Colour, interior fittings and equipment are discussed individually." },
-      "highRoof": { "description": "A high-roof model with colour and branding options. Any motorized configuration must be confirmed." },
-      "sideOpening": { "description": "A model with a side serving opening and colour options. Its type and configuration must be confirmed." },
-      "citroen": { "description": "Explicitly listed as a towable high-roof trailer. Exterior colour and interior finishes can be discussed." },
-      "mirror": { "description": "A food trailer with a mirror-finish stainless-steel exterior. Interior fittings are discussed for your intended use." }
+      "compact": {
+        "description": "A compact food trailer for coffee, drinks and small takeaway concepts. Layout and equipment are agreed individually.",
+        "metaTitle": "Compact food trailer | Coffee & takeaway concepts | Norvogn",
+        "metaDescription": "Explore the Compact food trailer for coffee, drinks and small takeaway concepts. View interior photos and discuss layout and equipment with Norvogn.",
+        "imageAlt": "Compact food trailer with coffee-bar graphics and an open serving hatch, viewed from an angle.",
+        "galleryAlt": {
+          "exterior": "Compact food trailer with coffee-bar graphics and an open serving hatch, viewed from an angle.",
+          "side": "Compact food trailer with an open serving hatch at an exhibition site.",
+          "interior": "Compact interior with worktops, storage and a central aisle.",
+          "reverse": "Interior of the Compact trailer with worktops along the walls and an open floor area.",
+          "workArea": "Compact work area with countertops and visible equipment beside the windows."
+        }
+      },
+      "square": {
+        "description": "A square food trailer for a mobile kitchen. Layout and equipment are agreed around your food concept.",
+        "metaTitle": "Square Food Trailer | Custom mobile kitchen | Norvogn",
+        "metaDescription": "Explore the Square Food Trailer as a starting point for a mobile kitchen. Discuss layout, cooking equipment and exterior branding for a tailored quote.",
+        "imageAlt": "Black square food trailer with an open serving side and twin axles."
+      },
+      "airstream": {
+        "description": "A rounded Airstream-style food trailer. Finish, interior layout and equipment are agreed individually.",
+        "metaTitle": "Air Stream Trailer | Rounded food trailer | Norvogn",
+        "metaDescription": "Explore the rounded Air Stream food trailer and its polished appearance. Discuss interior layout and equipment for your mobile food or drink concept.",
+        "imageAlt": "Rounded food trailer with a polished exterior and an open serving hatch."
+      },
+      "bakas": {
+        "description": "A mobile coffee bar concept. Interior fittings and the specific configuration are agreed with the manufacturer.",
+        "metaTitle": "Bakas mobile coffee bar concept | Norvogn",
+        "metaDescription": "Explore Bakas Lovely Coffee Truck as a mobile coffee bar concept. Interior fittings, equipment and the specific configuration are confirmed before quoting.",
+        "imageAlt": "Light-coloured mobile coffee unit with a rounded front and an open side serving hatch."
+      },
+      "t1": {
+        "description": "A VW T1-style mobile food unit. The variant, layout and means of moving it need to be confirmed.",
+        "metaTitle": "VW T1-style mobile food unit | Norvogn",
+        "metaDescription": "Explore the Volkswagen T1 Truck-style food unit. Discuss layout and equipment; the configuration and any motorization must be confirmed for your enquiry.",
+        "imageAlt": "Orange and white T1-style food unit with an open serving side and raised roof."
+      },
+      "whiteKiosk": {
+        "description": "A white kiosk for coffee and simple food service. Interior fittings and equipment are discussed individually.",
+        "metaTitle": "White Coffee Kiosk | Coffee kiosk concept | Norvogn",
+        "metaDescription": "Explore the White Coffee Kiosk with windows around its serving area. Discuss interior fittings and equipment for your coffee or food-service concept.",
+        "imageAlt": "White coffee kiosk with windows around the serving area and two visible wheels."
+      },
+      "highRoof": {
+        "description": "A high-roof VW-style unit for a mobile food concept. Configuration and any motorization require confirmation.",
+        "metaTitle": "High Roof VW-style mobile kitchen | Norvogn",
+        "metaDescription": "Explore the High Roof VW Truck-style mobile kitchen. Discuss interior layout and branding; the chosen configuration and any motorization need confirmation.",
+        "imageAlt": "Pink and white mobile food unit with a high rounded roof and side serving window."
+      },
+      "sideOpening": {
+        "description": "A VW-style food unit with side serving access. Colour, interior fittings and configuration are agreed individually.",
+        "metaTitle": "Side-opening VW-style food unit | Norvogn",
+        "metaDescription": "Explore the Side Opening Roof VW Food Truck-style unit for side-hatch service. Discuss equipment and customization; the final configuration needs confirmation.",
+        "imageAlt": "Red and pale blue food unit with an open serving area and a raised side roof section."
+      },
+      "citroen": {
+        "description": "A high-roof Citroën-style food trailer. Interior fittings, colours and equipment are agreed for your concept.",
+        "metaTitle": "Citroën-style towable food trailer | Norvogn",
+        "metaDescription": "Explore the Towable Citroen High Roof Food Trailer. Discuss interior fittings, kitchen equipment and exterior design for an individually prepared quotation.",
+        "imageAlt": "Pink Citroën-style food trailer with ribbed side panels and a serving window."
+      },
+      "mirror": {
+        "description": "A rounded food trailer with a mirror finish. Interior layout and kitchen equipment are agreed for your intended use.",
+        "metaTitle": "Mirror-finish Airstream-style food trailer | Norvogn",
+        "metaDescription": "Explore the mirror-finish Airstream-style food trailer. Discuss layout, kitchen equipment and customization for your mobile food or drink business.",
+        "imageAlt": "Rounded mirror-finish food trailer with an open serving hatch and twin axles."
+      }
     },
     "cta": {
       "heading": "Tailored to your business",
@@ -787,7 +848,7 @@
       "heading": "A starting point for your concept.",
       "design": "Design and appearance",
       "use": "Intended use",
-      "guide": "Read the Buying Guide",
+      "guide": "Food trailer buying guide",
       "configuration": "The applicable configuration and any motorization must be confirmed for this model."
     },
     "models": {
@@ -835,7 +896,7 @@
     "customization": {
       "eyebrow": "Customization",
       "heading": "Shaped around your business.",
-      "description": "These are topics we can discuss together. Available options depend on the selected model and require manufacturer confirmation.",
+      "description": "Read about <customization>food trailer and food truck customization</customization>. Options depend on the selected model and require manufacturer confirmation.",
       "layout": { "heading": "Layout and workflow", "description": "Describe how you intend to prepare, serve and move around the unit. We discuss a possible arrangement of the work areas." },
       "equipment": { "heading": "Kitchen and equipment", "description": "Your menu and working methods provide a starting point for discussing kitchen equipment and the associated requirements." },
       "storage": { "heading": "Storage", "description": "Share your requirements for ingredients, utensils and packaging. Cabinet and shelf positions are considered alongside the layout." },

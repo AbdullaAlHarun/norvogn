@@ -4,6 +4,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { getPathname } from "@/i18n/navigation";
 import styles from "./faq.module.css";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -23,8 +24,8 @@ export default async function FAQPage() {
   const contact = await getTranslations("Contact.faq.items");
   const guide = await getTranslations("BuyingGuide");
 
-  // Keep the six Contact answers authoritative for both pages.
-  function contactQuestion(key: "vehicles" | "customization" | "equipment" | "quotation" | "manufacturing" | "ordering") {
+  // Share factual Contact answers; pricing has its own quotation-based explanation.
+  function contactQuestion(key: "vehicles" | "customization" | "equipment" | "manufacturing" | "ordering") {
     return {
       id: key,
       question: contact(`${key}.question`),
@@ -52,9 +53,13 @@ export default async function FAQPage() {
         {
           id: "preparation",
           question: t("items.preparation.question"),
-          answer: t("items.preparation.answer"),
+          answer: t.rich("items.preparation.answer", { guide: (chunks) => <a href={getPathname({ locale, href: "/guider/kjopsguide" })} className="underline underline-offset-4">{chunks}</a> }),
         },
-        contactQuestion("quotation"),
+        {
+          id: "price",
+          question: t("items.price.question"),
+          answer: t.rich("items.price.answer", { quote: (chunks) => <a href={getPathname({ locale, href: "/be-om-tilbud" })} className="underline underline-offset-4">{chunks}</a> }),
+        },
         contactQuestion("manufacturing"),
         contactQuestion("ordering"),
       ],
@@ -82,7 +87,7 @@ export default async function FAQPage() {
               </div>
               <div className={styles.accordion}>
                 {group.items.map((item) => (
-                  <details key={item.id} className={styles.item}>
+                  <details key={item.id} id={`faq-${item.id}`} className={styles.item}>
                     <summary aria-controls={`faq-${item.id}-answer`}>
                       <span>{item.question}</span>
                       <span className={styles.indicator} aria-hidden="true" />

@@ -8,6 +8,7 @@ import { Container } from "@/components/ui/container";
 import { CatalogueFilter } from "@/components/catalogue/catalogue-filter";
 import { ProductCard } from "@/components/catalogue/product-card";
 import { catalogueModels } from "@/data/catalogue";
+import { getPathname } from "@/i18n/navigation";
 import styles from "@/components/catalogue/catalogue.module.css";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -26,7 +27,7 @@ export default async function CataloguePage() {
           <div className={styles.heroCopy}>
             <p className={styles.eyebrow}>{t("hero.eyebrow")}</p>
             <h1 id="catalogue-title">{t("hero.heading")}</h1>
-            <p className={styles.introduction}>{t("hero.description")}</p>
+            <p className={styles.introduction}>{t.rich("hero.description", { project: (chunks) => <a href={`${getPathname({ locale, href: "/" })}#customer-projects-title`} className="underline underline-offset-4">{chunks}</a> })}</p>
             <div className={styles.actions}>
               <ButtonLink href="/be-om-tilbud" locale={locale} arrow>{t("quote")}</ButtonLink>
               <ButtonLink href="/guider/kjopsguide" locale={locale} variant="secondary" arrow>{t("hero.guide")}</ButtonLink>
@@ -34,7 +35,7 @@ export default async function CataloguePage() {
           </div>
         </Container>
         <div className={styles.heroMedia}>
-          <Image src={catalogueHero} alt={t("imageAlt", { model: "Bakas Lovely Coffee Truck" })} fill sizes="(min-width: 1024px) 68vw, 100vw" loading="eager" className={styles.heroImage} />
+          <Image src={catalogueHero} alt={t("models.bakas.imageAlt")} fill sizes="(min-width: 1024px) 68vw, 100vw" loading="eager" className={styles.heroImage} />
           <span className={styles.illustrationLabel}>{t("hero.illustration")}</span>
         </div>
       </section>

@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "Norvogn | Matvogner og mobile matkonsepter",
-    "description": "Utforsk matvogner, foodtrucks og tilpasningsmuligheter hos Norvogn. Finn en løsning for ditt matkonsept og be om et individuelt tilbud.",
+    "title": "Matvogner og food trucks til salgs | Norvogn",
+    "description": "Utforsk spesialtilpassede matvogner og food trucks hos Norvogn. Velg modell, diskuter kjøkken og utstyr, og be om et tilbud tilpasset ditt konsept.",
     "socialImageAlt": "Grønn mobil matenhet med åpen serveringsluke, levert gjennom et Norvogn-kundeprosjekt.",
     "socialBrandAlt": "Norvogns offisielle logo med hjulsymbol og slagordet «DIN IDÉ. PÅ HJUL.»"
   },
@@ -20,7 +20,7 @@
     "projects": {
       "classic": {
         "title": "Klassisk design. Nye muligheter.",
-        "description": "En spesialtilpasset mobil matenhet med klassisk design, levert til en av våre kunder i Norge."
+        "description": "En spesialtilpasset <models>mobil matenhet med klassisk design</models>, levert til en av våre kunder i Norge."
       }
     },
     "gallery": {
@@ -74,14 +74,14 @@
   },
   "Campers": {
     "metadata": {
-      "title": "Campere | Norvogn",
-      "description": "Utforsk eksempler på campere og innredning. Snakk med Norvogn om dine behov og et individuelt tilbud."
+      "title": "Campere og innredning – showroom | Norvogn",
+      "description": "Se eksempler på campere, planløsninger og innredning hos Norvogn. Diskuter ditt bruksområde, ønsker til interiør og et individuelt tilbud."
     },
     "quoteButton": "Be om tilbud på camper",
     "hero": {
       "eyebrow": "Campere fra Norvogn",
       "heading": "Ditt eget rom. På hjul.",
-      "description": "Et sted å være, med plass til dine ideer. Utforsk camperne våre og snakk med oss om hva du trenger.",
+      "description": "Utforsk camperinnredning og planløsninger for mobile boenheter. Bildene viser eksempler; snakk med oss om bruksområdet og ønskene dine.",
       "imageAlt": "Sølvfarget camper sett skrått forfra, med vinduer, inngangsdør og tilhengerdrag.",
       "caption": "Eksempel på camper."
     },
@@ -206,13 +206,13 @@
   },
   "FAQ": {
     "metadata": {
-      "title": "Vanlige spørsmål | Norvogn",
-      "description": "Svar på vanlige spørsmål om matvogner, foodtrucks, tilpasning, tilbud, bestilling og levering hos Norvogn."
+      "title": "Matvogn og food truck – pris og spørsmål | Norvogn",
+      "description": "Hva påvirker prisen på en matvogn eller food truck? Få svar om modellvalg, tilpasning og individuelle tilbud fra Norvogn, uten faste listepriser."
     },
     "introduction": {
       "eyebrow": "SPØRSMÅL OG SVAR",
-      "heading": "Vanlige spørsmål.",
-      "description": "Her finner du svar om matvogner, foodtrucks, tilpasning og veien fra idé til bestilling."
+      "heading": "Spørsmål om matvogner.",
+      "description": "Få svar om pris, tilpasning og kjøp av matvogn eller food truck. Hvert tilbud utarbeides ut fra konseptet og behovene dine."
     },
     "groups": {
       "choice": {
@@ -230,7 +230,11 @@
       },
       "preparation": {
         "question": "Hva bør jeg ha klart før jeg kontakter dere?",
-        "answer": "Beskriv matkonseptet ditt, hvor enheten skal brukes, ønsket størrelse og hvor mange som skal jobbe samtidig. Del også ønsker til kjøkkenutstyr, oppbevaring og arbeidsflyt."
+        "answer": "Ta utgangspunkt i <guide>kjøpsguiden for matvogn og food truck</guide>. Beskriv meny, driftssted, arbeidsflyt og ønsket utstyr, så har vi et godt grunnlag for dialogen."
+      },
+      "price": {
+        "question": "Hva koster en matvogn eller food truck?",
+        "answer": "Prisen avhenger av modell, planløsning, kjøkkenutstyr og ønskede tilpasninger. Norvogn publiserer ikke faste priser. <quote>Be om et individuelt tilbud</quote> for ditt konsept."
       }
     },
     "contact": {
@@ -241,13 +245,13 @@
   },
   "Quote": {
     "metadata": {
-      "title": "Be om tilbud | Norvogn",
-      "description": "Beskriv konseptet ditt og ønsker til matvogn eller foodtruck som utgangspunkt for et individuelt tilbud fra Norvogn."
+      "title": "Tilbud på matvogn eller food truck | Norvogn",
+      "description": "Be om et individuelt tilbud på matvogn eller food truck. Del ønsket modell, matkonsept og utstyrsbehov, så avklarer Norvogn mulighetene med deg."
     },
     "introduction": {
       "eyebrow": "DIN IDÉ. PÅ HJUL.",
       "heading": "La oss forme ideen din.",
-      "description": "Fortell oss hva du ønsker å skape. Konseptet ditt, behovene dine og ønsket løsning er utgangspunktet for et individuelt tilbud."
+      "description": "Beskriv matkonsept, modell og ønsket utstyr. Vi avklarer mulighetene med deg før Norvogn utarbeider et individuelt tilbud på matvogn eller food truck."
     }
   },
   "QuoteForm": {
@@ -367,9 +371,9 @@
   "HomeHero": {
     "eyebrow": "MATVOGNER & FOODTRUCKS",
     "headline": "Store ideer. På hjul.",
-    "description": "Vi leverer matvogner og foodtrucks tilpasset ditt konsept. Fra første idé til en løsning som passer din virksomhet.",
+    "description": "Vi leverer matvogner og food trucks til matkonsepter i Norge. Vi hjelper deg med modellvalg, kjøkken og utstyr, og utarbeider et individuelt tilbud.",
     "requestQuote": "Be om tilbud",
-    "exploreTrailers": "Utforsk matvogner",
+    "exploreTrailers": "Se våre matvogner",
     "photoAlt": "Sølvfarget matvogn sett skrått fra siden, med åpne serveringsluker og to aksler utenfor en fabrikkbygning."
   },
   "ProductCategories": {
@@ -425,10 +429,10 @@
     }
   },
   "HomeCustomization": {
-    "exploreCustomization": "Utforsk tilpasning",
+    "exploreCustomization": "Se tilpasningsmuligheter",
     "eyebrow": "TILPASNING",
     "heading": "Din idé. Din matvogn.",
-    "description": "Ingen konsepter er helt like. Vi hjelper deg med å tilpasse planløsning, utstyr og design, slik at matvognen passer måten du vil jobbe på.",
+    "description": "En spesialtilpasset matvogn eller food truck starter med menyen og arbeidsflyten din. Vi diskuterer planløsning, kjøkkenutstyr og profilering.",
     "selectionLabel": "Velg visning av matvognen",
     "views": {
       "exterior": {
@@ -476,8 +480,8 @@
   },
   "About": {
     "metadata": {
-      "title": "Om oss | Norvogn",
-      "description": "Bli kjent med historien bak Norvogn AS. Praktisk erfaring fra egen mobil matvirksomhet danner grunnlaget for vår tilnærming til matvogner og mobile kjøkken."
+      "title": "Norvogn AS – leverandør av matvogner | Norvogn",
+      "description": "Bli kjent med Norvogn AS, leverandør av tilpassede matvogner og mobile kjøkken. Les om erfaringen fra egen matvirksomhet og vår tilnærming til kundene."
     },
     "hero": {
       "eyebrow": "OM NORVOGN",
@@ -530,8 +534,8 @@
   },
   "Contact": {
     "metadata": {
-      "title": "Kontakt | Norvogn",
-      "description": "Kontakt Norvogn AS om matvogner, foodtrucks og tilpasning til ditt mobile matkonsept."
+      "title": "Kontakt Norvogn AS om matvogn og food truck",
+      "description": "Kontakt Norvogn AS for spørsmål om matvogner, food trucks og mobile kjøkken. Beskriv konseptet ditt og få veiledning om modellvalg og tilpasning."
     },
     "hero": {
       "eyebrow": "KONTAKT NORVOGN",
@@ -599,13 +603,13 @@
   },
   "BuyingGuide": {
     "metadata": {
-      "title": "Kjøpsguide | Norvogn",
-      "description": "Utforsk forskjellene mellom matvogner og foodtrucks, og hva du bør tenke gjennom når du velger en løsning for ditt matkonsept."
+      "title": "Kjøpe matvogn eller food truck? Kjøpsguide | Norvogn",
+      "description": "Planlegger du å kjøpe matvogn eller food truck? Les om modellvalg, kjøkkenutstyr, tilpasning og hva du bør avklare før du ber om tilbud."
     },
     "introduction": {
       "eyebrow": "KJØPSGUIDE",
       "heading": "Fra idé til din egen matvogn.",
-      "description": "Å velge riktig matvogn eller foodtruck handler om mer enn utseende. Vi hjelper deg med å utforske løsninger som passer konseptet ditt, fra planløsning og utstyr til en individuell tilbudsprosess.",
+      "description": "Vurderer du å kjøpe matvogn eller food truck? Her går vi gjennom modellvalg, planløsning, kjøkkenutstyr og veien til et individuelt tilbud.",
       "imageAlt": "Interiør i en matvogn med arbeidsbenker i rustfritt stål, skap, tappekraner og utstyr til drikkeservering."
     },
     "comparison": {
@@ -700,7 +704,7 @@
     "stage04": {
       "label": "STEG 04",
       "heading": "Motta ditt individuelle tilbud.",
-      "description": "Når konsept, modell og ønskede tilpasninger er avklart, utarbeider Norvogn et individuelt tilbud. Vi går gjennom forslaget og de foreslåtte spesifikasjonene med deg."
+      "description": "Etter modellvalg og avklaring av utstyr kan du <quote>be om et individuelt tilbud</quote>. Les også <price>hva som påvirker prisen</price> før du sender forespørselen din."
     },
     "stage05": {
       "label": "STEG 05",
@@ -715,14 +719,14 @@
   },
   "Catalogue": {
     "metadata": {
-      "title": "Matvogner | Norvogn",
-      "description": "Utforsk Norvogns modeller av matvogner, foodtrucks og kiosker. Finn et utgangspunkt for ditt konsept og be om et individuelt tilbud."
+      "title": "Matvogn til salgs – modeller og tilpasning | Norvogn",
+      "description": "Sammenlign matvogner, salgsvogner og food truck-inspirerte modeller. Finn et utgangspunkt for ditt mobile kjøkken og be om et individuelt tilbud."
     },
     "hero": {
       "eyebrow": "Matvogner",
-      "heading": "Utforsk våre matvogner",
-      "description": "Se modeller av matvogner, foodtrucks og kiosker. Finn et utgangspunkt for ditt konsept, og snakk med oss om planløsning, utstyr og design.",
-      "guide": "Slik velger du riktig",
+      "heading": "Matvogner til salgs",
+      "description": "Sammenlign matvogner, food trucks og salgsvogner. Utforsk modellene, og se et <project>levert kundeprosjekt i Norge</project> som eksempel på tilpasning.",
+      "guide": "Kjøpsguide for matvogn",
       "imageAlt": "Illustrasjon av en blank matvogn med åpen serveringsluke i et utemiljø.",
       "illustration": "Illustrasjonsbilde"
     },
@@ -752,16 +756,73 @@
       "reset": "Vis alle matvogner"
     },
     "models": {
-      "compact": { "description": "Kompakt matvogn for kaffe, drikke, takeaway og mindre matkonsepter. Planløsning og utstyr avklares ut fra dine behov." },
-      "square": { "description": "Matvogntilhenger med rettlinjet form. Planløsning og utstyr avklares for ditt konsept." },
-      "airstream": { "description": "Matvogntilhenger beskrevet med overflate i blankt eller matt rustfritt stål." },
-      "bakas": { "description": "Kaffevogn med dekorativt ratt og dashbord. Endelig utførelse avklares med produsenten." },
-      "t1": { "description": "Modell oppført med kiosk-, tilhenger- og elektriske varianter. Aktuell utførelse må avklares." },
-      "whiteKiosk": { "description": "Kaffekiosk med metallpaneler. Farge, innredning og utstyr avklares individuelt." },
-      "highRoof": { "description": "Modell med høyt tak og muligheter for farge og dekor. Eventuell motorisering må bekreftes." },
-      "sideOpening": { "description": "Modell med serveringsåpning på siden og muligheter for fargevalg. Type og utførelse må bekreftes." },
-      "citroen": { "description": "Uttrykkelig oppført som tilhenger med høyt tak. Farge og innvendig utførelse kan diskuteres." },
-      "mirror": { "description": "Matvogntilhenger med speilblank overflate i rustfritt stål. Innredning avklares for ønsket bruk." }
+      "compact": {
+        "description": "Kompakt matvogn for kaffe, drikke og mindre takeaway-konsepter. Planløsning og utstyr avklares individuelt.",
+        "metaTitle": "Compact matvogn – kompakt kaffevogn | Norvogn",
+        "metaDescription": "Se Compact matvogn for kaffe, drikke og mindre takeaway-konsepter. Utforsk bilder av innredningen og diskuter planløsning og utstyr med Norvogn.",
+        "imageAlt": "Compact matvogntilhenger med kaffebarprofilering og åpen serveringsluke, sett skrått fra siden.",
+        "galleryAlt": {
+          "exterior": "Compact matvogntilhenger med kaffebarprofilering og åpen serveringsluke, sett skrått fra siden.",
+          "side": "Compact matvogntilhenger med åpen serveringsluke på en utstillingsplass.",
+          "interior": "Interiør i Compact med arbeidsbenker, oppbevaring og en midtgang.",
+          "reverse": "Compact innvendig med benker langs veggene og åpent gulvareal.",
+          "workArea": "Arbeidsområde i Compact med arbeidsbenker og synlig utstyr ved vinduene."
+        }
+      },
+      "square": {
+        "description": "Firkantet matvogntilhenger for et mobilt kjøkken. Planløsning og utstyr avklares for ditt matkonsept.",
+        "metaTitle": "Square Food Trailer – firkantet matvogn | Norvogn",
+        "metaDescription": "Utforsk Square Food Trailer, en firkantet matvogntilhenger. Diskuter planløsning, kjøkkenutstyr og profilering som grunnlag for et individuelt tilbud.",
+        "imageAlt": "Sort, firkantet matvogntilhenger med åpen serveringsside og to aksler."
+      },
+      "airstream": {
+        "description": "Avrundet matvogntilhenger i Airstream-stil. Overflate, innredning og utstyr avklares individuelt.",
+        "metaTitle": "Matvogn i Airstream-stil – Air Stream Trailer | Norvogn",
+        "metaDescription": "Se Air Stream Trailer, en avrundet matvogntilhenger med blankt uttrykk. Snakk med Norvogn om innredning og utstyr for ditt mobile serveringskonsept.",
+        "imageAlt": "Avrundet matvogntilhenger med blank overflate og åpen serveringsluke."
+      },
+      "bakas": {
+        "description": "Kaffevogn for en mobil kaffebar. Innredning og aktuell utførelse avklares med produsenten.",
+        "metaTitle": "Bakas kaffevogn – mobil kaffebar | Norvogn",
+        "metaDescription": "Utforsk Bakas Lovely Coffee Truck som utgangspunkt for en mobil kaffebar. Innredning, utstyr og aktuell utførelse avklares før et individuelt tilbud.",
+        "imageAlt": "Lys kaffevogn med avrundet front og åpen serveringsluke på siden."
+      },
+      "t1": {
+        "description": "VW T1-inspirert salgsvogn for mat og drikke. Aktuell variant, planløsning og mobilitet må avklares.",
+        "metaTitle": "VW T1-inspirert salgsvogn | Norvogn",
+        "metaDescription": "Utforsk Volkswagen T1 Truck, en T1-inspirert salgsvogn. Diskuter planløsning og utstyr; aktuell utførelse og motorisering må bekreftes.",
+        "imageAlt": "Oransje og hvit salgsvogn i T1-stil med åpen serveringsside og hevet tak."
+      },
+      "whiteKiosk": {
+        "description": "Hvit kaffekiosk for kaffe og enkel servering. Innredning og utstyrsbehov avklares individuelt.",
+        "metaTitle": "White Coffee Kiosk – kaffekiosk | Norvogn",
+        "metaDescription": "Se White Coffee Kiosk, en hvit kaffekiosk med vindusflater rundt serveringsområdet. Diskuter innredning og kjøkkenutstyr ut fra ditt konsept.",
+        "imageAlt": "Hvit kaffekiosk med vindusflater rundt serveringsområdet og to synlige hjul."
+      },
+      "highRoof": {
+        "description": "VW-inspirert modell med høyt tak for et mobilt matkonsept. Utførelse og eventuell motorisering må bekreftes.",
+        "metaTitle": "VW-inspirert mobilkjøkken med høyt tak | Norvogn",
+        "metaDescription": "Se High Roof VW Truck, et utgangspunkt for et mobilkjøkken med høyt tak. Diskuter innredning og profilering; eventuell motorisering må bekreftes.",
+        "imageAlt": "Rosa og hvit mobil matenhet med høyt, avrundet tak og serveringsvindu på siden."
+      },
+      "sideOpening": {
+        "description": "VW-inspirert salgsvogn med serveringsåpning på siden. Farge, innredning og utførelse avklares individuelt.",
+        "metaTitle": "VW-inspirert salgsvogn med sideluke | Norvogn",
+        "metaDescription": "Utforsk Side Opening Roof VW Food Truck med servering fra siden. Snakk med Norvogn om utstyr og tilpasning; type og utførelse må bekreftes.",
+        "imageAlt": "Rød og lyseblå salgsvogn med åpent serveringsområde og oppslått tak på siden."
+      },
+      "citroen": {
+        "description": "Citroën-inspirert matvogntilhenger med høyt tak. Innredning, farger og utstyr avklares for ditt konsept.",
+        "metaTitle": "Citroën-inspirert matvogn med høyt tak | Norvogn",
+        "metaDescription": "Se Towable Citroen High Roof Food Trailer, en matvogntilhenger i Citroën-stil. Diskuter innredning og design som grunnlag for et individuelt tilbud.",
+        "imageAlt": "Rosa, Citroën-inspirert matvogntilhenger med ribbede sider og serveringsvindu."
+      },
+      "mirror": {
+        "description": "Avrundet matvogntilhenger med speilblank overflate. Innredning og kjøkkenutstyr avklares for ønsket bruk.",
+        "metaTitle": "Speilblank matvogn i Airstream-stil | Norvogn",
+        "metaDescription": "Utforsk den speilblanke Airstream-inspirerte matvogntilhengeren. Snakk med Norvogn om innredning, kjøkkenutstyr og et tilbud for ditt matkonsept.",
+        "imageAlt": "Speilblank, avrundet matvogntilhenger med åpen serveringsluke og to aksler."
+      }
     },
     "cta": {
       "heading": "Tilpasset din virksomhet",
@@ -787,7 +848,7 @@
       "heading": "Et utgangspunkt for ditt konsept.",
       "design": "Design og uttrykk",
       "use": "Bruksområde",
-      "guide": "Les kjøpsguiden",
+      "guide": "Kjøpsguide for matvogn",
       "configuration": "Utførelse og eventuell motorisering må bekreftes for denne modellen."
     },
     "models": {
@@ -835,7 +896,7 @@
     "customization": {
       "eyebrow": "Tilpasning",
       "heading": "Formet rundt din virksomhet.",
-      "description": "Dette er temaer vi kan diskutere sammen. Tilgjengelige løsninger avhenger av valgt modell og må bekreftes av produsenten.",
+      "description": "Les om <customization>tilpasning av matvogn og food truck</customization>. Mulighetene avhenger av valgt modell og må bekreftes av produsenten.",
       "layout": { "heading": "Planløsning og arbeidsflyt", "description": "Beskriv hvordan du vil tilberede, servere og bevege deg i vognen. Vi diskuterer en mulig fordeling av arbeidsområdene." },
       "equipment": { "heading": "Kjøkken og utstyr", "description": "Menyen og måten du vil jobbe på, gir et utgangspunkt for å diskutere kjøkkenutstyr og tilhørende behov." },
       "storage": { "heading": "Oppbevaring", "description": "Del behovene dine for varer, redskaper og emballasje. Plassering av skap og hyller vurderes sammen med planløsningen." },

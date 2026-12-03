@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
+import { modelBreadcrumb } from "@/lib/structured-data";
+import { JsonLd } from "@/components/seo/json-ld";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -24,13 +26,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!model) notFound();
   const t = await getTranslations("Catalogue");
   const locale = await getLocale();
-  const name = getCatalogueModelName(model, locale);
   return pageMetadata({
     locale,
     href: { pathname: "/matvogner/[slug]", params: { slug: model.slug } },
-    title: `${name} | Norvogn`,
-    description: t(`models.${model.key}.description`),
-    image: model.image ? { ...model.image, alt: t("imageAlt", { model: name }) } : undefined,
+    title: t(`models.${model.key}.metaTitle`),
+    description: t(`models.${model.key}.metaDescription`),
+    image: model.image ? { ...model.image, alt: t(`models.${model.key}.imageAlt`) } : undefined,
   });
 }
 
@@ -44,12 +45,15 @@ export default async function ModelPage({ params }: Props) {
   const quoteHref = { pathname: "/be-om-tilbud", query: { model: name } } as const;
   const photographs = model.photographs.map(({ src, width, height }, index) => ({
     src, width, height,
-    alt: detail("gallery.alt", { model: name, number: index + 1 }),
+    alt: model.key === "compact"
+      ? t(`models.compact.galleryAlt.${(["exterior", "side", "interior", "reverse", "workArea"] as const)[index]}`)
+      : t(`models.${model.key}.imageAlt`),
     thumbnailLabel: detail("gallery.thumbnail", { model: name, number: index + 1 }),
   }));
 
   return (
     <main id="main-content" tabIndex={-1}>
+      <JsonLd data={modelBreadcrumb({ locale, slug: model.slug, name, catalogueLabel: t("detail.back") })} />
       <Container className={styles.container}>
         <nav aria-label={detail("breadcrumb")} className={styles.breadcrumb}>
           <ol>
@@ -90,7 +94,7 @@ export default async function ModelPage({ params }: Props) {
           <div className={styles.sectionHeading}>
             <p className={styles.eyebrow}>{detail("customization.eyebrow")}</p>
             <h2 id="product-customization-title">{detail("customization.heading")}</h2>
-            <p>{detail("customization.description")}</p>
+            <p>{detail.rich("customization.description", { customization: (chunks) => <a href={`${getPathname({ locale, href: "/" })}#home-customization-title`} className="underline underline-offset-4">{chunks}</a> })}</p>
           </div>
           <div className={styles.customizationGrid}>
             {(["layout", "equipment", "storage", "finish"] as const).map((key) => (
