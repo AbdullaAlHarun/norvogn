@@ -15,7 +15,7 @@ export function BrandLogo({ label, variant = "dark" }: BrandLogoProps) {
       <Image
         src={`/brand/norvogn-${variant}.svg`}
         alt="Norvogn"
-        width={720}
+        width={749}
         height={234}
         className={styles.logo}
         unoptimized

@@ -63,7 +63,7 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
               <Image
                 src="/brand/norvogn-light.svg"
                 alt="Norvogn"
-                width={720}
+                width={749}
                 height={234}
                 className={styles.logo}
                 unoptimized

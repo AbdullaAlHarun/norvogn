@@ -28,7 +28,8 @@
 
 .logo {
   display: block;
-  width: 192px;
+  /* Keep the wordmark scale while allowing for the wider canvas with its dot. */
+  width: calc(192px * 749 / 720);
   height: auto;
 }
 

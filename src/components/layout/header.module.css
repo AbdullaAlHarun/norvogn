@@ -42,7 +42,8 @@
 
 .logo {
   display: block;
-  width: var(--brand-logo-width);
+  /* Keep the wordmark scale while allowing for the wider canvas with its dot. */
+  width: calc(var(--brand-logo-width) * 749 / 720);
   height: auto;
 }
 
