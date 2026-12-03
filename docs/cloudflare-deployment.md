@@ -55,6 +55,156 @@ and `EMAIL_TO`. Keep `RESEND_DEBUG` unset or `false`. Do not place credentials
 in Wrangler configuration, committed files, command arguments or browser code.
 No production email credentials are needed to build the Worker.
 
+## Tasks 14D/14E: managed-build SWC failure and local release workflow
+
+The first Cloudflare build failed with `ERR_SWC_NATIVE_CACHE` while loading
+Next.js configuration. The installed versions are Next.js `16.4.6`,
+`next-intl` `4.14.9` and `@swc/core` `1.16.20`. `next-intl/plugin` imports
+`@swc/core`; this is separate from Next.js' own `@next/swc-*` native packages.
+The reported error matches SWC's compressed native addon carrier rejecting its
+default `/opt/buildhome/.cache` root and `/tmp` fallback. A package can be
+installed correctly and still fail at this native materialization step.
+
+SWC checks the cache root and **every ancestor**, rejects symlinks, and requires
+trusted ownership and permissions. On Linux, root/current-user owned ancestors
+must not be group/other writable unless protected by the sticky bit; the loader
+also handles unmapped overflow owners in user namespaces. The filesystem must
+permit execution. The loader creates its own owner-only cache directories and
+verifies the extracted native image. Merely creating a mode-0700 child under
+an untrusted ancestor does not solve this error.
+
+The owner confirmed a second failure with the correctly received custom path
+`/var/tmp/norvogn-swc`. That candidate is rejected too. The earlier Task 14D
+cache-path proposal is superseded: do not retry other guessed paths or modify
+shared directory permissions. `SWC_NATIVE_BINDING_CACHE=0` retains the same root
+checks. Never enable `SWC_NATIVE_BINDING_CACHE_SKIP_SECURITY_CHECK`.
+
+### Dependency/configuration options reviewed
+
+The installed SWC release publishes compressed carriers for Linux x64 GNU and
+musl, not a selectable raw variant for those targets. Raw artifacts listed for
+other architectures cannot run on Cloudflare's x64 build image. No supported
+setting that loads this installed version without materialization was found.
+Its `index.js` also imports `binding.js` before processing `SWC_BINARY_PATH`, so
+that override cannot rescue this initial import failure. WASM substitution or
+manual extraction/replacement is not an established compatible configuration
+for this `next-intl` setup and is not adopted.
+
+`next-intl@4.14.9` requests `@swc/core ~1.16.0`. SWC 1.16.21's cache changes
+concern Windows volume-root DELETE rights; reviewed 1.16.22 Unix code retains
+the same ancestor validation. Neither provides evidence of a Cloudflare Linux
+fix. Earlier pre-carrier releases were considered, but no downgrade was
+established as both compatible and free of known security regressions; upstream
+history includes subsequent security-related dependency updates. No downgrade,
+override, platform package substitution or dependency installation is made.
+This is not a claim that every existing dependency is vulnerability-free.
+
+### Recommendation: compile locally, publish the compiled Worker
+
+No secure managed-build fix has been verified for this runner. Use the already
+working local environment with Node.js 22.13.1 and the existing locked versions:
+Next.js 16.4.6, next-intl 4.14.9, OpenNext 1.20.19 and Wrangler 4.170.0. This
+avoids executing SWC in Cloudflare's managed build filesystem; the deployed
+Worker remains the same application. No new service or paid resource is needed.
+
+Build a reviewed source revision in a clean release checkout without secret
+`.env*` or `.dev.vars*` files (`.env.example` is safe). OpenNext compiles Next.js
+environment-file values into server build output, so a developer's private
+`.env.local` must not be carried into a release build. Configure live email
+credentials separately as Worker runtime secrets. Keep generated output private
+and ignored; never commit `.open-next`, `.next`, `.wrangler` or credentials.
+
+```sh
+# Preparation/build only; npm ci is for the clean release checkout.
+npm ci --include=dev --include=optional
+npm run build:cloudflare
+
+# Validate packaging only; this does not upload a Worker.
+npx opennextjs-cloudflare deploy --dry-run
+
+# Only after separate deployment approval and account authentication:
+npm run deploy:cloudflare
+```
+
+The existing deploy script is `opennextjs-cloudflare deploy`: it prepares the
+static cache assets and calls Wrangler to publish `.open-next/worker.js` and
+`.open-next/assets`, without running the Next.js build again. Use this wrapper
+instead of a hand-built bare Wrangler command: the read-only incremental cache
+must be copied into the static assets before upload. Do not deploy `.next`
+directly or add `--no-bundle`; Wrangler's Worker packaging remains necessary.
+
+### Required dashboard changes (not performed)
+
+Disable automatic managed builds/deployments for this Worker, including preview
+branch triggers, so Git pushes cannot launch the failing CI path or overwrite
+a separately approved local release. Keep the Worker itself and its runtime
+secrets/bindings. Remove the obsolete build variable
+`SWC_NATIVE_BINDING_CACHE=/var/tmp/norvogn-swc`; do not copy it into local settings.
+This workflow needs no replacement dashboard build/deploy command: those steps
+run locally. Retain Cloudflare Access requirements, `workers_dev=false`,
+`preview_urls=false`, no public routes, and all noindex protection.
+
+### Native dependencies and remaining acceptance
+
+The committed npm lockfile (version 3) contains both
+`@swc/core-linux-x64-gnu@1.16.20` and `@next/swc-linux-x64-gnu@16.4.6`, marked
+optional with Linux/x64 selectors and integrity hashes, as well as their musl,
+ARM64 and Windows counterparts. Cloudflare's documented Ubuntu/x86_64 build
+image uses the GNU packages. No platform-only dependency, downgrade or lockfile
+regeneration is needed based on the current evidence.
+
+Keep development and optional dependencies installed: OpenNext is a development
+dependency, and native bindings are optional dependencies. Do not configure
+`--omit=optional` or `--no-optional`, or force an OS/CPU different from the runner.
+Use `npm ci --include=dev --include=optional` when preparing a clean checkout.
+Actual Cloudflare account authorization, resource/Free-plan acceptance, Access
+protection, runtime routing and email delivery remain unverified deployment
+gates. A local build and dry run do not establish deployed acceptance. Managed
+CI remains unresolved; this recommendation replaces it with local compilation.
+
+### Targeted local validation
+
+- Lockfile/root manifest consistency and all 20 SWC native platform dependency
+  entries passed checks for versions, optional flags, platform selectors and
+  integrity metadata. Local npm configuration does not omit optional packages.
+- On Windows ARM64 / Node.js 22.13.1, `@swc/core@1.16.20` and Next.js `16.4.6`
+  both loaded native bindings and transformed TypeScript successfully;
+  `next-intl/plugin` loaded successfully. The native smoke check required access
+  outside the workspace sandbox to the existing Windows user cache.
+- `git diff --check` passed. Only this documentation file is modified;
+  `package.json`, `package-lock.json`, application code, launch-protection settings
+  and local environment files are unchanged. The temporary smoke script remains
+  ignored under `.next/cache/task14d/`.
+
+Those native smoke checks were performed for Task 14D on Windows; they did not
+validate Cloudflare's rejected path.
+
+Task 14E targeted validation on Windows ARM64 / Node.js 22.13.1 passed a fresh
+`npm run build:cloudflare`, including TypeScript and all 47 prerendered outputs.
+The existing experimental Node.js middleware warning remains. The installed
+OpenNext deploy CLI with `--dry-run` successfully prepared the static cache and
+invoked Wrangler 4.170.0: 251 assets, Worker 7,303.68 KiB / gzip 1,570.14 KiB,
+and the expected self-reference, Images, inquiry limiter and assets bindings.
+It exited explicitly as a dry run, without uploading or rebuilding Next.js
+during that packaging step. `git diff --check` passed. No general test suite
+or comprehensive audit was run.
+
+The validation build used the existing development checkout and `.env.local`;
+those ignored artifacts are **not release artifacts**. Before any authorized
+upload, build again in the clean release checkout described above. Local
+environment files were not edited. Only this documentation file is changed;
+dependency manifests/lockfile and application/launch-protection code are intact.
+No dashboard update, commit, push, deployment or DNS change is authorized here.
+
+Version-specific references:
+[SWC 1.16.20 carrier guide](https://github.com/swc-project/swc/blob/v1.16.20/docs/native-addon-carriers.md),
+[Unix cache validation](https://github.com/swc-project/swc/blob/v1.16.20/crates/swc_native_addon/src/platform/unix.rs),
+[Cloudflare build settings](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/)
+and [build image](https://developers.cloudflare.com/workers/ci-cd/builds/build-image/).
+Also reviewed: [SWC changelog](https://github.com/swc-project/swc/blob/v1.16.22/CHANGELOG.md),
+[SWC 1.16.22 Unix validation](https://github.com/swc-project/swc/blob/v1.16.22/crates/swc_native_addon/src/platform/unix.rs)
+and [external deployment workflow](https://developers.cloudflare.com/workers/ci-cd/external-cicd/).
+
 ## Protected deployment acceptance
 
 The checked-in configuration has `workers_dev: false`, `preview_urls: false`,
