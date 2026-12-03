@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useParams } from "next/navigation";
+import { Suspense } from "react";
+import { useParams, useSearchParams } from "next/navigation";
 import type { Locale } from "next-intl";
 import { getPathname, usePathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -14,12 +15,13 @@ type LanguageSwitcherProps = {
   englishLabel: string;
 };
 
-export function LanguageSwitcher({
+function LanguageSwitcherLinks({
   locale,
   label,
   norwegianLabel,
   englishLabel,
-}: LanguageSwitcherProps) {
+  query = "",
+}: LanguageSwitcherProps & { query?: string }) {
   const pathname = usePathname();
   const params = useParams<{ slug?: string }>();
   const href = pathname === "/matvogner/[slug]" && params.slug
@@ -47,7 +49,7 @@ export function LanguageSwitcher({
               </span>
             ) : (
               <Link
-                href={getPathname({ locale: targetLocale, href })}
+                href={`${getPathname({ locale: targetLocale, href })}${query ? `?${query}` : ""}`}
                 hrefLang={targetLocale}
                 aria-label={`${code} – ${languageLabel}`}
                 prefetch={false}
@@ -59,5 +61,19 @@ export function LanguageSwitcher({
         );
       })}
     </nav>
+  );
+}
+
+function LanguageSwitcherQuery(props: LanguageSwitcherProps) {
+  const query = useSearchParams().toString();
+  return <LanguageSwitcherLinks {...props} query={query} />;
+}
+
+export function LanguageSwitcher(props: LanguageSwitcherProps) {
+  // Keep static navigation available while Next.js resolves client URL parameters.
+  return (
+    <Suspense fallback={<LanguageSwitcherLinks {...props} />}>
+      <LanguageSwitcherQuery {...props} />
+    </Suspense>
   );
 }

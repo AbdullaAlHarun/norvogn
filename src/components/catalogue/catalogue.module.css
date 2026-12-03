@@ -324,7 +324,7 @@
   --ui-foreground: var(--color-warm-white);
   --ui-surface: var(--color-charcoal);
   padding-block: 44px;
-  background: linear-gradient(90deg, #242424f5, #242424e8), url("/images/contact/norvogn-contact-hero.png") center 25% / cover;
+  background: linear-gradient(90deg, #242424f5, #242424e8), url("/images/catalogue/catalogue-cta-background.webp") center 25% / cover;
   color: var(--color-warm-white);
 }
 

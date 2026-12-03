@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
@@ -12,11 +13,12 @@ import styles from "./contact.module.css";
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Contact.metadata");
 
-  return {
+  return pageMetadata({
+    locale: await getLocale(),
+    href: "/kontakt",
     title: t("title"),
     description: t("description"),
-    robots: { index: false, follow: false },
-  };
+  });
 }
 
 export default async function ContactPage() {

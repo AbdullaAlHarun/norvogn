@@ -1,7 +1,16 @@
 {
   "Metadata": {
-    "title": "Norvogn | Under development",
-    "description": "Temporary development page for Norvogn. The website is under construction."
+    "title": "Norvogn | Food trailers and mobile food concepts",
+    "description": "Explore food trailers, food trucks and customization options from Norvogn. Find a solution for your food concept and request an individual quotation.",
+    "socialImageAlt": "Green mobile food unit with its serving hatch open, delivered through a Norvogn customer project.",
+    "socialBrandAlt": "Norvogn’s official logo with wheel symbol and the slogan “DIN IDÉ. PÅ HJUL.”"
+  },
+  "NotFound": {
+    "metadataTitle": "Page not found | Norvogn",
+    "heading": "We can’t find this page.",
+    "description": "The page may have moved, or the link may be incorrect. Return to the homepage or explore our models.",
+    "home": "Back to homepage",
+    "catalogue": "Explore our models"
   },
   "CustomerProjects": {
     "eyebrow": "OUR DELIVERIES",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -9,11 +10,12 @@ import styles from "./buying-guide.module.css";
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("BuyingGuide.metadata");
 
-  return {
+  return pageMetadata({
+    locale: await getLocale(),
+    href: "/guider/kjopsguide",
     title: t("title"),
     description: t("description"),
-    robots: { index: false, follow: false },
-  };
+  });
 }
 
 export default async function BuyingGuidePage() {

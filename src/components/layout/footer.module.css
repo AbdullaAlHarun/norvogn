@@ -122,6 +122,10 @@
   display: block;
 }
 
+.email {
+  margin-top: 16px;
+}
+
 .bottomBar {
   display: flex;
   align-items: center;

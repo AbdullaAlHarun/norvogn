@@ -1,7 +1,16 @@
 {
   "Metadata": {
-    "title": "Norvogn | Under utvikling",
-    "description": "Midlertidig utviklingsside for Norvogn. Nettstedet er under arbeid."
+    "title": "Norvogn | Matvogner og mobile matkonsepter",
+    "description": "Utforsk matvogner, foodtrucks og tilpasningsmuligheter hos Norvogn. Finn en løsning for ditt matkonsept og be om et individuelt tilbud.",
+    "socialImageAlt": "Grønn mobil matenhet med åpen serveringsluke, levert gjennom et Norvogn-kundeprosjekt.",
+    "socialBrandAlt": "Norvogns offisielle logo med hjulsymbol og slagordet «DIN IDÉ. PÅ HJUL.»"
+  },
+  "NotFound": {
+    "metadataTitle": "Siden finnes ikke | Norvogn",
+    "heading": "Vi finner ikke siden.",
+    "description": "Siden kan ha blitt flyttet, eller lenken kan være feil. Gå til forsiden eller utforsk modellene våre.",
+    "home": "Til forsiden",
+    "catalogue": "Se våre modeller"
   },
   "CustomerProjects": {
     "eyebrow": "VÅRE LEVERANSER",

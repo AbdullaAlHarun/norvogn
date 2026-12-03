@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import { Container } from "@/components/ui/container";
@@ -10,11 +11,12 @@ import styles from "./quote.module.css";
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Quote.metadata");
 
-  return {
+  return pageMetadata({
+    locale: await getLocale(),
+    href: "/be-om-tilbud",
     title: t("title"),
     description: t("description"),
-    robots: { index: false, follow: false },
-  };
+  });
 }
 
 function preferredModel(value: string | string[] | undefined): string {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -22,8 +23,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const model = getCatalogueModel((await params).slug);
   if (!model) notFound();
   const t = await getTranslations("Catalogue");
-  const name = getCatalogueModelName(model, await getLocale());
-  return { title: `${name} | Norvogn`, description: t(`models.${model.key}.description`), robots: { index: false, follow: false } };
+  const locale = await getLocale();
+  const name = getCatalogueModelName(model, locale);
+  return pageMetadata({
+    locale,
+    href: { pathname: "/matvogner/[slug]", params: { slug: model.slug } },
+    title: `${name} | Norvogn`,
+    description: t(`models.${model.key}.description`),
+    image: model.image ? { ...model.image, alt: t("imageAlt", { model: name }) } : undefined,
+  });
 }
 
 export default async function ModelPage({ params }: Props) {

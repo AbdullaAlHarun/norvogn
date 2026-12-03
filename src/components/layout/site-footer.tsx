@@ -90,6 +90,9 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
               <span>{company.address.postalCode} {company.address.locality}</span>
               <span>{t("country")}</span>
             </address>
+            <p className={`${styles.links} ${styles.email}`}>
+              <a href="mailto:post@norvogn.no">post@norvogn.no</a>
+            </p>
           </section>
         </div>
 

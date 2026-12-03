@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { getLocale, getTranslations } from "next-intl/server";
 import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
@@ -8,11 +9,12 @@ import styles from "./faq.module.css";
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("FAQ.metadata");
 
-  return {
+  return pageMetadata({
+    locale: await getLocale(),
+    href: "/guider/vanlige-sporsmal",
     title: t("title"),
     description: t("description"),
-    robots: { index: false, follow: false },
-  };
+  });
 }
 
 export default async function FAQPage() {

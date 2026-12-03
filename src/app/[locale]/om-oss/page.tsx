@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
 import { ButtonLink } from "@/components/ui/button";
@@ -14,11 +15,12 @@ import styles from "./about.module.css";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("About.metadata");
-  return {
+  return pageMetadata({
+    locale: await getLocale(),
+    href: "/om-oss",
     title: t("title"),
     description: t("description"),
-    robots: { index: false, follow: false },
-  };
+  });
 }
 
 export default async function AboutPage() {
