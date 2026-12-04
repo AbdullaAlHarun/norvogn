@@ -8,13 +8,14 @@ is introduced. `@opennextjs/cloudflare` adapts Next.js output to a Worker, and
 Wrangler handles local runtime simulation and deployment.
 
 - `wrangler.jsonc`: Worker entry, assets, self-service binding, Images binding,
-  inquiry rate limiter and disabled public URLs/observability.
+  inquiry rate limiter, preserved dashboard variables, and disabled Worker/preview
+  URLs and observability. Dashboard-managed custom domains remain separate.
 - `open-next.config.ts`: build-time, read-only static asset cache. Content changes
   require a new build; runtime revalidation is unsupported. No R2, KV, D1,
   Durable Objects or Queues are configured.
 - `next.config.ts`: enables Cloudflare bindings during `next dev`; retains
-  existing application security headers and noindex protection.
-- `public/_headers`: supplies security/noindex headers for static files that
+  application security headers and scopes noindex headers to APIs and previews.
+- `public/_headers`: supplies security headers for static files that
   bypass Next.js, plus immutable caching for hashed build assets.
 - Both localized privacy policies identify Cloudflare and link its DPA.
 - `netlify.toml` is removed; the inquiry route now enforces the native Worker
@@ -205,7 +206,96 @@ Also reviewed: [SWC changelog](https://github.com/swc-project/swc/blob/v1.16.22/
 [SWC 1.16.22 Unix validation](https://github.com/swc-project/swc/blob/v1.16.22/crates/swc_native_addon/src/platform/unix.rs)
 and [external deployment workflow](https://developers.cloudflare.com/workers/ci-cd/external-cicd/).
 
-## Protected deployment acceptance
+## Production indexing and release preservation
+
+The owner confirmed that `https://norvogn.no` is deployed, production inquiry
+forms work, and HTTP-to-HTTPS and WWW redirects preserve paths and queries.
+Always Use HTTPS was configured by the owner after Phase A. The Phase B source
+changes enable indexing for the 38 public URLs; they do **not** change the
+existing live deployment until a separately approved build is published.
+
+Public pages opt into `index, follow` through `src/lib/seo.ts`. The locale layout
+retains restrictive default metadata. Production internal previews still return
+404 and explicitly remain noindexed; Next.js retains noindex for not-found
+responses. API and root/nb/en preview paths retain scoped HTTP noindex/nofollow.
+Public static assets, including product photographs, no longer receive a blanket
+noindex header. Security headers and immutable build-asset caching are unchanged.
+The sitemap and robots.txt retain the existing 38 public URLs and API/preview
+crawl exclusions. No environment-dependent indexing switch is introduced.
+
+For a future approved local release:
+
+- Keep the existing `norvogn` Worker/account and all current bindings. Preserve
+  `INQUIRY_RATE_LIMITER`, namespace `14001`, limit 10 and period 60. Keep the
+  compatibility date/flags, self-reference, assets and Images binding unchanged.
+- Keep `workers_dev: false` and `preview_urls: false`. Do not add `route` or
+  `routes` keys: their absence preserves dashboard-managed custom domains.
+  Do not change the existing HTTPS/WWW redirect rules or production DNS.
+- `keep_vars: true` preserves plain variables configured in the dashboard.
+  Encrypted Worker secrets are retained by normal deployments; do not delete or
+  replace them, and never copy them into release environment files or `vars`.
+- Use the reviewed source revision, pinned local toolchain and secret-free
+  release workflow above. Validate empty compiled environment maps and the
+  public/restricted indexing distinction before seeking deployment approval.
+- Keep managed build/preview triggers disabled for this local-build workflow.
+  Any future review hostname needs access control; a production build also makes
+  its public pages indexable on any alternate hostname where it is exposed.
+- After separately authorized deployment, verify public noindex is absent on all
+  38 pages and product assets, restrictions remain on APIs/previews/404s, and the
+  custom domain, redirects, secrets-dependent forms and limiter still work.
+
+No Phase B commit, push, final release checkout, deployment, dashboard or DNS
+change is authorized. Provider/compliance confirmations recorded in Task 13
+remain separate owner acceptance gates; a technical SEO pass does not resolve
+them. The earlier protected-deployment and validation notes below are historical.
+
+### Phase B local validation — 4 December 2026
+
+Passed ESLint, TypeScript, all 11 offline inquiry regression tests and the
+OpenNext production build. Validation used a temporary source snapshot with its
+own locked dependency installation, no private environment files and no inherited
+email credentials. Compiled production/development/test environment maps were
+empty. No email was sent; existing development environment files were untouched.
+The first build attempt with linked dependencies was rejected by Turbopack's
+workspace boundary; installing the unchanged lockfile inside the temporary
+workspace resolved that validation-environment issue.
+
+The local Cloudflare Worker preview passed:
+
+- All 38 sitemap URLs: HTTP 200, `index, follow`, no X-Robots-Tag restriction,
+  unchanged approved titles/descriptions, canonical destinations, localized
+  document language and reciprocal nb/en/Norwegian x-default alternates.
+- Sitemap/robots.txt status, production URLs, public crawling and existing
+  API/preview crawl exclusions; both feeds have no blanket noindex header.
+- All 24 catalogue image files, plus brand/customer-project assets, immutable
+  CSS and an optimized product image: no unintended noindex restriction.
+- Ten restricted-route checks covering API responses, localized previews and
+  unknown public/model routes. APIs/previews retain scoped headers; errors
+  retain HTTP 404 and noindex metadata. Model-prefilled quotation URLs keep
+  clean canonical destinations.
+- Existing CSP, HSTS, framing, content-type, referrer and permissions headers
+  on public/restricted pages and relevant static responses; CSS cache policy
+  and the deployment-preservation configuration remain intact.
+
+Headless Chrome verified six localized error/preview cases at 390 and 1440px:
+12 axe WCAG A/AA checks found no violations, localized language/headings/titles
+and recovery links were correct, and no horizontal overflow or browser exceptions
+occurred. Keyboard activation of the homepage recovery link passed in both
+languages. The initial Next.js error-shell HTML still lacks `lang`, but browser
+recovery restores the localized document and accessible recovery UI; no 404 code
+or design changes were needed.
+
+Only the four approved source/config files and this guide changed. Locale-layout
+defaults, preview/error components, translations, images, navigation, product
+data, dependencies and email integration remain unchanged. `git diff --check`
+passed. Temporary review scripts/results/screenshots are ignored under
+`.next/cache/seo-phase-b/`; the temporary build is a validation snapshot, not a
+final production release checkout. Existing OpenNext Windows/experimental
+middleware warnings remain; deployed verification follows separate approval.
+
+Suggested commit after approval: `feat: enable public production SEO indexing`
+
+## Historical protected deployment acceptance
 
 The checked-in configuration has `workers_dev: false`, `preview_urls: false`,
 no public routes and no domain settings. Noindex does not provide access control.

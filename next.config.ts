@@ -36,10 +36,12 @@ const nextConfig: NextConfig = {
         { key: "X-Content-Type-Options", value: "nosniff" },
         { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
         { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), payment=(), usb=()" },
-        { key: "X-Robots-Tag", value: "noindex, nofollow" },
         ...(!isDevelopment ? [{ key: "Strict-Transport-Security", value: "max-age=31536000" }] : []),
       ],
-    }];
+    }, ...["/api/:path*", "/ui-preview/:path*", "/:locale(nb|en)/ui-preview/:path*"].map((source) => ({
+      source,
+      headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+    }))];
   },
   experimental: {
     agentFeedback: true,

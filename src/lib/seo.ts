@@ -44,8 +44,8 @@ export async function pageMetadata({ locale, href, title, description, image }: 
     description,
     metadataBase: new URL(siteUrl),
     alternates: { canonical: languages[locale], languages },
-    // Launch protection is deliberate and must only change with explicit approval.
-    robots: { index: false, follow: false },
+    // Public pages opt in; the locale layout keeps other routes noindexed.
+    robots: { index: true, follow: true },
     openGraph: {
       type: "website",
       siteName: "Norvogn",
